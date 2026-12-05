@@ -1,0 +1,65 @@
+# Errors
+
+# Matches
+
+# Tail
+    t =  1165.43s Find the "songs.song.bass-sb-song-mary" Button
+SONG-RAIL reveal: id=bass-sb-song-mary attempt=81 target=(585.9199999999983, 304.0666666666665, 136.1600000000035, 208.5333333333333) viewport=(0.0, 294.9999999999999, 402.0, 306.66666666666663) drag=-241.2
+    t =  1165.69s Press "songs.rail.bass-songbook" ScrollView[0.00, 0.00] -> (321.6, 70.0) for 0.1 seconds, then drag to "songs.rail.bass-songbook" ScrollView[0.00, 0.00] -> (80.4, 70.0) with velocity of 250.00 pixels per second, and then hold for 0.3 seconds 
+    t =  1165.69s     Wait for com.shahradazerisharghi.timbre to idle
+    t =  1165.70s     Find the "songs.rail.bass-songbook" ScrollView
+    t =  1165.96s     Check for interrupting elements affecting "songs.rail.bass-songbook" ScrollView
+    t =  1166.35s     Synthesize event
+    t =  1166.43s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1166.70s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1166.94s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1167.18s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1167.38s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1169.10s     Wait for com.shahradazerisharghi.timbre to idle
+    t =  1169.12s Find the "songs.rail.bass-songbook" ScrollView
+    t =  1169.31s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1169.51s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1169.65s Find the "songs.song.bass-sb-song-mary" Button
+    t =  1169.98s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1170.11s Find the "songs.song.bass-sb-song-mary" Button
+SONG-RAIL reveal: id=bass-sb-song-mary attempt=82 target=(353.9694956461608, 303.12144978841127, 137.39434204101417, 210.42376708984375) viewport=(0.0, 294.9999999999999, 402.0, 306.66666666666663) drag=-221.66666666666788
+    t =  1170.25s Press "songs.rail.bass-songbook" ScrollView[0.00, 0.00] -> (311.8, 70.0) for 0.1 seconds, then drag to "songs.rail.bass-songbook" ScrollView[0.00, 0.00] -> (90.2, 70.0) with velocity of 250.00 pixels per second, and then hold for 0.3 seconds 
+    t =  1170.26s     Wait for com.shahradazerisharghi.timbre to idle
+    t =  1170.26s     Find the "songs.rail.bass-songbook" ScrollView
+    t =  1170.34s     Check for interrupting elements affecting "songs.rail.bass-songbook" ScrollView
+    t =  1170.50s     Synthesize event
+    t =  1170.56s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1170.65s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1170.76s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1170.84s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1170.95s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1172.52s     Wait for com.shahradazerisharghi.timbre to idle
+    t =  1172.91s Find the "songs.rail.bass-songbook" ScrollView
+    t =  1173.12s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1173.21s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1173.28s Find the "songs.song.bass-sb-song-mary" Button
+    t =  1173.55s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1173.65s Find the "songs.song.bass-sb-song-mary" Button
+    t =  1173.79s Find the "songs.song.bass-sb-song-mary" Button
+    t =  1174.00s Find the "songs.rail.bass-songbook" ScrollView
+    t =  1174.38s Tear Down
+    t =  1174.38s     Terminate com.shahradazerisharghi.timbre:94354
+    t =  1175.40s     Setting device orientation to Portrait
+    t =  1175.94s         Wait for com.apple.springboard to idle
+Test Case '-[TimbreUITests.SongShelfRailUITests testFullCatalogueRemainsReachableRightToLeft]' passed (1176.989 seconds).
+Test Suite 'SongShelfRailUITests' passed at 2026-12-05 13:22:26.206.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 4032.539 (4032.555) seconds
+Test Suite 'TimbreUITests.xctest' passed at 2026-12-05 13:22:26.210.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 4032.539 (4032.558) seconds
+Test Suite 'Selected tests' passed at 2026-12-05 13:22:26.211.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 4032.539 (4032.562) seconds
+2026-12-05 13:22:29.248 xcodebuild[5760:23178] [MT] IDETestOperationsObserverDebug: 4080.929 elapsed -- Testing started completed.
+2026-12-05 13:22:29.249 xcodebuild[5760:23178] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-05 13:22:29.249 xcodebuild[5760:23178] [MT] IDETestOperationsObserverDebug: 4080.929 sec, +4080.929 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

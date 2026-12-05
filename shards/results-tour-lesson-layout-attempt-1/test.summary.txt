@@ -1,0 +1,79 @@
+# Errors
+
+# Matches
+--- line 130
+    t =   123.78s     Find the "learn.lesson.gtr-1-2" Any (retry 1)
+    t =   125.64s     Find the "learn.lesson.gtr-1-2" Any (retry 2)
+/Users/runner/work/tuner/tuner/ios/TimbreUITests/LessonAccessibilityLayoutUITests.swift:291: error: -[TimbreUITests.LessonAccessibilityLayoutUITests testNotesAndTeachingContentRemainReachableAtAX5] : XCTAssertTrue failed
+    t =   165.47s Tear Down
+    t =   165.49s     Terminate com.shahradazerisharghi.timbre:6688
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testNotesAndTeachingContentRemainReachableAtAX5]' failed (167.036 seconds).
+--- line 133
+    t =   165.47s Tear Down
+    t =   165.49s     Terminate com.shahradazerisharghi.timbre:6688
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testNotesAndTeachingContentRemainReachableAtAX5]' failed (167.036 seconds).
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testPlayAlongStartAndCompletedTakeAtAX5]' started.
+    t =     0.01s Start Test at 2026-12-05 12:34:57.584
+    t =     0.20s Set Up
+
+# Tail
+    t =   161.24s Added attachment named 'layout-ax5-along-done-actions-clear'
+    t =   161.25s Requesting snapshot of accessibility hierarchy for app with pid 10960
+    t =   164.03s Requesting snapshot of accessibility hierarchy for app with pid 10960
+    t =   164.63s Added attachment named 'layout-ax5-along-done-actions-clear-hierarchy'
+    t =   164.63s Tap "lesson.continue" Button
+    t =   164.63s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   164.64s     Find the "lesson.continue" Button
+    t =   165.04s     Check for interrupting elements affecting "lesson.continue" Button
+    t =   165.51s     Synthesize event
+    t =   165.94s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   166.53s Waiting 20.0s for "lesson.results.level" Any to exist
+    t =   167.59s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.results.level" Any`
+    t =   167.59s         Checking existence of `"lesson.results.level" Any`
+    t =   170.36s         Capturing element debug description
+    t =   170.55s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.results.level" Any`
+    t =   170.55s         Checking existence of `"lesson.results.level" Any`
+    t =   172.05s         Capturing element debug description
+    t =   172.56s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.results.level" Any`
+    t =   172.57s         Checking existence of `"lesson.results.level" Any`
+    t =   174.29s         Capturing element debug description
+    t =   174.58s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.results.level" Any`
+    t =   174.58s         Checking existence of `"lesson.results.level" Any`
+    t =   176.15s         Capturing element debug description
+    t =   176.55s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.results.level" Any`
+    t =   176.55s         Checking existence of `"lesson.results.level" Any`
+    t =   177.08s Added attachment named 'layout-ax5-lesson-results'
+    t =   177.08s Requesting snapshot of accessibility hierarchy for app with pid 10960
+    t =   179.63s Requesting snapshot of accessibility hierarchy for app with pid 10960
+    t =   180.19s Added attachment named 'layout-ax5-lesson-results-hierarchy'
+    t =   180.22s Tear Down
+    t =   180.23s     Terminate com.shahradazerisharghi.timbre:10960
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testPlayAlongStartAndCompletedTakeAtAX5]' passed (183.174 seconds).
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testQuizRediscoveryRequiresPreviouslyClearTargetAndShrunkenViewport]' started.
+    t =     0.00s Start Test at 2026-12-05 12:38:00.768
+    t =     0.14s Set Up
+    t =     0.18s Tear Down
+    t =     0.18s     Terminate com.shahradazerisharghi.timbre:0
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testQuizRediscoveryRequiresPreviouslyClearTargetAndShrunkenViewport]' passed (0.289 seconds).
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testReachabilityPlanRequiresCompleteGeometry]' started.
+    t =     0.00s Start Test at 2026-12-05 12:38:01.054
+    t =     0.05s Set Up
+    t =     0.06s Tear Down
+    t =     0.06s     Terminate com.shahradazerisharghi.timbre:0
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testReachabilityPlanRequiresCompleteGeometry]' passed (0.225 seconds).
+Test Suite 'LessonAccessibilityLayoutUITests' failed at 2026-12-05 12:38:01.279.
+	 Executed 4 tests, with 1 failure (0 unexpected) in 350.724 (350.746) seconds
+Test Suite 'TimbreUITests.xctest' failed at 2026-12-05 12:38:01.287.
+	 Executed 4 tests, with 1 failure (0 unexpected) in 350.724 (350.754) seconds
+Test Suite 'Selected tests' failed at 2026-12-05 12:38:01.439.
+	 Executed 4 tests, with 1 failure (0 unexpected) in 350.724 (350.910) seconds
+2026-12-05 12:38:50.502 xcodebuild[3729:16680] [MT] IDETestOperationsObserverDebug: 459.858 elapsed -- Testing started completed.
+2026-12-05 12:38:50.503 xcodebuild[3729:16680] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-05 12:38:50.503 xcodebuild[3729:16680] [MT] IDETestOperationsObserverDebug: 459.858 sec, +459.858 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started

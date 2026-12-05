@@ -1,0 +1,563 @@
+Optional(Attributes: Application, 0x103be7af0, pid: 53455, label: 'Timbre'
+Element subtree:
+ →Application, 0x103be7af0, pid: 53455, label: 'Timbre'
+    Window (Main), 0x103be6e70, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1131e3430, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x11323fec0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x103be23b0, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x113246de0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x1132455d0, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x1132444f0, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x113243cb0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x113243470, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x113243890, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x11326ab40, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x113243050, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x1132440d0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x11324f980, {{0.0, 0.0}, {402.0, 874.0}}
+                                Other, 0x11325e570, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x11326d4a0, {{0.0, 0.0}, {402.0, 874.0}}
+                                    ScrollView, 0x11325e990, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'songs.page'
+                                      Other, 0x11325edb0, {{0.0, -3350.3}, {402.0, 6024.0}}
+                                        Other, 0x113269ff0, {{0.0, -1335.3}, {442.0, 3263.7}}
+                                          Image, 0x1132701f0, {{24.3, -1313.3}, {19.3, 21.7}}, identifier: 'snowflake', label: 'Snow Flurry'
+                                          StaticText, 0x1132243d0, {{58.0, -1335.3}, {173.3, 65.7}}, label: 'Carols'
+                                          ScrollView, 0x1132244f0, {{0.0, -1257.7}, {402.0, 539.7}}, identifier: 'songs.rail.carols'
+                                            Other, 0x113224610, {{20.0, -1257.7}, {2740.0, 539.7}}
+                                              Other, 0x113224730, {{20.0, -1257.7}, {790.1, 435.7}}
+                                                Button, 0x113224850, {{20.0, -1257.7}, {148.0, 435.7}}, identifier: 'songs.carols.bass-sb-song-silent-night', label: 'Silent Night, Bass Songbook', value: Pro, Medium, A7 D G
+                                                  Other, 0x113224970, {{31.0, -1231.3}, {126.0, 12.0}}
+                                                  StaticText, 0x113224a90, {{31.1, -1216.5}, {82.7, 29.7}}, identifier: 'songs.tile.carols.bass-sb-song-silent-night.cover.title.0', label: 'SILENT'
+                                                  StaticText, 0x113224bb0, {{31.1, -1193.2}, {78.7, 29.7}}, identifier: 'songs.tile.carols.bass-sb-song-silent-night.cover.title.1', label: 'NIGHT'
+                                                  StaticText, 0x113224cd0, {{145.9, -1246.6}, {11.0, 10.3}}, identifier: 'songs.tile.carols.bass-sb-song-silent-night.cover.catalogue', label: '75'
+                                                  StaticText, 0x113224df0, {{27.0, -1049.7}, {52.3, 48.0}}, identifier: 'songs.tile.carols.bass-sb-song-silent-night.chords.chord.A7', label: 'A7'
+                                                  StaticText, 0x113224f10, {{97.3, -1049.7}, {30.0, 48.0}}, identifier: 'songs.tile.carols.bass-sb-song-silent-night.chords.chord.D', label: 'D'
+                                                  StaticText, 0x113225030, {{27.0, -997.7}, {31.7, 48.0}}, identifier: 'songs.tile.carols.bass-sb-song-silent-night.chords.chord.G', label: 'G'
+                                                  Other, 0x113225150, {{20.0, -942.7}, {24.0, 6.0}}, label: 'Medium'
+                                                  StaticText, 0x113225270, {{20.0, -929.7}, {87.3, 48.0}}, identifier: 'songs.tile.carols.bass-sb-song-silent-night.duration', label: '2:53'
+                                                  StaticText, 0x113225390, {{20.0, -874.7}, {144.0, 52.7}}, identifier: 'songs.tile.carols.bass-sb-song-silent-night.xp', label: '+30 XP'
+                                                Other, 0x1132254b0, {{131.0, -1183.7}, {22.0, 22.0}}, label: 'Timbre Pro'
+                                                  Image, 0x1132255d0, {{138.7, -1177.3}, {7.0, 9.7}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x1132256f0, {{120.0, -1157.7}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-song-silent-night', label: 'Hear it', value: Silent Night
+                                                Button, 0x113225810, {{101.3, -1099.7}, {66.7, 44.0}}, identifier: 'songs.versions.bass-sb-song-silent-night', label: 'Versions', value: Songs, Ukulele Son...
+                                                  Button, 0x113225930, {{101.3, -1099.7}, {66.7, 44.0}}
+                                                    Other, 0x113225a50, {{106.0, -1086.7}, {18.0, 18.0}}
+                                                    Image, 0x113225b70, {{119.3, -1088.0}, {21.0, 20.7}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x113225c90, {{101.3, -1099.7}, {66.7, 44.0}}, identifier: 'songs.tile.carols.bass-sb-song-silent-night.versions.more', label: '+3'
+                                                Button, 0x113225db0, {{182.0, -1257.7}, {148.0, 435.7}}, identifier: 'songs.carols.bass-sb-song-jingle-bells', label: 'Jingle Bells, Bass Songbook', value: Open, Easy, G C F D7
+                                                  Other, 0x113225ed0, {{193.0, -1231.3}, {126.0, 11.0}}
+                                                  StaticText, 0x113225ff0, {{245.6, -1217.5}, {73.3, 29.7}}, identifier: 'songs.tile.carols.bass-sb-song-jingle-bells.cover.title.0', label: 'Jingle'
+                                                  StaticText, 0x113226110, {{262.6, -1194.2}, {56.3, 29.7}}, identifier: 'songs.tile.carols.bass-sb-song-jingle-bells.cover.title.1', label: 'Bells'
+                                                  StaticText, 0x113226230, {{206.0, -1246.6}, {11.0, 10.3}}, identifier: 'songs.tile.carols.bass-sb-song-jingle-bells.cover.catalogue', label: '05'
+                                                  StaticText, 0x113226350, {{189.0, -1049.7}, {31.7, 48.0}}, identifier: 'songs.tile.carols.bass-sb-song-jingle-bells.chords.chord.G', label: 'G'
+                                                  StaticText, 0x113226470, {{238.7, -1049.7}, {30.7, 48.0}}, identifier: 'songs.tile.carols.bass-sb-song-jingle-bells.chords.chord.C', label: 'C'
+                                                  StaticText, 0x113226590, {{287.3, -1049.7}, {21.3, 48.0}}, identifier: 'songs.tile.carols.bass-sb-song-jingle-bells.chords.chord.F', label: 'F'
+                                                  StaticText, 0x1132266b0, {{189.0, -997.7}, {52.7, 48.0}}, identifier: 'songs.tile.carols.bass-sb-song-jingle-bells.chords.chord.D7', label: 'D7'
+                                                  Other, 0x1132267d0, {{182.0, -942.7}, {24.0, 6.0}}, label: 'Easy'
+                                                  StaticText, 0x1132268f0, {{182.0, -929.7}, {87.3, 48.0}}, identifier: 'songs.tile.carols.bass-sb-song-jingle-bells.duration', label: '2:36'
+                                                  StaticText, 0x113226a10, {{182.0, -874.7}, {144.0, 52.7}}, identifier: 'songs.tile.carols.bass-sb-song-jingle-bells.xp', label: '+30 XP'
+                                                Button, 0x113226b30, {{282.0, -1157.7}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-song-jingle-bells', label: 'Hear it', value: Jingle Bells
+                                                Button, 0x113226c50, {{263.3, -1099.7}, {66.7, 44.0}}, identifier: 'songs.versions.bass-sb-song-jingle-bells', label: 'Versions', value: Songs, Ukulele Son...
+                                                  Button, 0x113226d70, {{263.3, -1099.7}, {66.7, 44.0}}
+                                                    Other, 0x113226e90, {{268.0, -1086.7}, {18.0, 18.0}}
+                                                    Image, 0x113226fb0, {{281.3, -1088.0}, {21.0, 20.7}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x1132270d0, {{263.3, -1099.7}, {66.7, 44.0}}, identifier: 'songs.tile.carols.bass-sb-song-jingle-bells.versions.more', label: '+3'
+                                                Button, 0x1132271f0, {{349.1, -1242.6}, {137.8, 405.6}}, identifier: 'songs.carols.bass-sb-song-joy-to-the-world', label: 'Joy to the World, Bass Songbook', value: Pro, Medium, G D7 C
+                                                  Other, 0x113227310, {{359.4, -1218.1}, {117.3, 11.2}}
+                                                  StaticText, 0x113227430, {{359.4, -1204.3}, {106.7, 27.6}}, identifier: 'songs.tile.carols.bass-sb-song-joy-to-the-world.cover.title.0', label: 'Joy to the'
+                                                  StaticText, 0x113227550, {{359.4, -1182.6}, {65.8, 27.6}}, identifier: 'songs.tile.carols.bass-sb-song-joy-to-the-world.cover.title.1', label: 'World'
+                                                  StaticText, 0x113227670, {{466.3, -1232.3}, {10.2, 9.6}}, identifier: 'songs.tile.carols.bass-sb-song-joy-to-the-world.cover.catalogue', label: '74'
+                                                  StaticText, 0x113227790, {{355.6, -1049.0}, {29.5, 44.7}}, identifier: 'songs.tile.carols.bass-sb-song-joy-to-the-world.chords.chord.G', label: 'G'
+                                                  StaticText, 0x1132278b0, {{401.9, -1049.0}, {49.0, 44.7}}, identifier: 'songs.tile.carols.bass-sb-song-joy-to-the-world.chords.chord.D7', label: 'D7'
+                                                  StaticText, 0x1132279d0, {{355.6, -1000.6}, {28.5, 44.7}}, identifier: 'songs.tile.carols.bass-sb-song-joy-to-the-world.chords.chord.C', label: 'C'
+                                                  Other, 0x113227af0, {{349.1, -949.4}, {22.3, 5.6}}, label: 'Medium'
+                                                  StaticText, 0x113227c10, {{349.1, -937.3}, {81.3, 44.7}}, identifier: 'songs.tile.carols.bass-sb-song-joy-to-the-world.duration', label: '2:03'
+                                                  StaticText, 0x113227d30, {{349.1, -886.1}, {134.1, 49.0}}, identifier: 'songs.tile.carols.bass-sb-song-joy-to-the-world.xp', label: '+30 XP'
+                                                Other, 0x113227e50, {{452.4, -1173.7}, {20.5, 20.5}}, label: 'Timbre Pro'
+                                                  Image, 0x113227f70, {{459.6, -1167.8}, {6.5, 9.0}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x113228090, {{442.2, -1149.5}, {41.0, 41.0}}, identifier: 'songs.sample.bass-sb-song-joy-to-the-world', label: 'Hear it', value: Joy to the World
+                                                Button, 0x1132281b0, {{424.8, -1095.5}, {62.1, 41.0}}, identifier: 'songs.versions.bass-sb-song-joy-to-the-world', label: 'Versions', value: Songs, Ukulele Son...
+                                                  Button, 0x1132282d0, {{424.8, -1095.5}, {62.1, 41.0}}
+                                                    Other, 0x1132283f0, {{429.2, -1083.4}, {16.8, 16.8}}
+                                                    Image, 0x113228510, {{441.6, -1084.7}, {19.5, 19.2}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x113228630, {{424.8, -1095.5}, {62.1, 41.0}}, identifier: 'songs.tile.carols.bass-sb-song-joy-to-the-world.versions.more', label: '+3'
+                                                Button, 0x113228750, {{511.9, -1240.2}, {136.2, 400.8}}, identifier: 'songs.carols.bass-sb-song-deck-the-halls', label: 'Deck the Halls, Bass Songbook', value: Pro, Medium, C D7 ...
+                                                  Other, 0x113228870, {{522.0, -1171.9}, {79.7, 18.4}}
+                                                  StaticText, 0x113228990, {{522.1, -1151.0}, {79.7, 20.5}}, identifier: 'songs.tile.carols.bass-sb-song-deck-the-halls.cover.title.0', label: 'DECK THE'
+                                                  StaticText, 0x113228ab0, {{522.1, -1134.8}, {52.4, 20.5}}, identifier: 'songs.tile.carols.bass-sb-song-deck-the-halls.cover.title.1', label: 'HALLS'
+                                                  StaticText, 0x113228bd0, {{534.0, -1230.0}, {10.1, 9.5}}, identifier: 'songs.tile.carols.bass-sb-song-deck-the-halls.cover.catalogue', label: '71'
+                                                  StaticText, 0x113228cf0, {{518.4, -1048.9}, {28.2, 44.2}}, identifier: 'songs.tile.carols.bass-sb-song-deck-the-halls.chords.chord.C', label: 'C'
+                                                  StaticText, 0x113228e10, {{563.1, -1048.9}, {48.5, 44.2}}, identifier: 'songs.tile.carols.bass-sb-song-deck-the-halls.chords.chord.D7', label: 'D7'
+                                                  StaticText, 0x113228f30, {{518.4, -1001.0}, {29.1, 44.2}}, identifier: 'songs.tile.carols.bass-sb-song-deck-the-halls.chords.chord.G', label: 'G'
+                                                  StaticText, 0x113229050, {{564.1, -1001.0}, {48.1, 44.2}}, identifier: 'songs.tile.carols.bass-sb-song-deck-the-halls.chords.chord.A7', label: 'A7'
+                                                  Other, 0x113229170, {{511.9, -950.4}, {22.1, 5.5}}, label: 'Medium'
+                                                  StaticText, 0x113229290, {{511.9, -938.5}, {80.3, 44.2}}, identifier: 'songs.tile.carols.bass-sb-song-deck-the-halls.duration', label: '2:10'
+                                                  StaticText, 0x1132293b0, {{511.9, -887.9}, {132.5, 48.5}}, identifier: 'songs.tile.carols.bass-sb-song-deck-the-halls.xp', label: '+30 XP'
+                                                Other, 0x1132294d0, {{614.0, -1172.2}, {20.2, 20.2}}, label: 'Timbre Pro'
+                                                  Image, 0x1132295f0, {{621.1, -1166.3}, {6.4, 8.9}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x113229710, {{603.9, -1148.2}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-song-deck-the-halls', label: 'Hear it', value: Deck the Halls
+                                                Button, 0x113229830, {{586.7, -1094.9}, {61.3, 40.5}}, identifier: 'songs.versions.bass-sb-song-deck-the-halls', label: 'Versions', value: Songs, Ukulele Son...
+                                                  Button, 0x113229950, {{586.7, -1094.9}, {61.3, 40.5}}
+                                                    Other, 0x113229a70, {{591.0, -1082.9}, {16.6, 16.6}}
+                                                    Image, 0x113229b90, {{603.3, -1084.1}, {19.3, 19.0}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x113229cb0, {{586.7, -1094.9}, {61.3, 40.5}}, identifier: 'songs.tile.carols.bass-sb-song-deck-the-halls.versions.more', label: '+3'
+                                                Button, 0x113229dd0, {{673.9, -1240.2}, {136.2, 400.8}}, identifier: 'songs.carols.bass-sb-song-we-wish-you', label: 'We Wish You a Merry Christmas, Bass Songbook', value: Pro, Medium, G C D...
+                                                  Other, 0x113229ef0, {{684.0, -1216.0}, {115.9, 10.1}}
+                                                  StaticText, 0x11322a010, {{684.1, -1203.3}, {105.2, 19.0}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.cover.title.0', label: 'WE WISH YOU'
+                                                  StaticText, 0x11322a130, {{684.1, -1188.3}, {67.2, 19.0}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.cover.title.1', label: 'A MERRY'
+                                                  StaticText, 0x11322a250, {{684.1, -1173.4}, {92.0, 19.0}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.cover.title.2', label: 'CHRISTMAS'
+                                                  StaticText, 0x11322a370, {{696.0, -1230.0}, {10.1, 9.5}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.cover.catalogue', label: '72'
+                                                  StaticText, 0x11322a490, {{680.4, -1048.9}, {29.1, 44.2}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.chords.chord.G', label: 'G'
+                                                  StaticText, 0x11322a5b0, {{726.1, -1048.9}, {28.2, 44.2}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.chords.chord.C', label: 'C'
+                                                  StaticText, 0x11322a6d0, {{680.4, -1001.0}, {48.5, 44.2}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.chords.chord.D7', label: 'D7'
+                                                  StaticText, 0x11322a7f0, {{745.4, -1001.0}, {48.1, 44.2}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.chords.chord.A7', label: 'A7'
+                                                  Other, 0x11322a910, {{673.9, -950.4}, {22.1, 5.5}}, label: 'Medium'
+                                                  StaticText, 0x11322aa30, {{673.9, -938.5}, {80.3, 44.2}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.duration', label: '1:41'
+                                                  StaticText, 0x11322ab50, {{673.9, -887.9}, {132.5, 48.5}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.xp', label: '+30 XP'
+                                                Other, 0x11322ac70, {{776.0, -1172.2}, {20.2, 20.2}}, label: 'Timbre Pro'
+                                                  Image, 0x11322ad90, {{783.1, -1166.3}, {6.4, 8.9}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x11322aeb0, {{765.9, -1148.2}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-song-we-wish-you', label: 'Hear it', value: We Wish You a Merr...
+                                                Button, 0x11322afd0, {{748.7, -1094.9}, {61.3, 40.5}}, identifier: 'songs.versions.bass-sb-song-we-wish-you', label: 'Versions', value: Songs, Ukulele Son...
+                                                  Button, 0x11322b0f0, {{748.7, -1094.9}, {61.3, 40.5}}
+                                                    Other, 0x11322b210, {{753.0, -1082.9}, {16.6, 16.6}}
+                                                    Image, 0x11322b330, {{765.3, -1084.1}, {19.3, 19.0}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x11322b450, {{748.7, -1094.9}, {61.3, 40.5}}, identifier: 'songs.tile.carols.bass-sb-song-we-wish-you.versions.more', label: '+3'
+                                          Image, 0x11322b570, {{23.0, -639.3}, {22.0, 22.0}}, identifier: '3.circle.fill', label: '3.circle.fill'
+                                          StaticText, 0x11322b690, {{58.0, -694.0}, {242.3, 131.3}}, label: '3 chords or fewer'
+                                          ScrollView, 0x11322b7b0, {{0.0, -550.7}, {402.0, 435.7}}, identifier: 'songs.rail.few'
+                                            Other, 0x11322b8d0, {{20.0, -550.7}, {1282.0, 435.7}}
+                                              Other, 0x11322b9f0, {{20.0, -550.7}, {790.1, 420.6}}
+                                                Button, 0x11322bb10, {{20.0, -550.7}, {148.0, 383.7}}, identifier: 'songs.few.bass-sb-song-saints', label: 'When the Saints Go Marching In, Bass Songbook', value: Open, Easy, C G F
+                                                  Other, 0x103be7290, {{31.0, -524.3}, {126.0, 12.0}}
+                                                  StaticText, 0x103be27d0, {{55.3, -509.5}, {77.3, 20.7}}, identifier: 'songs.tile.few.bass-sb-song-saints.cover.title.0', label: 'When the'
+                                                  StaticText, 0x103b37610, {{55.2, -493.2}, {77.7, 20.7}}, identifier: 'songs.tile.few.bass-sb-song-saints.cover.title.1', label: 'Saints Go'
+                                                  StaticText, 0x103be6a50, {{46.3, -477.0}, {95.3, 20.7}}, identifier: 'songs.tile.few.bass-sb-song-saints.cover.title.2', label: 'Marching In'
+                                                  StaticText, 0x103b9c670, {{27.0, -342.7}, {30.7, 48.0}}, identifier: 'songs.tile.few.bass-sb-song-saints.chords.chord.C', label: 'C'
+                                                  StaticText, 0x103be4a30, {{75.7, -342.7}, {31.7, 48.0}}, identifier: 'songs.tile.few.bass-sb-song-saints.chords.chord.G', label: 'G'
+                                                  StaticText, 0x103be1f90, {{125.3, -342.7}, {21.3, 48.0}}, identifier: 'songs.tile.few.bass-sb-song-saints.chords.chord.F', label: 'F'
+                                                  Other, 0x103be1b70, {{20.0, -287.7}, {24.0, 6.0}}, label: 'Easy'
+                                                  StaticText, 0x103be0f10, {{20.0, -274.7}, {87.3, 48.0}}, identifier: 'songs.tile.few.bass-sb-song-saints.duration', label: '2:06'
+                                                  StaticText, 0x103be0af0, {{20.0, -219.7}, {144.0, 52.7}}, identifier: 'songs.tile.few.bass-sb-song-saints.xp', label: '+30 XP'
+                                                Button, 0x103be06d0, {{120.0, -450.7}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-song-saints', label: 'Hear it', value: When the Saints Go...
+                                                Button, 0x103be02b0, {{100.7, -392.7}, {67.3, 44.0}}, identifier: 'songs.versions.bass-sb-song-saints', label: 'Versions', value: Guitar, Songs, Uku...
+                                                  Button, 0x103bdfe90, {{100.7, -392.7}, {67.3, 44.0}}
+                                                    Image, 0x103bdfa70, {{96.2, -388.7}, {36.0, 36.0}}, label: 'render_guitar_acoustic'
+                                                    Other, 0x103be1330, {{120.3, -379.7}, {18.0, 18.0}}
+                                                    StaticText, 0x103be1750, {{100.7, -392.7}, {67.3, 44.0}}, identifier: 'songs.tile.few.bass-sb-song-saints.versions.more', label: '+4'
+                                                Button, 0x103bd4ed0, {{182.0, -550.7}, {148.0, 333.7}}, identifier: 'songs.few.bass-3-5', label: 'Ode to Joy on bass, Bass', value: Pro, Easy, G D
+                                                  Other, 0x103bd6170, {{193.0, -524.3}, {126.0, 11.0}}
+                                                  StaticText, 0x103ba90b0, {{193.1, -510.5}, {123.0, 25.7}}, identifier: 'songs.tile.few.bass-3-5.cover.title.0', label: 'ODE TO JOY'
+                                                  StaticText, 0x103bd6590, {{193.1, -490.3}, {93.3, 25.7}}, identifier: 'songs.tile.few.bass-3-5.cover.title.1', label: 'ON BASS'
+                                                  StaticText, 0x103bc0000, {{206.0, -539.6}, {11.0, 10.3}}, identifier: 'songs.tile.few.bass-3-5.cover.catalogue', label: '02'
+                                                  StaticText, 0x103ba8450, {{189.0, -392.7}, {31.7, 48.0}}, identifier: 'songs.tile.few.bass-3-5.chords.chord.G', label: 'G'
+                                                  StaticText, 0x103b9e640, {{238.7, -392.7}, {30.0, 48.0}}, identifier: 'songs.tile.few.bass-3-5.chords.chord.D', label: 'D'
+                                                  Other, 0x103bbf7c0, {{182.0, -337.7}, {24.0, 6.0}}, label: 'Easy'
+                                                  StaticText, 0x103bcea90, {{182.0, -324.7}, {87.3, 48.0}}, identifier: 'songs.tile.few.bass-3-5.duration', label: '2:40'
+                                                  StaticText, 0x103bce670, {{182.0, -269.7}, {144.0, 52.7}}, identifier: 'songs.tile.few.bass-3-5.xp', label: '+30 XP'
+                                                Other, 0x103bce250, {{293.0, -476.7}, {22.0, 22.0}}, label: 'Timbre Pro'
+                                                  Image, 0x103bcf2d0, {{300.7, -470.3}, {7.0, 9.7}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x103bceeb0, {{282.0, -450.7}, {44.0, 44.0}}, identifier: 'songs.sample.bass-3-5', label: 'Hear it', value: Ode to Joy on bass
+                                                Button, 0x103bbfbe0, {{349.1, -535.6}, {137.8, 405.6}}, identifier: 'songs.few.bass-sb-song-oh-susanna', label: 'Oh! Susanna, Bass Songbook', value: Pro, Easy, D7 G C
+                                                  Other, 0x103ba8c90, {{359.4, -511.1}, {117.3, 10.2}}
+                                                  StaticText, 0x103bcd1d0, {{359.4, -498.2}, {38.8, 27.6}}, identifier: 'songs.tile.few.bass-sb-song-oh-susanna.cover.title.0', label: 'Oh!'
+                                                  StaticText, 0x103b8d8a0, {{359.4, -476.5}, {92.2, 27.6}}, identifier: 'songs.tile.few.bass-sb-song-oh-susanna.cover.title.1', label: 'Susanna'
+                                                  StaticText, 0x103ba8030, {{371.5, -525.3}, {10.2, 9.6}}, identifier: 'songs.tile.few.bass-sb-song-oh-susanna.cover.catalogue', label: '07'
+                                                  StaticText, 0x103bcd810, {{355.6, -342.0}, {49.0, 44.7}}, identifier: 'songs.tile.few.bass-sb-song-oh-susanna.chords.chord.D7', label: 'D7'
+                                                  StaticText, 0x103ba94d0, {{421.4, -342.0}, {29.5, 44.7}}, identifier: 'songs.tile.few.bass-sb-song-oh-susanna.chords.chord.G', label: 'G'
+                                                  StaticText, 0x103bd7610, {{355.6, -293.6}, {28.5, 44.7}}, identifier: 'songs.tile.few.bass-sb-song-oh-susanna.chords.chord.C', label: 'C'
+                                                  Other, 0x103bd7a30, {{349.1, -242.4}, {22.3, 5.6}}, label: 'Easy'
+                                                  StaticText, 0x103bd7e50, {{349.1, -230.3}, {81.3, 44.7}}, identifier: 'songs.tile.few.bass-sb-song-oh-susanna.duration', label: '2:42'
+                                                  StaticText, 0x103bd71f0, {{349.1, -179.1}, {134.1, 49.0}}, identifier: 'songs.tile.few.bass-sb-song-oh-susanna.xp', label: '+30 XP'
+                                                Other, 0x103bd6dd0, {{452.4, -466.7}, {20.5, 20.5}}, label: 'Timbre Pro'
+                                                  Image, 0x103bd69b0, {{459.6, -460.8}, {6.5, 9.0}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x103bedab0, {{442.2, -442.5}, {41.0, 41.0}}, identifier: 'songs.sample.bass-sb-song-oh-susanna', label: 'Hear it', value: Oh! Susanna
+                                                Button, 0x103bedbd0, {{424.2, -388.5}, {62.7, 41.0}}, identifier: 'songs.versions.bass-sb-song-oh-susanna', label: 'Versions', value: Guitar, Songs, Uku...
+                                                  Button, 0x103bedcf0, {{424.2, -388.5}, {62.7, 41.0}}
+                                                    Image, 0x103bede10, {{420.0, -384.8}, {33.5, 33.5}}, label: 'render_guitar_acoustic'
+                                                    Other, 0x103bedf30, {{442.5, -376.4}, {16.8, 16.8}}
+                                                    StaticText, 0x103bee050, {{424.2, -388.5}, {62.7, 41.0}}, identifier: 'songs.tile.few.bass-sb-song-oh-susanna.versions.more', label: '+4'
+                                                Button, 0x103bee170, {{511.9, -533.2}, {136.2, 400.8}}, identifier: 'songs.few.bass-sb-song-camptown-races', label: 'Camptown Races, Bass Songbook', value: Pro, Easy, D7 G C
+                                                  Other, 0x103bee290, {{522.0, -509.0}, {115.9, 11.0}}
+                                                  StaticText, 0x103bee3b0, {{526.9, -495.4}, {111.0, 25.5}}, identifier: 'songs.tile.few.bass-sb-song-camptown-races.cover.title.0', label: 'Camptown'
+                                                  StaticText, 0x103bee4d0, {{578.1, -475.3}, {59.8, 25.5}}, identifier: 'songs.tile.few.bass-sb-song-camptown-races.cover.title.1', label: 'Races'
+                                                  StaticText, 0x103bee5f0, {{518.4, -341.9}, {48.5, 44.2}}, identifier: 'songs.tile.few.bass-sb-song-camptown-races.chords.chord.D7', label: 'D7'
+                                                  StaticText, 0x103bee710, {{583.4, -341.9}, {29.1, 44.2}}, identifier: 'songs.tile.few.bass-sb-song-camptown-races.chords.chord.G', label: 'G'
+                                                  StaticText, 0x103bee830, {{518.4, -294.0}, {28.2, 44.2}}, identifier: 'songs.tile.few.bass-sb-song-camptown-races.chords.chord.C', label: 'C'
+                                                  Other, 0x103bee950, {{511.9, -243.4}, {22.1, 5.5}}, label: 'Easy'
+                                                  StaticText, 0x103beea70, {{511.9, -231.5}, {80.3, 44.2}}, identifier: 'songs.tile.few.bass-sb-song-camptown-races.duration', label: '1:48'
+                                                  StaticText, 0x103beeb90, {{511.9, -180.9}, {132.5, 48.5}}, identifier: 'songs.tile.few.bass-sb-song-camptown-races.xp', label: '+30 XP'
+                                                Other, 0x103beecb0, {{614.0, -465.2}, {20.2, 20.2}}, label: 'Timbre Pro'
+                                                  Image, 0x103beedd0, {{621.1, -459.3}, {6.4, 8.9}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x103beeef0, {{603.9, -441.2}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-song-camptown-races', label: 'Hear it', value: Camptown Races
+                                                Button, 0x103bef010, {{586.7, -387.9}, {61.3, 40.5}}, identifier: 'songs.versions.bass-sb-song-camptown-races', label: 'Versions', value: Songs, Ukulele, Ma...
+                                                  Button, 0x103bef130, {{586.7, -387.9}, {61.3, 40.5}}
+                                                    Other, 0x103bef250, {{591.0, -375.9}, {16.6, 16.6}}
+                                                    Image, 0x103bef370, {{603.3, -377.1}, {19.3, 19.0}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x103bef490, {{586.7, -387.9}, {61.3, 40.5}}, identifier: 'songs.tile.few.bass-sb-song-camptown-races.versions.more', label: '+3'
+                                                Button, 0x103bef5b0, {{673.9, -535.3}, {136.2, 353.0}}, identifier: 'songs.few.bass-sb-orig-lantern-hill', label: 'Lantern Hill, Bass Songbook', value: Pro, Easy, C G D
+                                                  StaticText, 0x103bef6d0, {{719.2, -511.0}, {80.7, 27.3}}, identifier: 'songs.tile.few.bass-sb-orig-lantern-hill.cover.title.0', label: 'Lantern'
+                                                  StaticText, 0x103bef7f0, {{764.6, -489.5}, {35.3, 27.3}}, identifier: 'songs.tile.few.bass-sb-orig-lantern-hill.cover.title.1', label: 'Hill'
+                                                  StaticText, 0x103bef910, {{680.4, -344.0}, {28.2, 44.2}}, identifier: 'songs.tile.few.bass-sb-orig-lantern-hill.chords.chord.C', label: 'C'
+                                                  StaticText, 0x103befa30, {{725.1, -344.0}, {29.1, 44.2}}, identifier: 'songs.tile.few.bass-sb-orig-lantern-hill.chords.chord.G', label: 'G'
+                                                  StaticText, 0x103befb50, {{770.8, -344.0}, {27.6, 44.2}}, identifier: 'songs.tile.few.bass-sb-orig-lantern-hill.chords.chord.D', label: 'D'
+                                                  Other, 0x103befc70, {{673.9, -293.4}, {22.1, 5.5}}, label: 'Easy'
+                                                  StaticText, 0x103befd90, {{673.9, -281.4}, {80.3, 44.2}}, identifier: 'songs.tile.few.bass-sb-orig-lantern-hill.duration', label: '2:26'
+                                                  StaticText, 0x103befeb0, {{673.9, -230.8}, {132.5, 48.5}}, identifier: 'songs.tile.few.bass-sb-orig-lantern-hill.xp', label: '+30 XP'
+                                                Other, 0x103beffd0, {{776.0, -467.2}, {20.2, 20.2}}, label: 'Timbre Pro'
+                                                  Image, 0x103bf00f0, {{783.1, -461.4}, {6.4, 8.9}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x103bf0210, {{765.9, -443.3}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-orig-lantern-hill', label: 'Hear it', value: Lantern Hill
+                                                Button, 0x103bf0330, {{769.6, -390.0}, {40.5, 40.5}}, identifier: 'songs.versions.bass-sb-orig-lantern-hill', label: 'Versions', value: Originals, Ukulele...
+                                                  Button, 0x103bf0450, {{769.6, -390.0}, {40.5, 40.5}}
+                                                    Other, 0x103bf0570, {{775.7, -378.0}, {16.6, 16.6}}
+                                                    Image, 0x103bf0690, {{788.0, -379.2}, {19.3, 19.0}}, label: '10_ukulele_soprano_ukulele'
+                                          Image, 0x103bf07b0, {{4.0, -30.0}, {64.0, 64.0}}, label: 'render_bass_p4'
+                                          StaticText, 0x103bf08d0, {{62.0, -91.0}, {278.7, 131.3}}, label: 'Bass Songbook'
+                                          Image, 0x103bf09f0, {{65.7, 49.0}, {41.7, 39.7}}, identifier: 'star.fill', label: 'Favorite'
+                                          StaticText, 0x103bf0b10, {{65.7, 46.9}, {174.0, 48.0}}, label: '0 of 360'
+                                            StaticText, 0x103bf0c30, {{119.0, 46.9}, {26.0, 48.0}}, label: '0'
+                                            StaticText, 0x103bf0d50, {{145.0, 46.9}, {17.3, 48.0}}, label: ' / '
+                                            StaticText, 0x103bf0e70, {{162.3, 46.9}, {77.3, 48.0}}, label: '360'
+                                          ScrollView, 0x103bf0f90, {{0.0, 107.0}, {402.0, 643.7}}, identifier: 'songs.rail.bass-songbook'
+                                            Other, 0x103bf10b0, {{-9421.3, 107.0}, {19426.0, 643.7}}
+                                              Other, 0x103bf11d0, {{-343.4, 107.0}, {1108.2, 539.7}}
+                                                Button, 0x103bf12f0, {{-343.4, 124.4}, {136.2, 400.8}}, identifier: 'songs.song.bass-sb-std-royal-davids-city', label: 'Once in Royal David's City, Bass Songbook', value: Pro, Easy, C G D7
+                                                  StaticText, 0x103bf1410, {{-329.8, 148.8}, {108.9, 20.5}}, identifier: 'songs.tile.bass-sb-std-royal-davids-city.cover.title.0', label: 'Once in Royal'
+                                                  StaticText, 0x103bf1530, {{-322.7, 165.0}, {94.8, 20.5}}, identifier: 'songs.tile.bass-sb-std-royal-davids-city.cover.title.1', label: 'David's City'
+                                                  StaticText, 0x103bf1650, {{-337.0, 315.8}, {28.2, 44.2}}, identifier: 'songs.tile.bass-sb-std-royal-davids-city.chords.chord.C', label: 'C'
+                                                  StaticText, 0x103bf1770, {{-292.2, 315.8}, {29.1, 44.2}}, identifier: 'songs.tile.bass-sb-std-royal-davids-city.chords.chord.G', label: 'G'
+                                                  StaticText, 0x103bf1890, {{-337.0, 363.6}, {48.5, 44.2}}, identifier: 'songs.tile.bass-sb-std-royal-davids-city.chords.chord.D7', label: 'D7'
+                                                  Other, 0x103bf19b0, {{-343.4, 414.2}, {22.1, 5.5}}, label: 'Easy'
+                                                  StaticText, 0x103bf1ad0, {{-343.4, 426.2}, {80.3, 44.2}}, identifier: 'songs.tile.bass-sb-std-royal-davids-city.duration', label: '2:00'
+                                                  StaticText, 0x103bf1bf0, {{-343.4, 476.8}, {132.5, 48.5}}, identifier: 'songs.tile.bass-sb-std-royal-davids-city.xp', label: '+30 XP'
+                                                Other, 0x103bf1d10, {{-241.3, 192.5}, {20.2, 20.2}}, label: 'Timbre Pro'
+                                                  Image, 0x103bf1e30, {{-234.2, 198.3}, {6.4, 8.9}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x103bf1f50, {{-251.4, 216.4}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-std-royal-davids-city', label: 'Hear it', value: Once in Royal Davi...
+                                                Button, 0x103bf2070, {{-268.6, 269.8}, {61.3, 40.5}}, identifier: 'songs.versions.bass-sb-std-royal-davids-city', label: 'Versions', value: Standards & Classi...
+                                                  Button, 0x103bf2190, {{-268.6, 269.8}, {61.3, 40.5}}
+                                                    Image, 0x103bf22b0, {{-272.7, 273.5}, {33.1, 33.1}}, label: 'render_guitar_acoustic'
+                                                    Image, 0x103bf23d0, {{-252.0, 280.5}, {19.3, 19.0}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x103bf24f0, {{-268.6, 269.8}, {61.3, 40.5}}, identifier: 'songs.tile.bass-sb-std-royal-davids-city.versions.more', label: '+3'
+                                                Button, 0x103bf2610, {{-181.4, 128.6}, {136.2, 496.5}}, identifier: 'songs.song.bass-sb-std-bleak-midwinter', label: 'In the Bleak Midwinter, Bass Songbook', value: Pro, Medium, G Em ...
+                                                  Other, 0x103bf2730, {{-171.3, 152.8}, {115.9, 10.1}}
+                                                  StaticText, 0x103bf2850, {{-171.2, 165.5}, {112.9, 25.5}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.cover.title.0', label: 'In the Bleak'
+                                                  StaticText, 0x103bf2970, {{-171.2, 185.6}, {101.5, 25.5}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.cover.title.1', label: 'Midwinter'
+                                                  StaticText, 0x103bf2a90, {{-159.3, 138.8}, {10.1, 9.5}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.cover.catalogue', label: '58'
+                                                  StaticText, 0x103bf2bb0, {{-175.0, 319.9}, {29.1, 44.2}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.chords.chord.G', label: 'G'
+                                                  StaticText, 0x103bf2cd0, {{-129.3, 319.9}, {55.2, 44.2}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.chords.chord.Em', label: 'Em'
+                                                  StaticText, 0x103bf2df0, {{-175.0, 367.8}, {28.2, 44.2}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.chords.chord.C', label: 'C'
+                                                  StaticText, 0x103bf2f10, {{-130.2, 367.8}, {48.5, 44.2}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.chords.chord.D7', label: 'D7'
+                                                  StaticText, 0x103bf3030, {{-175.0, 415.6}, {61.3, 44.2}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.chords.chord.Am', label: 'Am'
+                                                  StaticText, 0x103bf3150, {{-175.0, 463.5}, {50.0, 44.2}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.chords.chord.G7', label: 'G7'
+                                                  StaticText, 0x103bf3270, {{-108.4, 463.5}, {27.6, 44.2}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.chords.chord.D', label: 'D'
+                                                  Other, 0x103bf3390, {{-181.4, 514.1}, {22.1, 5.5}}, label: 'Medium'
+                                                  StaticText, 0x103bf34b0, {{-181.4, 526.0}, {80.3, 44.2}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.duration', label: '2:37'
+                                                  StaticText, 0x103bf35d0, {{-181.4, 576.6}, {132.5, 48.5}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.xp', label: '+30 XP'
+                                                Other, 0x103bf36f0, {{-79.3, 196.7}, {20.2, 20.2}}, label: 'Timbre Pro'
+                                                  Image, 0x103bf3810, {{-72.2, 202.5}, {6.4, 8.9}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x103bf3930, {{-89.4, 220.6}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-std-bleak-midwinter', label: 'Hear it', value: In the Bleak Midwi...
+                                                Button, 0x103bf3a50, {{-106.6, 273.9}, {61.3, 40.5}}, identifier: 'songs.versions.bass-sb-std-bleak-midwinter', label: 'Versions', value: Standards & Classi...
+                                                  Button, 0x103bf3b70, {{-106.6, 273.9}, {61.3, 40.5}}
+                                                    Image, 0x103bf3c90, {{-110.7, 277.6}, {33.1, 33.1}}, label: 'render_guitar_acoustic'
+                                                    Image, 0x103bf3db0, {{-90.0, 284.7}, {19.3, 19.0}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x103bf3ed0, {{-106.6, 273.9}, {61.3, 40.5}}, identifier: 'songs.tile.bass-sb-std-bleak-midwinter.versions.more', label: '+3'
+                                                Button, 0x103bf3ff0, {{-24.2, 110.4}, {145.7, 428.9}}, identifier: 'songs.song.bass-sb-std-holly-and-ivy', label: 'The Holly and the Ivy, Bass Songbook', value: Pro, Medium, G C D7
+                                                  Other, 0x103bf4110, {{-13.3, 136.3}, {124.0, 11.8}}
+                                                  StaticText, 0x103bf4230, {{-13.2, 150.9}, {99.7, 23.6}}, identifier: 'songs.tile.bass-sb-std-holly-and-ivy.cover.title.0', label: 'THE HOLLY'
+                                                  StaticText, 0x103bf4350, {{-13.2, 169.5}, {118.5, 23.6}}, identifier: 'songs.tile.bass-sb-std-holly-and-ivy.cover.title.1', label: 'AND THE IVY'
+                                                  StaticText, 0x103bf4470, {{-17.3, 315.2}, {31.2, 47.2}}, identifier: 'songs.tile.bass-sb-std-holly-and-ivy.chords.chord.G', label: 'G'
+                                                  StaticText, 0x103bf4590, {{31.6, 315.2}, {30.2, 47.2}}, identifier: 'songs.tile.bass-sb-std-holly-and-ivy.chords.chord.C', label: 'C'
+                                                  StaticText, 0x103bf46b0, {{-17.3, 366.3}, {51.8, 47.2}}, identifier: 'songs.tile.bass-sb-std-holly-and-ivy.chords.chord.D7', label: 'D7'
+                                                  Other, 0x103bf47d0, {{-24.2, 420.5}, {23.6, 5.9}}, label: 'Medium'
+                                                  StaticText, 0x103bf48f0, {{-24.2, 433.3}, {86.0, 47.2}}, identifier: 'songs.tile.bass-sb-std-holly-and-ivy.duration', label: '1:53'
+                                                  StaticText, 0x103bf4a10, {{-24.2, 487.4}, {141.7, 51.8}}, identifier: 'songs.tile.bass-sb-std-holly-and-ivy.xp', label: '+30 XP'
+                                                Other, 0x103bf4b30, {{85.1, 183.2}, {21.7, 21.7}}, label: 'Timbre Pro'
+                                                  Image, 0x103bf4c50, {{92.6, 189.5}, {6.9, 9.5}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x103bf4d70, {{74.3, 208.8}, {43.3, 43.3}}, identifier: 'songs.sample.bass-sb-std-holly-and-ivy', label: 'Hear it', value: The Holly and the ...
+                                                Button, 0x103bf4e90, {{55.9, 265.9}, {65.6, 43.3}}, identifier: 'songs.versions.bass-sb-std-holly-and-ivy', label: 'Versions', value: Standards & Classi...
+                                                  Button, 0x103bf4fb0, {{55.9, 265.9}, {65.6, 43.3}}
+                                                    Image, 0x103bf50d0, {{51.4, 269.9}, {35.5, 35.4}}, label: 'render_guitar_acoustic'
+                                                    Image, 0x103bf51f0, {{73.6, 277.4}, {20.7, 20.3}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x103bf5310, {{55.9, 265.9}, {65.6, 43.3}}, identifier: 'songs.tile.bass-sb-std-holly-and-ivy.versions.more', label: '+3'
+                                                Button, 0x103bf5430, {{136.7, 107.0}, {148.0, 539.7}}, identifier: 'songs.song.bass-sb-std-angels-from-the-realms', label: 'Angels from the Realms of Glory, Bass Songbook', value: Pro, Medium, A D G...
+                                                  Other, 0x103bf5550, {{147.7, 133.3}, {126.0, 12.0}}
+                                                  StaticText, 0x103bf5670, {{161.8, 148.2}, {97.7, 20.7}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.cover.title.0', label: 'Angels from'
+                                                  StaticText, 0x103bf5790, {{156.5, 164.4}, {108.3, 20.7}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.cover.title.1', label: 'the Realms of'
+                                                  StaticText, 0x103bf58b0, {{188.7, 180.7}, {44.0, 20.7}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.cover.title.2', label: 'Glory'
+                                                  StaticText, 0x103bf59d0, {{143.7, 315.0}, {29.7, 48.0}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.chords.chord.A', label: 'A'
+                                                  StaticText, 0x103bf5af0, {{191.3, 315.0}, {30.0, 48.0}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.chords.chord.D', label: 'D'
+                                                  StaticText, 0x103bf5c10, {{239.3, 315.0}, {31.7, 48.0}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.chords.chord.G', label: 'G'
+                                                  StaticText, 0x103bf5d30, {{143.7, 367.0}, {52.3, 48.0}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.chords.chord.A7', label: 'A7'
+                                                  StaticText, 0x103bf5e50, {{143.7, 419.0}, {86.0, 48.0}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.chords.chord.Bm7', label: 'Bm7'
+                                                  StaticText, 0x103bf5f70, {{143.7, 471.0}, {45.3, 48.0}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.chords.chord.E7', label: 'E7'
+                                                  Other, 0x103bf6090, {{136.7, 526.0}, {24.0, 6.0}}, label: 'Medium'
+                                                  StaticText, 0x103bf61b0, {{136.7, 539.0}, {87.3, 48.0}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.duration', label: '1:55'
+                                                  StaticText, 0x103bf62d0, {{136.7, 594.0}, {144.0, 52.7}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.xp', label: '+30 XP'
+                                                Other, 0x103bf63f0, {{247.7, 181.0}, {22.0, 22.0}}, label: 'Timbre Pro'
+                                                  Image, 0x103bf6510, {{255.3, 187.3}, {7.0, 9.7}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x103bf6630, {{236.7, 207.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-std-angels-from-the-realms', label: 'Hear it', value: Angels from the Re...
+                                                Button, 0x103bf6750, {{218.0, 265.0}, {66.7, 44.0}}, identifier: 'songs.versions.bass-sb-std-angels-from-the-realms', label: 'Versions', value: Standards & Classi...
+                                                  Button, 0x103bf6870, {{218.0, 265.0}, {66.7, 44.0}}
+                                                    Image, 0x103bf6990, {{213.5, 269.0}, {36.0, 36.0}}, label: 'render_guitar_acoustic'
+                                                    Image, 0x103bf6ab0, {{236.0, 276.7}, {21.0, 20.7}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x103bf6bd0, {{218.0, 265.0}, {66.7, 44.0}}, identifier: 'songs.tile.bass-sb-std-angels-from-the-realms.versions.more', label: '+3'
+                                                Button, 0x103bf6cf0, {{301.0, 114.7}, {143.4, 472.4}}, identifier: 'songs.song.bass-sb-std-scotland-the-brave', label: 'Scotland the Brave, Bass Songbook', value: Pro, Medium, A7 D ...
+                                                  Other, 0x103bf6e10, {{311.6, 140.2}, {122.0, 11.6}}
+                                                  StaticText, 0x103bf6f30, {{311.9, 154.5}, {121.7, 26.8}}, identifier: 'songs.tile.bass-sb-std-scotland-the-brave.cover.title.0', label: 'SCOTLAND'
+                                                  StaticText, 0x103bf7050, {{316.7, 175.6}, {116.9, 26.8}}, identifier: 'songs.tile.bass-sb-std-scotland-the-brave.cover.title.1', label: 'THE BRAVE'
+                                                  StaticText, 0x103bf7170, {{307.8, 316.1}, {50.7, 46.5}}, identifier: 'songs.tile.bass-sb-std-scotland-the-brave.chords.chord.A7', label: 'A7'
+                                                  StaticText, 0x103bf7290, {{375.9, 316.1}, {29.1, 46.5}}, identifier: 'songs.tile.bass-sb-std-scotland-the-brave.chords.chord.D', label: 'D'
+                                                  StaticText, 0x103bf73b0, {{307.8, 366.5}, {30.7, 46.5}}, identifier: 'songs.tile.bass-sb-std-scotland-the-brave.chords.chord.G', label: 'G'
+                                                  StaticText, 0x103bf74d0, {{355.9, 366.5}, {28.7, 46.5}}, identifier: 'songs.tile.bass-sb-std-scotland-the-brave.chords.chord.A', label: 'A'
+                                                  StaticText, 0x103bf75f0, {{307.8, 416.9}, {43.9, 46.5}}, identifier: 'songs.tile.bass-sb-std-scotland-the-brave.chords.chord.E7', label: 'E7'
+                                                  Other, 0x103bf7710, {{301.0, 470.1}, {23.2, 5.8}}, label: 'Medium'
+                                                  StaticText, 0x103bf7830, {{301.0, 482.7}, {84.6, 46.5}}, identifier: 'songs.tile.bass-sb-std-scotland-the-brave.duration', label: '1:48'
+                                                  StaticText, 0x103bf7950, {{301.0, 536.0}, {139.5, 51.0}}, identifier: 'songs.tile.bass-sb-std-scotland-the-brave.xp', label: '+30 XP'
+                                                Other, 0x103bf7a70, {{408.5, 186.3}, {21.3, 21.3}}, label: 'Timbre Pro'
+                                                  Image, 0x103bf7b90, {{415.9, 192.5}, {6.8, 9.4}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x103bf7cb0, {{397.9, 211.5}, {42.6, 42.6}}, identifier: 'songs.sample.bass-sb-std-scotland-the-brave', label: 'Hear it', value: Scotland the Brave
+                                                Button, 0x103bf7dd0, {{379.8, 267.7}, {64.6, 42.6}}, identifier: 'songs.versions.bass-sb-std-scotland-the-brave', label: 'Versions', value: Standards & Classi...
+                                                  Button, 0x103bf7ef0, {{379.8, 267.7}, {64.6, 42.6}}
+                                                    Image, 0x103bf8010, {{375.4, 271.6}, {34.9, 34.9}}, label: 'render_guitar_acoustic'
+                                                    Image, 0x103bf8130, {{397.2, 279.0}, {20.3, 20.0}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x103bf8250, {{379.8, 267.7}, {64.6, 42.6}}, identifier: 'songs.tile.bass-sb-std-scotland-the-brave.versions.more', label: '+3'
+                                                Button, 0x103bf8370, {{466.6, 126.5}, {136.2, 448.7}}, identifier: 'songs.song.bass-sb-std-korobeiniki', label: 'Korobeiniki, Bass Songbook', value: Pro, Medium, Em Am...
+                                                  StaticText, 0x103bf8490, {{459.8, 91.9}, {153.6, 170.8}}, identifier: 'songs.tile.bass-sb-std-korobeiniki.cover.title.0', label: 'Korobeiniki'
+                                                  StaticText, 0x103bf85b0, {{473.0, 317.9}, {55.2, 44.2}}, identifier: 'songs.tile.bass-sb-std-korobeiniki.chords.chord.Em', label: 'Em'
+                                                  StaticText, 0x103bf86d0, {{473.0, 365.7}, {61.3, 44.2}}, identifier: 'songs.tile.bass-sb-std-korobeiniki.chords.chord.Am', label: 'Am'
+                                                  StaticText, 0x11322bc30, {{550.9, 365.7}, {45.1, 44.2}}, identifier: 'songs.tile.bass-sb-std-korobeiniki.chords.chord.B7', label: 'B7'
+                                                  StaticText, 0x11322bd50, {{473.0, 413.5}, {29.1, 44.2}}, identifier: 'songs.tile.bass-sb-std-korobeiniki.chords.chord.G', label: 'G'
+                                                  Other, 0x11322be70, {{466.6, 464.1}, {22.1, 5.5}}, label: 'Medium'
+                                                  StaticText, 0x11322bf90, {{466.6, 476.1}, {80.3, 44.2}}, identifier: 'songs.tile.bass-sb-std-korobeiniki.duration', label: '1:35'
+                                                  StaticText, 0x11322c0b0, {{466.6, 526.7}, {132.5, 48.5}}, identifier: 'songs.tile.bass-sb-std-korobeiniki.xp', label: '+30 XP'
+                                                Other, 0x11322c1d0, {{568.7, 194.6}, {20.2, 20.2}}, label: 'Timbre Pro'
+                                                  Image, 0x11322c2f0, {{575.8, 200.4}, {6.4, 8.9}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x11322c410, {{558.6, 218.5}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-std-korobeiniki', label: 'Hear it', value: Korobeiniki
+                                                Button, 0x11322c530, {{541.4, 271.9}, {61.3, 40.5}}, identifier: 'songs.versions.bass-sb-std-korobeiniki', label: 'Versions', value: Standards & Classi...
+                                                  Button, 0x11322c650, {{541.4, 271.9}, {61.3, 40.5}}
+                                                    Image, 0x11322c770, {{537.3, 275.5}, {33.1, 33.1}}, label: 'render_guitar_acoustic'
+                                                    Image, 0x11322c890, {{558.0, 282.6}, {19.3, 19.0}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x11322c9b0, {{541.4, 271.9}, {61.3, 40.5}}, identifier: 'songs.tile.bass-sb-std-korobeiniki.versions.more', label: '+3'
+                                                Button, 0x11322cad0, {{628.6, 126.5}, {136.2, 448.7}}, identifier: 'songs.song.bass-sb-std-blue-danube', label: 'The Blue Danube, Bass Songbook', value: Pro, Medium, G D7 ...
+                                                  StaticText, 0x11322cbf0, {{638.8, 150.9}, {100.6, 27.3}}, identifier: 'songs.tile.bass-sb-std-blue-danube.cover.title.0', label: 'THE BLUE'
+                                                  StaticText, 0x11322cd10, {{638.8, 172.3}, {93.5, 27.3}}, identifier: 'songs.tile.bass-sb-std-blue-danube.cover.title.1', label: 'DANUBE'
+                                                  StaticText, 0x11322ce30, {{635.0, 317.9}, {29.1, 44.2}}, identifier: 'songs.tile.bass-sb-std-blue-danube.chords.chord.G', label: 'G'
+                                                  StaticText, 0x11322cf50, {{680.7, 317.9}, {48.5, 44.2}}, identifier: 'songs.tile.bass-sb-std-blue-danube.chords.chord.D7', label: 'D7'
+                                                  StaticText, 0x11322d070, {{635.0, 365.7}, {41.7, 44.2}}, identifier: 'songs.tile.bass-sb-std-blue-danube.chords.chord.E7', label: 'E7'
+                                                  StaticText, 0x11322d190, {{693.3, 365.7}, {61.3, 44.2}}, identifier: 'songs.tile.bass-sb-std-blue-danube.chords.chord.Am', label: 'Am'
+                                                  StaticText, 0x11322d2b0, {{635.0, 413.5}, {48.1, 44.2}}, identifier: 'songs.tile.bass-sb-std-blue-danube.chords.chord.A7', label: 'A7'
+                                                  StaticText, 0x11322d3d0, {{699.7, 413.5}, {27.6, 44.2}}, identifier: 'songs.tile.bass-sb-std-blue-danube.chords.chord.D', label: 'D'
+                                                  Other, 0x11322d4f0, {{628.6, 464.1}, {22.1, 5.5}}, label: 'Medium'
+                                                  StaticText, 0x11322d610, {{628.6, 476.1}, {80.3, 44.2}}, identifier: 'songs.tile.bass-sb-std-blue-danube.duration', label: '1:52'
+                                                  StaticText, 0x11322d730, {{628.6, 526.7}, {132.5, 48.5}}, identifier: 'songs.tile.bass-sb-std-blue-danube.xp', label: '+30 XP'
+                                                Other, 0x11322d850, {{730.7, 194.6}, {20.2, 20.2}}, label: 'Timbre Pro'
+                                                  Image, 0x11322d970, {{737.8, 200.4}, {6.4, 8.9}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x11322da90, {{720.6, 218.5}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-std-blue-danube', label: 'Hear it', value: The Blue Danube
+                                                Button, 0x11322dd00, {{703.4, 271.9}, {61.3, 40.5}}, identifier: 'songs.versions.bass-sb-std-blue-danube', label: 'Versions', value: Standards & Classi...
+                                                  Button, 0x11322de20, {{703.4, 271.9}, {61.3, 40.5}}
+                                                    Image, 0x11322df40, {{699.3, 275.5}, {33.1, 33.1}}, label: 'render_guitar_acoustic'
+                                                    Image, 0x11322e060, {{720.0, 282.6}, {19.3, 19.0}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x11322e180, {{703.4, 271.9}, {61.3, 40.5}}, identifier: 'songs.tile.bass-sb-std-blue-danube.versions.more', label: '+3'
+                                          Image, 0x11322e4a0, {{25.0, 828.7}, {18.0, 23.3}}, identifier: 'flame.fill', label: 'Flame'
+                                          StaticText, 0x11322e5c0, {{58.0, 774.5}, {260.0, 131.3}}, label: 'Campfire & kids'
+                                          ScrollView, 0x11322e6e0, {{0.0, 918.0}, {402.0, 435.7}}, identifier: 'songs.rail.campfire'
+                                            Other, 0x11322e800, {{20.0, 918.0}, {958.0, 435.7}}
+                                              Other, 0x11322e920, {{20.0, 918.0}, {790.1, 418.2}}
+                                                Button, 0x11322ea40, {{20.0, 918.0}, {148.0, 383.7}}, identifier: 'songs.campfire.bass-sb-song-mary', label: 'Mary Had a Little Lamb, Bass Songbook', value: Open, Easy, G C
+                                                  Other, 0x11322eb60, {{31.0, 944.3}, {126.0, 12.0}}
+                                                  StaticText, 0x11322ec80, {{31.1, 959.2}, {119.7, 27.7}}, identifier: 'songs.tile.campfire.bass-sb-song-mary.cover.title.0', label: 'Mary Had a'
+                                                  StaticText, 0x11322eda0, {{31.1, 980.9}, {120.3, 27.7}}, identifier: 'songs.tile.campfire.bass-sb-song-mary.cover.title.1', label: 'Little Lamb'
+                                                  StaticText, 0x11322eec0, {{145.9, 929.1}, {11.0, 10.3}}, identifier: 'songs.tile.campfire.bass-sb-song-mary.cover.catalogue', label: '01'
+                                                  StaticText, 0x11322efe0, {{27.0, 1126.0}, {31.7, 48.0}}, identifier: 'songs.tile.campfire.bass-sb-song-mary.chords.chord.G', label: 'G'
+                                                  StaticText, 0x11322f100, {{76.7, 1126.0}, {30.7, 48.0}}, identifier: 'songs.tile.campfire.bass-sb-song-mary.chords.chord.C', label: 'C'
+                                                  Other, 0x11322f220, {{20.0, 1181.0}, {24.0, 6.0}}, label: 'Easy'
+                                                  StaticText, 0x11322f340, {{20.0, 1194.0}, {87.3, 48.0}}, identifier: 'songs.tile.campfire.bass-sb-song-mary.duration', label: '1:54'
+                                                  StaticText, 0x11322f460, {{20.0, 1249.0}, {144.0, 52.7}}, identifier: 'songs.tile.campfire.bass-sb-song-mary.xp', label: '+30 XP'
+                                                Button, 0x11322f580, {{120.0, 1018.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-song-mary', label: 'Hear it', value: Mary Had a Little ...
+                                                Button, 0x11322f6a0, {{92.3, 1076.0}, {75.7, 44.0}}, identifier: 'songs.versions.bass-sb-song-mary', label: 'Versions', value: Guitar, Songs, Bas...
+                                                  Button, 0x11322f7c0, {{92.3, 1076.0}, {75.7, 44.0}}
+                                                    Image, 0x11322f8e0, {{87.8, 1080.0}, {36.0, 36.0}}, label: 'render_guitar_acoustic'
+                                                    Other, 0x11322fa00, {{112.0, 1089.0}, {18.0, 18.0}}
+                                                    StaticText, 0x11322fb20, {{92.3, 1076.0}, {75.7, 44.0}}, identifier: 'songs.tile.campfire.bass-sb-song-mary.versions.more', label: '+10'
+                                                Button, 0x11322fc40, {{182.0, 918.0}, {148.0, 383.7}}, identifier: 'songs.campfire.bass-sb-song-twinkle', label: 'Twinkle, Twinkle, Little Star, Bass Songbook', value: Open, Easy, C G D
+                                                  Other, 0x11322fd60, {{193.0, 944.3}, {126.0, 12.0}}
+                                                  StaticText, 0x11322fe80, {{193.1, 959.2}, {65.3, 20.7}}, identifier: 'songs.tile.campfire.bass-sb-song-twinkle.cover.title.0', label: 'Twinkle,'
+                                                  StaticText, 0x11322ffa0, {{193.1, 975.4}, {109.3, 20.7}}, identifier: 'songs.tile.campfire.bass-sb-song-twinkle.cover.title.1', label: 'Twinkle, Little'
+                                                  StaticText, 0x1132300c0, {{193.1, 991.7}, {33.0, 20.7}}, identifier: 'songs.tile.campfire.bass-sb-song-twinkle.cover.title.2', label: 'Star'
+                                                  StaticText, 0x1132301e0, {{189.0, 1126.0}, {30.7, 48.0}}, identifier: 'songs.tile.campfire.bass-sb-song-twinkle.chords.chord.C', label: 'C'
+                                                  StaticText, 0x113230300, {{237.7, 1126.0}, {31.7, 48.0}}, identifier: 'songs.tile.campfire.bass-sb-song-twinkle.chords.chord.G', label: 'G'
+                                                  StaticText, 0x113230420, {{287.3, 1126.0}, {30.0, 48.0}}, identifier: 'songs.tile.campfire.bass-sb-song-twinkle.chords.chord.D', label: 'D'
+                                                  Other, 0x113230540, {{182.0, 1181.0}, {24.0, 6.0}}, label: 'Easy'
+                                                  StaticText, 0x113230660, {{182.0, 1194.0}, {87.3, 48.0}}, identifier: 'songs.tile.campfire.bass-sb-song-twinkle.duration', label: '2:06'
+                                                  StaticText, 0x113230780, {{182.0, 1249.0}, {144.0, 52.7}}, identifier: 'songs.tile.campfire.bass-sb-song-twinkle.xp', label: '+30 XP'
+                                                Button, 0x1132308a0, {{282.0, 1018.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-song-twinkle', label: 'Hear it', value: Twinkle, Twinkle, ...
+                                                Button, 0x1132309c0, {{262.7, 1076.0}, {67.3, 44.0}}, identifier: 'songs.versions.bass-sb-song-twinkle', label: 'Versions', value: Songs, Ukulele, Vi...
+                                                  Button, 0x113230ae0, {{262.7, 1076.0}, {67.3, 44.0}}
+                                                    Other, 0x113230c00, {{267.3, 1089.0}, {18.0, 18.0}}
+                                                    Image, 0x113230d20, {{280.7, 1087.7}, {21.0, 20.7}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x113230e40, {{262.7, 1076.0}, {67.3, 44.0}}, identifier: 'songs.tile.campfire.bass-sb-song-twinkle.versions.more', label: '+4'
+                                                Button, 0x113230f60, {{349.1, 929.5}, {137.8, 310.6}}, identifier: 'songs.campfire.bass-sb-song-frere-jacques', label: 'Frère Jacques, Bass Songbook', value: Open, Easy, G
+                                                  Other, 0x113231080, {{359.4, 954.0}, {117.3, 11.2}}
+                                                  StaticText, 0x1132311a0, {{359.4, 967.8}, {54.6, 27.6}}, identifier: 'songs.tile.campfire.bass-sb-song-frere-jacques.cover.title.0', label: 'Frère'
+                                                  StaticText, 0x1132312c0, {{359.4, 989.6}, {91.2, 27.6}}, identifier: 'songs.tile.campfire.bass-sb-song-frere-jacques.cover.title.1', label: 'Jacques'
+                                                  StaticText, 0x1132313e0, {{349.1, 1076.6}, {42.5, 44.7}}, identifier: 'songs.tile.campfire.bass-sb-song-frere-jacques.chords.chord.G', label: 'G'
+                                                  Other, 0x113231500, {{349.1, 1127.8}, {22.3, 5.6}}, label: 'Easy'
+                                                  StaticText, 0x113231620, {{349.1, 1139.9}, {81.3, 44.7}}, identifier: 'songs.tile.campfire.bass-sb-song-frere-jacques.duration', label: '1:54'
+                                                  StaticText, 0x113231740, {{349.1, 1191.1}, {134.1, 49.0}}, identifier: 'songs.tile.campfire.bass-sb-song-frere-jacques.xp', label: '+30 XP'
+                                                Button, 0x113231860, {{442.2, 1022.6}, {41.0, 41.0}}, identifier: 'songs.sample.bass-sb-song-frere-jacques', label: 'Hear it', value: Frère Jacques
+                                                Button, 0x113231980, {{424.8, 1076.6}, {62.1, 41.0}}, identifier: 'songs.versions.bass-sb-song-frere-jacques', label: 'Versions', value: Songs, Ukulele Son...
+                                                  Button, 0x113231aa0, {{424.8, 1076.6}, {62.1, 41.0}}
+                                                    Other, 0x113231bc0, {{429.2, 1088.7}, {16.8, 16.8}}
+                                                    Image, 0x113231ce0, {{441.6, 1087.5}, {19.5, 19.2}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x113231e00, {{424.8, 1076.6}, {62.1, 41.0}}, identifier: 'songs.tile.campfire.bass-sb-song-frere-jacques.versions.more', label: '+3'
+                                                Button, 0x113231f20, {{511.9, 935.4}, {136.2, 400.8}}, identifier: 'songs.campfire.bass-sb-song-old-macdonald', label: 'Old MacDonald Had a Farm, Bass Songbook', value: Pro, Easy, G D7 C
+                                                  Other, 0x113232040, {{522.0, 959.7}, {115.9, 11.0}}
+                                                  StaticText, 0x113232160, {{566.4, 973.3}, {27.3, 19.0}}, identifier: 'songs.tile.campfire.bass-sb-song-old-macdonald.cover.title.0', label: 'Old'
+                                                  StaticText, 0x113232280, {{537.1, 988.3}, {85.9, 19.0}}, identifier: 'songs.tile.campfire.bass-sb-song-old-macdonald.cover.title.1', label: 'MacDonald'
+                                                  StaticText, 0x1132323a0, {{539.1, 1003.2}, {81.9, 19.0}}, identifier: 'songs.tile.campfire.bass-sb-song-old-macdonald.cover.title.2', label: 'Had a Farm'
+                                                  StaticText, 0x1132324c0, {{518.4, 1126.8}, {29.1, 44.2}}, identifier: 'songs.tile.campfire.bass-sb-song-old-macdonald.chords.chord.G', label: 'G'
+                                                  StaticText, 0x1132325e0, {{564.1, 1126.8}, {48.5, 44.2}}, identifier: 'songs.tile.campfire.bass-sb-song-old-macdonald.chords.chord.D7', label: 'D7'
+                                                  StaticText, 0x113232700, {{518.4, 1174.6}, {28.2, 44.2}}, identifier: 'songs.tile.campfire.bass-sb-song-old-macdonald.chords.chord.C', label: 'C'
+                                                  Other, 0x113232820, {{511.9, 1225.2}, {22.1, 5.5}}, label: 'Easy'
+                                                  StaticText, 0x113232940, {{511.9, 1237.2}, {80.3, 44.2}}, identifier: 'songs.tile.campfire.bass-sb-song-old-macdonald.duration', label: '2:36'
+                                                  StaticText, 0x113232a60, {{511.9, 1287.8}, {132.5, 48.5}}, identifier: 'songs.tile.campfire.bass-sb-song-old-macdonald.xp', label: '+30 XP'
+                                                Other, 0x113232b80, {{614.0, 1003.5}, {20.2, 20.2}}, label: 'Timbre Pro'
+                                                  Image, 0x113232ca0, {{621.1, 1009.3}, {6.4, 8.9}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x113232dc0, {{603.9, 1027.4}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-song-old-macdonald', label: 'Hear it', value: Old MacDonald Had ...
+                                                Button, 0x113232ee0, {{586.7, 1080.8}, {61.3, 40.5}}, identifier: 'songs.versions.bass-sb-song-old-macdonald', label: 'Versions', value: Songs, Ukulele Son...
+                                                  Button, 0x113233000, {{586.7, 1080.8}, {61.3, 40.5}}
+                                                    Other, 0x113233120, {{591.0, 1092.7}, {16.6, 16.6}}
+                                                    Image, 0x113233240, {{603.3, 1091.5}, {19.3, 19.0}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x113233360, {{586.7, 1080.8}, {61.3, 40.5}}, identifier: 'songs.tile.campfire.bass-sb-song-old-macdonald.versions.more', label: '+3'
+                                                Button, 0x113233480, {{673.9, 935.4}, {136.2, 400.8}}, identifier: 'songs.campfire.bass-sb-song-bobby-shafto', label: 'Bobby Shafto, Bass Songbook', value: Pro, Easy, D7 G C
+                                                  Other, 0x1132335a0, {{684.0, 959.7}, {115.9, 11.0}}
+                                                  StaticText, 0x1132336c0, {{707.2, 973.3}, {69.6, 27.3}}, identifier: 'songs.tile.campfire.bass-sb-song-bobby-shafto.cover.title.0', label: 'Bobby'
+                                                  StaticText, 0x1132337e0, {{706.4, 994.8}, {71.1, 27.3}}, identifier: 'songs.tile.campfire.bass-sb-song-bobby-shafto.cover.title.1', label: 'Shafto'
+                                                  StaticText, 0x113233900, {{680.4, 1126.8}, {48.5, 44.2}}, identifier: 'songs.tile.campfire.bass-sb-song-bobby-shafto.chords.chord.D7', label: 'D7'
+                                                  StaticText, 0x113233a20, {{745.4, 1126.8}, {29.1, 44.2}}, identifier: 'songs.tile.campfire.bass-sb-song-bobby-shafto.chords.chord.G', label: 'G'
+                                                  StaticText, 0x113233b40, {{680.4, 1174.6}, {28.2, 44.2}}, identifier: 'songs.tile.campfire.bass-sb-song-bobby-shafto.chords.chord.C', label: 'C'
+                                                  Other, 0x113233c60, {{673.9, 1225.2}, {22.1, 5.5}}, label: 'Easy'
+                                                  StaticText, 0x113233d80, {{673.9, 1237.2}, {80.3, 44.2}}, identifier: 'songs.tile.campfire.bass-sb-song-bobby-shafto.duration', label: '1:46'
+                                                  StaticText, 0x113233ea0, {{673.9, 1287.8}, {132.5, 48.5}}, identifier: 'songs.tile.campfire.bass-sb-song-bobby-shafto.xp', label: '+30 XP'
+                                                Other, 0x113233fc0, {{776.0, 1003.5}, {20.2, 20.2}}, label: 'Timbre Pro'
+                                                  Image, 0x1132340e0, {{783.1, 1009.3}, {6.4, 8.9}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x113234200, {{765.9, 1027.4}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-song-bobby-shafto', label: 'Hear it', value: Bobby Shafto
+                                                Button, 0x113234320, {{748.7, 1080.8}, {61.3, 40.5}}, identifier: 'songs.versions.bass-sb-song-bobby-shafto', label: 'Versions', value: Songs, Ukulele Son...
+                                                  Button, 0x113234440, {{748.7, 1080.8}, {61.3, 40.5}}
+                                                    Other, 0x113234560, {{753.0, 1092.7}, {16.6, 16.6}}
+                                                    Image, 0x113234680, {{765.3, 1091.5}, {19.3, 19.0}}, label: '10_ukulele_soprano_ukulele'
+                                                    StaticText, 0x1132347a0, {{748.7, 1080.8}, {61.3, 40.5}}, identifier: 'songs.tile.campfire.bass-sb-song-bobby-shafto.versions.more', label: '+3'
+                                          Image, 0x1132348c0, {{4.0, 1405.7}, {64.0, 64.0}}, label: 'render_bass_p4'
+                                          StaticText, 0x1132349e0, {{62.0, 1377.5}, {123.7, 65.7}}, label: 'Bass'
+                                          Image, 0x113234b00, {{65.7, 1452.0}, {41.7, 39.7}}, identifier: 'star.fill', label: 'Favorite'
+                                          StaticText, 0x113234c20, {{65.7, 1449.7}, {122.7, 48.0}}, label: '0 of 9'
+                                            StaticText, 0x113234d40, {{119.0, 1449.7}, {26.0, 48.0}}, label: '0'
+                                            StaticText, 0x113234e60, {{145.0, 1449.7}, {17.3, 48.0}}, label: ' / '
+                                            StaticText, 0x113234f80, {{162.3, 1449.7}, {26.0, 48.0}}, label: '9'
+                                          ScrollView, 0x1132350a0, {{0.0, 1509.7}, {402.0, 418.7}}, identifier: 'songs.rail.bass'
+                                            Other, 0x1132351c0, {{20.0, 1509.7}, {472.0, 418.7}}
+                                              Other, 0x1132352e0, {{20.0, 1509.7}, {466.9, 418.7}}
+                                                Button, 0x113235400, {{20.0, 1509.7}, {148.0, 418.7}}, identifier: 'songs.song.bass-1-6', label: 'Mary Had a Little Lamb, Bass', value: Locked, Finish Mee...
+                                                  Other, 0x113235520, {{31.0, 1536.0}, {126.0, 11.0}}
+                                                  StaticText, 0x113235640, {{33.0, 1549.8}, {122.0, 24.0}}, identifier: 'songs.tile.bass-1-6.cover.title.0', label: 'MARY HAD A'
+                                                  StaticText, 0x113235760, {{34.8, 1568.7}, {118.3, 24.0}}, identifier: 'songs.tile.bass-1-6.cover.title.1', label: 'LITTLE LAMB'
+                                                  StaticText, 0x113235880, {{44.0, 1520.8}, {11.0, 10.3}}, identifier: 'songs.tile.bass-1-6.cover.catalogue', label: '01'
+                                                  Image, 0x1132359a0, {{29.3, 1742.0}, {7.3, 10.0}}, identifier: 'lock.fill', label: 'Lock'
+                                                  StaticText, 0x113235ac0, {{43.0, 1721.7}, {103.3, 75.0}}, label: 'Finish Meet your bass'
+                                                  Other, 0x113235be0, {{20.0, 1807.7}, {24.0, 6.0}}, label: 'Easy'
+                                                  StaticText, 0x113235d00, {{20.0, 1820.7}, {87.3, 48.0}}, identifier: 'songs.tile.bass-1-6.duration', label: '2:11'
+                                                  StaticText, 0x113235e20, {{20.0, 1875.7}, {144.0, 52.7}}, identifier: 'songs.tile.bass-1-6.xp', label: '+30 XP'
+                                                Button, 0x113235f40, {{120.0, 1609.7}, {44.0, 44.0}}, identifier: 'songs.sample.bass-1-6', label: 'Hear it', value: Mary Had a Little ...
+                                                Button, 0x113236060, {{92.3, 1667.7}, {75.7, 44.0}}, identifier: 'songs.versions.bass-1-6', label: 'Versions', value: Guitar, Songs, Vio...
+                                                  Button, 0x113236180, {{92.3, 1667.7}, {75.7, 44.0}}
+                                                    Image, 0x1132362a0, {{87.8, 1671.7}, {36.0, 36.0}}, label: 'render_guitar_acoustic'
+                                                    Other, 0x1132363c0, {{112.0, 1680.7}, {18.0, 18.0}}
+                                                    StaticText, 0x1132364e0, {{92.3, 1667.7}, {75.7, 44.0}}, identifier: 'songs.tile.bass-1-6.versions.more', label: '+10'
+                                                Button, 0x113236600, {{182.0, 1509.7}, {148.0, 333.7}}, identifier: 'songs.song.bass-3-5', label: 'Ode to Joy on bass, Bass', value: Pro, Easy, G D
+                                                  Other, 0x113236720, {{193.0, 1536.0}, {126.0, 11.0}}
+                                                  StaticText, 0x113236840, {{193.1, 1549.8}, {123.0, 25.7}}, identifier: 'songs.tile.bass-3-5.cover.title.0', label: 'ODE TO JOY'
+                                                  StaticText, 0x113236960, {{193.1, 1570.0}, {93.3, 25.7}}, identifier: 'songs.tile.bass-3-5.cover.title.1', label: 'ON BASS'
+                                                  StaticText, 0x113236a80, {{206.0, 1520.8}, {11.0, 10.3}}, identifier: 'songs.tile.bass-3-5.cover.catalogue', label: '02'
+                                                  StaticText, 0x113236ba0, {{189.0, 1667.7}, {31.7, 48.0}}, identifier: 'songs.tile.bass-3-5.chords.chord.G', label: 'G'
+                                                  StaticText, 0x113236cc0, {{238.7, 1667.7}, {30.0, 48.0}}, identifier: 'songs.tile.bass-3-5.chords.chord.D', label: 'D'
+                                                  Other, 0x113236de0, {{182.0, 1722.7}, {24.0, 6.0}}, label: 'Easy'
+                                                  StaticText, 0x113236f00, {{182.0, 1735.7}, {87.3, 48.0}}, identifier: 'songs.tile.bass-3-5.duration', label: '2:40'
+                                                  StaticText, 0x113237020, {{182.0, 1790.7}, {144.0, 52.7}}, identifier: 'songs.tile.bass-3-5.xp', label: '+30 XP'
+                                                Other, 0x113237140, {{293.0, 1583.7}, {22.0, 22.0}}, label: 'Timbre Pro'
+                                                  Image, 0x113237260, {{300.7, 1590.0}, {7.0, 9.7}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x113237380, {{282.0, 1609.7}, {44.0, 44.0}}, identifier: 'songs.sample.bass-3-5', label: 'Hear it', value: Ode to Joy on bass
+                                                Button, 0x1132374a0, {{349.1, 1523.0}, {137.8, 359.0}}, identifier: 'songs.song.bass-5-4', label: 'Walking the blues in A, Bass', value: Pro, Medium, E7 D7...
+                                                  Other, 0x1132375c0, {{359.4, 1547.5}, {117.3, 10.2}}
+                                                  StaticText, 0x1132376e0, {{359.4, 1560.4}, {112.6, 23.9}}, identifier: 'songs.tile.bass-5-4.cover.title.0', label: 'Walking the'
+                                                  StaticText, 0x113237800, {{359.4, 1579.2}, {91.2, 23.9}}, identifier: 'songs.tile.bass-5-4.cover.title.1', label: 'blues in A'
+                                                  StaticText, 0x113237920, {{371.5, 1533.3}, {10.2, 9.6}}, identifier: 'songs.tile.bass-5-4.cover.catalogue', label: '03'
+                                                  StaticText, 0x113237a40, {{355.6, 1670.1}, {42.2, 44.7}}, identifier: 'songs.tile.bass-5-4.chords.chord.E7', label: 'E7'
+                                                  StaticText, 0x113237b60, {{414.6, 1670.1}, {49.0, 44.7}}, identifier: 'songs.tile.bass-5-4.chords.chord.D7', label: 'D7'
+                                                  StaticText, 0x113237c80, {{355.6, 1718.5}, {48.7, 44.7}}, identifier: 'songs.tile.bass-5-4.chords.chord.A7', label: 'A7'
+                                                  Other, 0x113237da0, {{349.1, 1769.7}, {22.3, 5.6}}, label: 'Medium'
+                                                  StaticText, 0x113237ec0, {{349.1, 1781.8}, {81.3, 44.7}}, identifier: 'songs.tile.bass-5-4.duration', label: '2:20'
+                                                  StaticText, 0x113237fe0, {{349.1, 1833.0}, {134.1, 49.0}}, identifier: 'songs.tile.bass-5-4.xp', label: '+30 XP'
+                                                Other, 0x113238100, {{452.4, 1591.9}, {20.5, 20.5}}, label: 'Timbre Pro'
+                                                  Image, 0x113238220, {{459.6, 1597.8}, {6.5, 9.0}}, identifier: 'lock.fill', label: 'Lock'
+                                                Button, 0x113238340, {{442.2, 1616.1}, {41.0, 41.0}}, identifier: 'songs.sample.bass-5-4', label: 'Hear it', value: Walking the blues ...
+                                      Other, 0x113238460, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x113238580, {{0.0, 726.2}, {402.0, 147.8}}
+                                      Other, 0x1132386a0, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x1132387c0, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Image, 0x1132388e0, {{-120.0, 731.0}, {642.0, 286.0}}, identifier: 'AdditionalDimmingOverlay'
+                                          Other, 0x113238a00, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x113238b20, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Other, 0x113238c40, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x113238d60, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x113238e80, {{0.0, 726.2}, {402.0, 147.8}}
+                                      Other, 0x113238fa0, {{369.0, 62.0}, {30.0, 729.0}}, label: 'Vertical scroll bar, 9 pages', value: 64%
+                                        Other, 0x1132390c0, {{396.0, 459.0}, {3.0, 101.0}}
+                                      Other, 0x1132391e0, {{369.0, 62.0}, {30.0, 729.0}}, label: 'Vertical scroll bar, 9 pages', value: 64%
+                                        Other, 0x1131e3010, {{396.0, 459.0}, {3.0, 101.0}}
+                                    Other, 0x1131e2bf0, {{0.0, 0.0}, {402.0, 80.0}}
+                            Other, 0x1131e27d0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x1131e1d90, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x1131e1970, {{0.0, 791.0}, {402.0, 83.0}}
+                Other, 0x1131e1550, {{0.0, 791.0}, {402.0, 83.0}}
+                  Other, 0x1131e1130, {{0.0, 0.0}, {402.0, 874.0}}
+                    TabBar, 0x1131e06b0, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar'
+                      Other, 0x1131e0290, {{21.0, 791.0}, {360.0, 62.0}}
+                        Other, 0x1131e21b0, {{21.0, 791.0}, {78.0, 54.0}}
+                        Other, 0x113239300, {{21.0, 791.0}, {360.0, 62.0}}
+                          Button, 0x113239420, {{25.0, 795.0}, {78.0, 54.0}}, identifier: 'gauge.with.needle', label: 'Tune'
+                            Image, 0x113239540, {{50.0, 801.3}, {27.3, 27.3}}, identifier: 'gauge.with.needle.fill', label: 'gauge.with.needle.fill'
+                          Button, 0x113239660, {{93.5, 795.0}, {78.0, 54.0}}, identifier: 'graduationcap', label: 'Learn'
+                            Image, 0x113239780, {{114.5, 801.7}, {36.7, 31.3}}, identifier: 'graduationcap.fill', label: 'itunes u'
+                          Button, 0x1132398a0, {{162.0, 795.0}, {78.0, 54.0}}, identifier: 'music.note.list', label: 'Songs', Selected
+                            Image, 0x1132399c0, {{186.0, 801.7}, {29.3, 27.0}}, identifier: 'music.note.list', label: 'playlist'
+                          Button, 0x113239ae0, {{230.5, 795.0}, {78.0, 54.0}}, identifier: 'metronome', label: 'Practice'
+                            Image, 0x113239c00, {{255.5, 801.7}, {28.7, 26.0}}, identifier: 'metronome.fill', label: 'metronome.fill'
+                          Button, 0x113239d20, {{299.0, 795.0}, {78.0, 54.0}}, identifier: 'chart.bar', label: 'Progress'
+                            Image, 0x113204080, {{321.0, 802.3}, {35.0, 25.3}}, identifier: 'chart.bar.fill', label: 'chart column'
+                        Other, 0x1131e22d0, {{162.0, 795.0}, {78.0, 54.0}}
+                          Other, 0x1131e23f0, {{162.0, 795.0}, {78.0, 54.0}}
+                            Other, 0x1131e3850, {{162.0, 795.0}, {78.0, 54.0}}
+                            Other, 0x1131e3970, {{162.0, 795.0}, {78.0, 54.0}}
+                              Other, 0x1131e3a90, {{162.0, 795.0}, {78.0, 54.0}}
+                                Other, 0x1131e3bb0, {{162.0, 795.0}, {78.0, 54.0}}
+                                  Other, 0x1131e3cd0, {{162.0, 795.0}, {78.0, 54.0}}
+                                Other, 0x1131e3df0, {{162.0, 795.0}, {78.0, 54.0}}
+                              Other, 0x1131e3f10, {{162.0, 795.0}, {78.0, 54.0}}
+                  Other, 0x1131e4030, {{0.0, 791.0}, {402.0, 83.0}}
+                    Other, 0x1131e4150, {{0.0, 791.0}, {402.0, 83.0}}
+                      Other, 0x1131e4270, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x1131e4390, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x1131e44b0, {{0.0, 791.0}, {402.0, 83.0}}
+                            Other, 0x1131e45d0, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x1131e46f0, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x1131e4810, {{0.0, 791.0}, {402.0, 83.0}}
+    Window, 0x1132041a0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1132042c0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1132043e0, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x103be7af0, pid: 53455, label: 'Timbre'
+Query chain:
+ →Find: Target Application 'com.shahradazerisharghi.timbre'
+  Output: {
+    Application, 0x107697dc0, pid: 53455, label: 'Timbre'
+  }
+)

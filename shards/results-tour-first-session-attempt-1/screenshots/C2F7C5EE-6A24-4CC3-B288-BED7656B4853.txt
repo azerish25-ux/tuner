@@ -1,0 +1,167 @@
+Optional(Attributes: Application, 0x1061ba9d0, pid: 14439, label: 'Timbre'
+Element subtree:
+ →Application, 0x1061ba9d0, pid: 14439, label: 'Timbre'
+    Window (Main), 0x1061b1f40, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x106163cc0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x106184f10, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x106185f90, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x10617ffd0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x1061bc660, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x10619f2f0, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x1061d2a90, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x10619eed0, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x10619eab0, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x10617f790, {{-49.3, 0.0}, {552.7, 874.0}}
+                          Other, 0x1061a5ee0, {{-49.3, 130.3}, {552.7, 585.3}}, identifier: 'tune.stage'
+                            Image, 0x106183a70, {{-49.3, 163.0}, {552.7, 552.7}}, label: 'render_guitar_acoustic'
+                            Other, 0x1061bc240, {{16.0, 130.3}, {370.0, 276.3}}
+                            StaticText, 0x1061bb7c0, {{141.0, 219.7}, {36.7, 31.0}}, label: 'E2'
+                            Other, 0x10b40c0f0, {{232.7, 214.3}, {44.0, 44.0}}
+                            Other, 0x10b40e960, {{234.3, 193.3}, {44.0, 44.0}}
+                            Other, 0x10b40ea80, {{236.7, 172.7}, {44.0, 44.0}}
+                            Other, 0x10b40e120, {{191.0, 172.3}, {44.0, 44.0}}
+                            Other, 0x10b40e240, {{190.3, 192.3}, {44.0, 44.0}}
+                            Other, 0x1061b0de0, {{189.7, 213.0}, {44.0, 44.0}}
+                            Other, 0x1061b0f00, {{24.0, 197.3}, {44.0, 62.3}}
+                            Button, 0x10b40e530, {{24.0, 197.3}, {44.0, 62.3}}, identifier: 'tune.strum', label: 'ٹیون کرنے کے لیے اسٹرم کریں'
+                              Other, 0x10b40e650, {{35.0, 208.3}, {22.0, 22.0}}
+                              StaticText, 0x1061b1610, {{32.5, 244.3}, {27.0, 15.3}}, label: 'اسٹرم'
+                            Button, 0x1061b1730, {{20.0, 273.7}, {52.0, 66.3}}, identifier: 'listenButton', label: 'سنیں'
+                              Image, 0x1061b2690, {{20.0, 273.7}, {52.0, 66.3}}, identifier: 'mic.fill', label: 'مائکروفون'
+                              StaticText, 0x1061b27b0, {{33.8, 324.5}, {24.3, 15.3}}, label: 'سنیں'
+                            Other, 0x1063bbf10, {{190.7, 413.7}, {119.0, 38.0}}, identifier: 'tune.detection'
+                              Button, 0x1063a9e20, {{250.0, 413.7}, {59.7, 38.0}}, identifier: 'tune.auto', label: 'خودکار', Selected
+                                Image, 0x1063b0960, {{288.7, 429.7}, {6.3, 6.3}}, identifier: 'circle.fill', label: 'دائرہ'
+                                StaticText, 0x1063af0a0, {{250.0, 413.7}, {59.7, 38.0}}, label: 'آٹو'
+                              Button, 0x1063ae440, {{190.7, 413.7}, {57.3, 38.0}}, identifier: 'tune.manual', label: 'دستی'
+                            Button, 0x1063afd00, {{89.7, 410.7}, {88.0, 44.0}}, identifier: 'tune.tone', label: 'حوالہ ٹون چلائیں'
+                              Image, 0x1063acaa0, {{144.3, 425.3}, {15.0, 15.0}}, identifier: 'tuningfork', label: 'ٹیون'
+                              StaticText, 0x1061b1a30, {{89.7, 410.7}, {88.0, 44.0}}, label: 'حوالہ'
+                          Other, 0x1061b1b50, {{152.7, 460.7}, {97.0, 117.7}}, label: 'ہدف ⁨E 2⁩', value: کوئی پچ نہیں
+                            StaticText, 0x1061b09b0, {{170.7, 460.7}, {39.0, 92.7}}, label: 'E'
+                            StaticText, 0x1061b0ad0, {{212.7, 503.0}, {18.7, 38.0}}, label: '2'
+                            StaticText, 0x1061beff0, {{152.7, 559.3}, {97.0, 19.0}}, label: 'ہدف ⁨82.41 Hz⁩'
+                          Other, 0x1061bf110, {{32.0, 592.3}, {338.0, 38.0}}
+                          StaticText, 0x1061b3820, {{154.5, 644.3}, {93.0, 20.7}}, identifier: 'tune.status', label: 'سننے کے لیے ٹیپ کریں'
+                          StaticText, 0x1061b3940, {{22.0, 675.0}, {358.0, 19.7}}, label: 'ہدف · ہر تار ٹیون کریں‏، 0 از 6‏، +20 XP'
+                            StaticText, 0x1061b3c40, {{295.3, 675.3}, {84.7, 19.3}}, label: 'ہدف · ہر تار ٹیون کریں'
+                            StaticText, 0x1061b3d60, {{265.3, 675.0}, {24.0, 19.3}}, label: '0 از 6'
+                              StaticText, 0x10b40f170, {{265.3, 675.0}, {8.3, 19.3}}, label: '0'
+                              StaticText, 0x10b40f290, {{273.7, 675.0}, {7.3, 19.3}}, label: ' / '
+                              StaticText, 0x10b40ed40, {{281.0, 675.0}, {8.3, 19.3}}, label: '6'
+                            StaticText, 0x10b40ee60, {{22.0, 678.0}, {43.0, 15.3}}, label: '+20 XP'
+                          Other, 0x10619e430, {{23.5, 704.2}, {354.5, 78.8}}, identifier: 'tune.string.rail'
+                            Button, 0x10619e550, {{23.5, 704.2}, {55.0, 55.0}}, identifier: 'string.1', label: 'تار 6، ⁨E 2⁩', Selected
+                              StaticText, 0x10619e670, {{40.5, 719.8}, {11.4, 23.8}}, label: 'E'
+                              StaticText, 0x1061a3b80, {{53.0, 724.9}, {8.4, 16.9}}, label: '2'
+                              StaticText, 0x1061a3ca0, {{41.4, 720.7}, {10.5, 21.9}}, label: 'E'
+                              StaticText, 0x1061a3dc0, {{52.9, 725.4}, {7.8, 15.5}}, label: '2'
+                            Button, 0x1061a3ee0, {{86.0, 706.7}, {50.0, 50.0}}, identifier: 'string.2', label: 'تار 5، ⁨A 2⁩'
+                              StaticText, 0x1061a4000, {{100.0, 720.8}, {13.3, 21.7}}, label: 'A'
+                              StaticText, 0x1061a4120, {{114.3, 725.5}, {7.7, 15.3}}, label: '2'
+                              StaticText, 0x1061a4240, {{100.9, 721.7}, {12.3, 19.9}}, label: 'A'
+                              StaticText, 0x1061a4360, {{114.1, 726.0}, {7.1, 14.1}}, label: '2'
+                            Button, 0x1061a4480, {{146.0, 706.7}, {50.0, 50.0}}, identifier: 'string.3', label: 'تار 4، ⁨D 3⁩'
+                              StaticText, 0x1061a45a0, {{159.8, 720.8}, {13.7, 21.7}}, label: 'D'
+                              StaticText, 0x1061a46c0, {{174.5, 725.5}, {7.7, 15.3}}, label: '3'
+                              StaticText, 0x1061a47e0, {{160.7, 721.7}, {12.6, 19.9}}, label: 'D'
+                              StaticText, 0x1061a4900, {{174.2, 726.0}, {7.1, 14.1}}, label: '3'
+                            Button, 0x1061a4a20, {{206.0, 706.7}, {50.0, 50.0}}, identifier: 'string.4', label: 'تار 3، ⁨G 3⁩'
+                              StaticText, 0x1061a4b40, {{219.5, 720.8}, {14.3, 21.7}}, label: 'G'
+                              StaticText, 0x1061a4c60, {{234.8, 725.5}, {7.7, 15.3}}, label: '3'
+                              StaticText, 0x1061a4d80, {{220.4, 721.7}, {13.2, 19.9}}, label: 'G'
+                              StaticText, 0x1061a4ea0, {{234.5, 726.0}, {7.1, 14.1}}, label: '3'
+                            Button, 0x1061a4fc0, {{266.0, 706.7}, {50.0, 50.0}}, identifier: 'string.5', label: 'تار 2، ⁨B 3⁩'
+                              StaticText, 0x1061a50e0, {{280.7, 720.8}, {12.0, 21.7}}, label: 'B'
+                              StaticText, 0x1061a5200, {{293.7, 725.5}, {7.7, 15.3}}, label: '3'
+                              StaticText, 0x1061a5320, {{281.5, 721.7}, {11.0, 19.9}}, label: 'B'
+                              StaticText, 0x1061a5440, {{293.5, 726.0}, {7.1, 14.1}}, label: '3'
+                            Button, 0x1061a5560, {{326.0, 706.7}, {50.0, 50.0}}, identifier: 'string.6', label: 'تار 1، ⁨E 4⁩'
+                              StaticText, 0x1063af4c0, {{341.3, 720.8}, {10.3, 21.7}}, label: 'E'
+                              StaticText, 0x1064a3090, {{352.7, 725.5}, {8.0, 15.3}}, label: '4'
+                              StaticText, 0x10648e130, {{342.1, 721.7}, {9.5, 19.9}}, label: 'E'
+                              StaticText, 0x10648da30, {{352.5, 726.0}, {7.4, 14.1}}, label: '4'
+                            StaticText, 0x10648ddb0, {{24.0, 764.7}, {37.0, 18.3}}, label: 'سب سے موٹا'
+                            StaticText, 0x106486b70, {{340.7, 764.7}, {37.3, 18.3}}, label: 'سب سے پتلا'
+                          Button, 0x106495360, {{278.0, 68.0}, {104.0, 31.7}}, identifier: 'tune.instrument', label: 'اکوسٹک گٹار'
+                            StaticText, 0x10648d330, {{297.7, 68.0}, {84.3, 31.7}}, identifier: 'tune.instrument.name', label: 'اکوسٹک گٹار'
+                            Image, 0x1064956d0, {{279.3, 80.7}, {11.0, 6.7}}, identifier: 'chevron.down', label: 'نیچے جائیں'
+                          Button, 0x1064b6fb0, {{261.7, 101.7}, {120.3, 28.7}}, identifier: 'tunings.menu', label: '⁨معیاری⁩ · A4 440 Hz'
+                            Button, 0x106492280, {{261.7, 101.7}, {120.3, 28.7}}
+                              StaticText, 0x106491860, {{261.7, 101.7}, {120.3, 28.7}}, label: '⁨معیاری⁩ · A4 440 Hz'
+                              Image, 0x10648e4a0, {{263.0, 110.3}, {8.3, 11.7}}, identifier: 'chevron.up.chevron.down', label: 'اوپر اور نیچے شیوران'
+                          Button, 0x106491bc0, {{112.0, 77.3}, {54.0, 44.0}}, identifier: 'streak.chip', label: '0 دن کا تسلسل', value: آج: 0 از 3
+                            Other, 0x106491f20, {{139.8, 91.2}, {12.4, 15.2}}
+                            StaticText, 0x106490780, {{112.0, 77.3}, {54.0, 44.0}}, identifier: 'screen.header.streak.count', label: '0'
+                          Button, 0x106492d20, {{66.0, 77.3}, {44.0, 44.0}}, identifier: 'level.ring', label: 'لیول 1، 0 از 100 XP'
+                            StaticText, 0x1064b7350, {{77.7, 85.5}, {20.7, 27.3}}, identifier: 'screen.header.level.mark', label: 'Lv 1'
+                          Button, 0x1064b6c50, {{20.0, 77.3}, {44.0, 44.0}}, identifier: 'settings.open', label: 'سیٹنگز'
+                          Other, 0x1064b76e0, {{0.0, 791.0}, {402.0, 83.0}}
+                Other, 0x1064b7a50, {{0.0, 791.0}, {402.0, 83.0}}
+                  Other, 0x10649d780, {{0.0, 0.0}, {402.0, 874.0}}
+                    TabBar, 0x1064a1bc0, {{0.0, 791.0}, {402.0, 83.0}}, label: 'ٹیب بار'
+                      Other, 0x1064a22a0, {{21.0, 791.0}, {360.0, 62.0}}
+                        Other, 0x1064a1130, {{300.0, 795.0}, {77.0, 54.0}}
+                          Other, 0x10649e1c0, {{300.0, 795.0}, {77.0, 54.0}}
+                            Other, 0x10648b3d0, {{300.0, 795.0}, {77.0, 54.0}}
+                            Other, 0x1064b16b0, {{300.0, 795.0}, {77.0, 54.0}}
+                              Other, 0x1064b6220, {{300.0, 795.0}, {77.0, 54.0}}
+                                Other, 0x1064b1350, {{300.0, 795.0}, {77.0, 54.0}}
+                                  Other, 0x1064b1d60, {{300.0, 795.0}, {77.0, 54.0}}
+                                Other, 0x1064a3ac0, {{300.0, 795.0}, {77.0, 54.0}}
+                              Other, 0x1064b6580, {{300.0, 795.0}, {77.0, 54.0}}
+                        Other, 0x1064a2d10, {{21.0, 791.0}, {77.0, 54.0}}
+                        Other, 0x1064b0c70, {{21.0, 791.0}, {360.0, 62.0}}
+                          Button, 0x1064b0fd0, {{300.0, 795.0}, {77.0, 54.0}}, identifier: 'gauge.with.needle', label: 'ٹیون', Selected
+                            Image, 0x1064b27b0, {{325.0, 801.3}, {27.3, 27.3}}, identifier: 'gauge.with.needle.fill', label: 'gauge.with.needle.fill'
+                          Button, 0x1064b2450, {{231.2, 795.0}, {77.0, 54.0}}, identifier: 'graduationcap', label: 'سیکھیں'
+                            Image, 0x1064b2e70, {{251.2, 801.7}, {36.7, 31.3}}, identifier: 'graduationcap.fill', label: '‏⁨itunes u⁩'
+                          Button, 0x1064a33e0, {{162.5, 795.0}, {77.0, 54.0}}, identifier: 'music.note.list', label: 'گانے'
+                            Image, 0x1064b1a00, {{186.5, 801.7}, {29.3, 27.0}}, identifier: 'music.note.list', label: 'پلے لسٹ'
+                          Button, 0x1064b38b0, {{93.8, 795.0}, {77.0, 54.0}}, identifier: 'metronome', label: 'پریکٹس'
+                            Image, 0x1064b2b20, {{117.8, 801.7}, {28.7, 26.0}}, identifier: 'metronome.fill', label: 'metronome.fill'
+                          Button, 0x1064b3540, {{25.0, 795.0}, {77.0, 54.0}}, identifier: 'chart.bar', label: 'پیش رفت'
+                            Image, 0x1064b3c10, {{46.0, 802.3}, {35.0, 25.3}}, identifier: 'chart.bar.fill', label: 'چارٹ کالم'
+                  Other, 0x1063aa240, {{0.0, 791.0}, {402.0, 83.0}}
+                    Other, 0x1063a9a00, {{0.0, 791.0}, {402.0, 83.0}}
+                      Other, 0x1063aec80, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x1063a7960, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x1063ab440, {{0.0, 791.0}, {402.0, 83.0}}
+                            Other, 0x1063ab860, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x1063b0540, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x1063ac0a0, {{0.0, 791.0}, {402.0, 83.0}}
+      Other, 0x1063abc80, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1063bad20, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x1063ba900, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x1063ba4e0, {{20.0, 74.0}, {362.0, 4.0}}, label: 'مرحلہ 1 از 7'
+            ScrollView, 0x1063ba0c0, {{0.0, 78.0}, {402.0, 796.0}}, identifier: 'onboarding.welcome.scroll'
+              Other, 0x1063c1040, {{0.0, -14.3}, {402.0, 854.3}}
+                Other, 0x1063c0c20, {{156.5, 19.7}, {85.5, 21.7}}, label: 'Timbre'
+                  Other, 0x1063c0800, {{221.5, 25.8}, {20.5, 7.7}}
+                  StaticText, 0x1063c03e0, {{156.5, 19.7}, {59.7, 21.7}}, label: 'Timbre'
+                StaticText, 0x1063bf520, {{92.7, 247.7}, {271.3, 300.0}}, identifier: 'onboarding.headline', label: 'سیکنڈوں میں ٹیون کریں۔
+پھر بجانا سیکھیں۔'
+                StaticText, 0x1063a8c40, {{46.3, 562.7}, {335.7, 27.3}}, label: 'آپ کو سن کر Timbre بالکل درست بتاتا ہے کہ آپ نے کیسا بجایا۔'
+                Button, 0x1063c3000, {{333.0, 608.0}, {49.0, 44.0}}, identifier: 'onboarding.instrument.guitar.acoustic.6', label: 'گٹار', Selected
+                Button, 0x1063c3120, {{278.0, 608.0}, {47.0, 44.0}}, identifier: 'onboarding.instrument.bass.electric.4', label: 'بیس'
+                Button, 0x1063c3240, {{209.7, 608.0}, {60.3, 44.0}}, identifier: 'onboarding.instrument.ukulele.soprano.4', label: 'یوکولیلی'
+                Button, 0x1063c3360, {{152.0, 608.0}, {49.7, 44.0}}, identifier: 'onboarding.instrument.violin.standard.4', label: 'وائلن'
+                Button, 0x1063c3480, {{99.3, 608.0}, {44.7, 44.0}}, identifier: 'onboarding.instrument.cello.standard.4', label: 'سیلو'
+                Button, 0x1063c35a0, {{46.0, 608.0}, {45.3, 44.0}}, identifier: 'onboarding.instrument.more', label: 'مزید ساز'
+                Button, 0x1063c36c0, {{20.0, 674.0}, {362.0, 54.0}}, identifier: 'onboarding.start', label: 'شروع کریں'
+                Button, 0x1063c37e0, {{131.0, 738.0}, {140.3, 44.0}}, identifier: 'onboarding.justTune', label: 'صرف ٹیون کریں'
+                  Image, 0x1063c3900, {{237.3, 752.3}, {16.3, 16.3}}, identifier: 'tuningfork', label: 'ٹیون'
+                  StaticText, 0x1063c3a20, {{131.0, 738.0}, {140.3, 44.0}}, label: 'صرف ٹیون کریں'
+                Button, 0x1063c3b40, {{107.0, 782.0}, {188.0, 44.0}}, identifier: 'onboarding.restore', label: 'میرے پاس پہلے سے Timbre Pro ہے'
+              Other, 0x1063c3c60, {{-24.0, 78.0}, {30.0, 734.0}}, label: 'عمودی اسکرول بار, ‏‏2 صفحات', value: ‏100%
+                Other, 0x1063c3d80, {{3.0, 156.7}, {3.0, 652.3}}
+              Other, 0x1063c3ea0, {{-24.0, 78.0}, {30.0, 734.0}}, label: 'عمودی اسکرول بار, ‏‏2 صفحات', value: ‏100%
+                Other, 0x1063c3fc0, {{3.0, 156.7}, {3.0, 652.3}}
+Path to element:
+ →Application, 0x1061ba9d0, pid: 14439, label: 'Timbre'
+Query chain:
+ →Find: Target Application 'com.shahradazerisharghi.timbre'
+  Output: {
+    Application, 0x10b494730, pid: 14439, label: 'Timbre'
+  }
+)

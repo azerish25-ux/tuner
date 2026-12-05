@@ -1,0 +1,74 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /Users/runner/work/tuner/tuner/ios/build/dd/Build/Products/Timbre_iphonesimulator26.2-arm64.xctestrun -parallel-testing-enabled NO "-only-testing:TimbreUITests/LaunchPerformanceUITests" -destination "platform=iOS Simulator,id=7A2652BF-7906-405B-8874-BDCBE0DAEEE8" -resultBundlePath ios/build/UITests.xcresult CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+2026-12-05 12:14:05.561 xcodebuild[7585:29128] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+2026-12-05 12:14:05.729 xcodebuild[7585:29128] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:7A2652BF-7906-405B-8874-BDCBE0DAEEE8, OS:26.2, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:7A2652BF-7906-405B-8874-BDCBE0DAEEE8, OS:26.2, name:iPhone 17 Pro }
+2026-12-05 12:14:17.031 xcodebuild[7585:29128] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-05 12:14:40.504888+0000 TimbreUITests-Runner[10136:35516] [Default] Running tests...
+2026-12-05 12:14:40.652370+0000 TimbreUITests-Runner[10136:35672] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-05 12:14:40.692433+0000 TimbreUITests-Runner[10136:35678] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-05 12:14:50.925.
+Test Suite 'TimbreUITests.xctest' started at 2026-12-05 12:14:50.926.
+Test Suite 'LaunchPerformanceUITests' started at 2026-12-05 12:14:50.927.
+Test Case '-[TimbreUITests.LaunchPerformanceUITests testLaunchTime]' started.
+    t =     0.00s Start Test at 2026-12-05 12:14:50.931
+    t =     0.98s Set Up
+    t =     1.01s Open com.shahradazerisharghi.timbre
+    t =     1.01s     Launch com.shahradazerisharghi.timbre
+    t =    17.82s         Setting up automation session
+    t =    23.00s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    30.47s Open com.shahradazerisharghi.timbre
+    t =    30.47s     Launch com.shahradazerisharghi.timbre
+    t =    30.47s         Terminate com.shahradazerisharghi.timbre:10797
+    t =    42.83s         Setting up automation session
+    t =    47.90s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    50.38s Open com.shahradazerisharghi.timbre
+    t =    50.38s     Launch com.shahradazerisharghi.timbre
+    t =    50.38s         Terminate com.shahradazerisharghi.timbre:10984
+    t =    52.08s         Setting up automation session
+    t =    54.39s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    56.35s Open com.shahradazerisharghi.timbre
+    t =    56.35s     Launch com.shahradazerisharghi.timbre
+    t =    56.35s         Terminate com.shahradazerisharghi.timbre:11464
+    t =    57.80s         Setting up automation session
+    t =    59.41s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    61.18s Open com.shahradazerisharghi.timbre
+    t =    61.18s     Launch com.shahradazerisharghi.timbre
+    t =    61.18s         Terminate com.shahradazerisharghi.timbre:11729
+    t =    62.65s         Setting up automation session
+    t =    64.75s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    66.70s Open com.shahradazerisharghi.timbre
+    t =    66.70s     Launch com.shahradazerisharghi.timbre
+    t =    66.70s         Terminate com.shahradazerisharghi.timbre:11845
+    t =    68.68s         Setting up automation session
+    t =    71.14s         Wait for com.shahradazerisharghi.timbre to idle
+<unknown>:0: Test Case '-[TimbreUITests.LaunchPerformanceUITests testLaunchTime]' measured [Duration (ApplicationFirstFramePresentationResponsive), s] average: 3.731, relative standard deviation: 39.618%, values: [6.482085, 3.268641, 2.199266, 2.847985, 3.856387], performanceMetricID:com.apple.dt.XCTMetric_ApplicationLaunch-ApplicationFirstFramePresentationResponsive.duration, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+    t =    74.14s Terminate com.shahradazerisharghi.timbre:11985
+    t =    75.23s Tear Down
+Test Case '-[TimbreUITests.LaunchPerformanceUITests testLaunchTime]' passed (75.535 seconds).
+Test Suite 'LaunchPerformanceUITests' passed at 2026-12-05 12:16:06.466.
+	 Executed 1 test, with 0 failures (0 unexpected) in 75.535 (75.539) seconds
+Test Suite 'TimbreUITests.xctest' passed at 2026-12-05 12:16:06.471.
+	 Executed 1 test, with 0 failures (0 unexpected) in 75.535 (75.544) seconds
+Test Suite 'Selected tests' passed at 2026-12-05 12:16:06.472.
+	 Executed 1 test, with 0 failures (0 unexpected) in 75.535 (75.547) seconds
+2026-12-05 12:16:07.533 xcodebuild[7585:29128] [MT] IDETestOperationsObserverDebug: 110.218 elapsed -- Testing started completed.
+2026-12-05 12:16:07.533 xcodebuild[7585:29128] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-05 12:16:07.533 xcodebuild[7585:29128] [MT] IDETestOperationsObserverDebug: 110.218 sec, +110.218 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

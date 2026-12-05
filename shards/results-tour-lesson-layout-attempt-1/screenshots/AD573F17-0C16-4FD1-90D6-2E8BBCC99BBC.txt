@@ -1,0 +1,355 @@
+Optional(Attributes: Application, 0x10188d960, pid: 10960, label: 'Timbre'
+Element subtree:
+ →Application, 0x10188d960, pid: 10960, label: 'Timbre'
+    Window (Main), 0x10188dcc0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10188e710, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10188ea60, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x10188e390, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x10188e010, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x10188edd0, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x10188f140, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x10188f4a0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x10188f800, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x10188fb70, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x10188fec0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x101890230, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x1018905d0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x101890930, {{0.0, 0.0}, {402.0, 874.0}}
+                                Other, 0x101890cb0, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x101891040, {{0.0, 0.0}, {402.0, 874.0}}
+                                    ScrollView, 0x1018913e0, {{0.0, 0.0}, {402.0, 874.0}}
+                                      Other, 0x101891760, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x101891b00, {{0.0, 726.2}, {402.0, 147.8}}
+                                      Other, 0x101891e60, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x1018921e0, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Other, 0x101892560, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x1018928d0, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Other, 0x101892c70, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x101892ff0, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x101893350, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Image, 0x1018936a0, {{-120.0, 764.4}, {642.0, 219.2}}, identifier: 'AdditionalDimmingOverlay'
+                                      Other, 0x1018941b0, {{0.0, 62.0}, {402.0, 10137.7}}
+                                        Other, 0x101894500, {{0.0, 74.0}, {402.0, 2423.0}}
+                                          Button, 0x101dc5c70, {{201.0, 74.0}, {135.0, 54.3}}, identifier: 'streak.chip', label: '7-day streak'
+                                            Other, 0x101dc4bf0, {{240.9, 77.6}, {35.9, 44.0}}
+                                            StaticText, 0x101dc5010, {{201.0, 74.0}, {135.0, 54.3}}, identifier: 'screen.header.streak.count', label: '7'
+                                          Button, 0x101dc6090, {{338.0, 79.3}, {44.0, 44.0}}, identifier: 'level.ring', label: 'Level 5, 240 of 500 XP'
+                                            StaticText, 0x101dc43b0, {{346.7, 91.0}, {26.7, 20.3}}, identifier: 'screen.header.level.mark', label: 'LV 5'
+                                          StaticText, 0x101dc47d0, {{20.0, 136.3}, {132.7, 60.7}}, identifier: 'screen.header.title', label: 'Learn'
+                                          Button, 0x101dc3750, {{20.0, 219.0}, {362.0, 133.0}}, identifier: 'daily.compact', label: '1 of 3, Today, Lesson · Ear training'
+                                            Other, 0x101dc6cf0, {{32.0, 266.2}, {40.0, 38.9}}, label: '1 of 3'
+                                              Other, 0x101dc7530, {{32.0, 266.2}, {40.0, 38.9}}
+                                              StaticText, 0x101dc3f90, {{38.0, 274.7}, {28.0, 21.7}}, label: '1 of 3'
+                                                StaticText, 0x101dc7d70, {{38.0, 276.2}, {10.0, 18.7}}, label: '1'
+                                                StaticText, 0x101d6e990, {{48.0, 274.7}, {8.0, 21.7}}, label: ' / '
+                                                StaticText, 0x101dce580, {{56.0, 276.2}, {10.0, 18.7}}, label: '3'
+                                            StaticText, 0x101dce6a0, {{84.0, 231.0}, {135.0, 55.7}}, label: 'Today'
+                                            StaticText, 0x101dce7c0, {{84.0, 288.7}, {209.7, 51.3}}, label: 'Lesson · Ear training'
+                                            Image, 0x101dce8e0, {{344.0, 266.0}, {23.7, 39.3}}, identifier: 'chevron.right', label: 'Forward'
+                                          ScrollView, 0x101dcea00, {{0.0, 374.0}, {402.0, 258.3}}
+                                            Other, 0x101dceb20, {{0.0, 374.0}, {4400.0, 258.3}}
+                                              Button, 0x101dcec40, {{20.0, 374.0}, {220.0, 170.0}}, identifier: 'learn.course.guitar', label: 'Guitar, 3 of 154 lessons', Selected
+                                                StaticText, 0x101dced60, {{34.0, 410.3}, {142.3, 55.7}}, label: 'Guitar'
+                                                Other, 0x101dcee80, {{34.0, 472.0}, {179.7, 48.0}}, label: '3 of 154 lessons'
+                                                  StaticText, 0x101dcefa0, {{34.0, 472.0}, {89.3, 48.0}}, label: '3 of 154'
+                                                    StaticText, 0x101dcf0c0, {{34.0, 472.0}, {26.0, 48.0}}, label: '3'
+                                                    StaticText, 0x101dcf1e0, {{60.0, 472.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dcf300, {{77.3, 476.7}, {46.0, 38.7}}, label: '154'
+                                                  StaticText, 0x101dcf420, {{127.3, 476.7}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101dcf540, {{34.0, 526.0}, {192.0, 4.0}}
+                                              Button, 0x101dcf660, {{250.0, 374.0}, {220.0, 170.0}}, identifier: 'learn.course.ukulele', label: 'Ukulele, 0 of 61 lessons'
+                                                StaticText, 0x101dcf780, {{264.0, 410.3}, {171.0, 55.7}}, label: 'Ukulele'
+                                                Other, 0x101dcf8a0, {{264.0, 472.0}, {184.3, 48.0}}, label: '0 of 61 lessons'
+                                                  StaticText, 0x101dcf9c0, {{264.0, 472.0}, {94.0, 48.0}}, label: '0 of 61'
+                                                    StaticText, 0x101dcfae0, {{264.0, 472.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dcfc00, {{290.0, 472.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dcfd20, {{307.3, 472.5}, {50.7, 47.0}}, label: '61'
+                                                  StaticText, 0x101dcfe40, {{362.0, 478.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101894870, {{264.0, 526.0}, {192.0, 4.0}}
+                                              Button, 0x101894bb0, {{480.0, 374.0}, {220.0, 170.0}}, identifier: 'learn.course.bass', label: 'Bass, 0 of 32 lessons'
+                                                StaticText, 0x101894f00, {{494.0, 410.3}, {104.7, 55.7}}, label: 'Bass'
+                                                Other, 0x101895270, {{494.0, 472.0}, {184.3, 48.0}}, label: '0 of 32 lessons'
+                                                  StaticText, 0x1018955e0, {{494.0, 472.0}, {94.0, 48.0}}, label: '0 of 32'
+                                                    StaticText, 0x101895930, {{494.0, 472.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101895c90, {{520.0, 472.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101895ff0, {{537.3, 472.5}, {50.7, 47.0}}, label: '32'
+                                                  StaticText, 0x101896350, {{592.0, 478.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x1018966b0, {{494.0, 526.0}, {192.0, 4.0}}
+                                              Button, 0x101896a10, {{710.0, 374.0}, {220.0, 170.0}}, identifier: 'learn.course.violin', label: 'Violin, 0 of 39 lessons'
+                                                StaticText, 0x101896db0, {{724.0, 410.3}, {132.0, 55.7}}, label: 'Violin'
+                                                Other, 0x101897150, {{724.0, 472.0}, {184.3, 48.0}}, label: '0 of 39 lessons'
+                                                  StaticText, 0x1018974d0, {{724.0, 472.0}, {94.0, 48.0}}, label: '0 of 39'
+                                                    StaticText, 0x101897850, {{724.0, 472.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101e7a150, {{750.0, 472.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101e73090, {{767.3, 472.5}, {50.7, 47.0}}, label: '39'
+                                                  StaticText, 0x101e9e590, {{822.0, 478.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101e9dd50, {{724.0, 526.0}, {192.0, 4.0}}
+                                              Button, 0x101e7c1c0, {{940.0, 374.0}, {220.0, 170.0}}, identifier: 'learn.course.cello', label: 'Cello, 0 of 32 lessons'
+                                                StaticText, 0x101e9e170, {{954.0, 410.3}, {119.3, 55.7}}, label: 'Cello'
+                                                Other, 0x101e9c670, {{954.0, 472.0}, {184.3, 48.0}}, label: '0 of 32 lessons'
+                                                  StaticText, 0x101e6aae0, {{954.0, 472.0}, {94.0, 48.0}}, label: '0 of 32'
+                                                    StaticText, 0x101e6ac00, {{954.0, 472.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dcff60, {{980.0, 472.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dd0080, {{997.3, 472.5}, {50.7, 47.0}}, label: '32'
+                                                  StaticText, 0x101dd01a0, {{1052.0, 478.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101dd02c0, {{954.0, 526.0}, {192.0, 4.0}}
+                                              Button, 0x101dd03e0, {{1170.0, 374.0}, {220.0, 203.0}}, identifier: 'learn.course.mandolin', label: 'Mandolin, 0 of 34 lessons'
+                                                StaticText, 0x101e78750, {{1184.0, 388.0}, {185.0, 111.0}}, label: 'Mandolin'
+                                                Other, 0x101e78870, {{1184.0, 505.0}, {184.3, 48.0}}, label: '0 of 34 lessons'
+                                                  StaticText, 0x101e78990, {{1184.0, 505.0}, {94.0, 48.0}}, label: '0 of 34'
+                                                    StaticText, 0x101ea0db0, {{1184.0, 505.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101ea0ed0, {{1210.0, 505.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101ea0ff0, {{1227.3, 505.5}, {50.7, 47.0}}, label: '34'
+                                                  StaticText, 0x101ea1110, {{1282.0, 511.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101ea1230, {{1184.0, 559.0}, {192.0, 4.0}}
+                                              Button, 0x101ea1350, {{1400.0, 374.0}, {220.0, 170.0}}, identifier: 'learn.course.banjo', label: 'Banjo, 0 of 31 lessons'
+                                                StaticText, 0x101ea1470, {{1414.0, 410.3}, {129.3, 55.7}}, label: 'Banjo'
+                                                Other, 0x101ea1590, {{1414.0, 472.0}, {184.3, 48.0}}, label: '0 of 31 lessons'
+                                                  StaticText, 0x101ea16b0, {{1414.0, 472.0}, {94.0, 48.0}}, label: '0 of 31'
+                                                    StaticText, 0x101dd0500, {{1414.0, 472.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dd0620, {{1440.0, 472.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dd0740, {{1457.3, 472.5}, {50.7, 47.0}}, label: '31'
+                                                  StaticText, 0x101dd0860, {{1512.0, 478.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101dd0980, {{1414.0, 526.0}, {192.0, 4.0}}
+                                              Button, 0x101dd0aa0, {{1630.0, 374.0}, {220.0, 203.0}}, identifier: 'learn.course.ear', label: 'Ear Training, 0 of 40 lessons'
+                                                StaticText, 0x101dd0bc0, {{1644.0, 388.0}, {185.3, 111.0}}, label: 'Ear Training'
+                                                Other, 0x101dd0ce0, {{1644.0, 505.0}, {184.3, 48.0}}, label: '0 of 40 lessons'
+                                                  StaticText, 0x101897bc0, {{1644.0, 505.0}, {94.0, 48.0}}, label: '0 of 40'
+                                                    StaticText, 0x101897f60, {{1644.0, 505.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x1018982d0, {{1670.0, 505.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101898630, {{1687.3, 505.5}, {50.7, 47.0}}, label: '40'
+                                                  StaticText, 0x101898990, {{1742.0, 511.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101898d00, {{1644.0, 559.0}, {192.0, 4.0}}
+                                              Button, 0x101ea17d0, {{1860.0, 374.0}, {220.0, 203.0}}, identifier: 'learn.course.theory', label: 'Music Theory, 0 of 44 lessons'
+                                                StaticText, 0x101ea18f0, {{1874.0, 388.0}, {156.3, 111.0}}, label: 'Music Theory'
+                                                Other, 0x101ea1a10, {{1874.0, 505.0}, {184.3, 48.0}}, label: '0 of 44 lessons'
+                                                  StaticText, 0x101ea1b30, {{1874.0, 505.0}, {94.0, 48.0}}, label: '0 of 44'
+                                                    StaticText, 0x101ea1c50, {{1874.0, 505.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101ea1d70, {{1900.0, 505.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101ea1e90, {{1917.3, 505.5}, {50.7, 47.0}}, label: '44'
+                                                  StaticText, 0x101ea1fb0, {{1972.0, 511.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101ea20d0, {{1874.0, 559.0}, {192.0, 4.0}}
+                                              Button, 0x101ea21f0, {{2090.0, 374.0}, {220.0, 170.0}}, identifier: 'learn.course.rhythm', label: 'Rhythm, 0 of 29 lessons'
+                                                StaticText, 0x101ea2310, {{2104.0, 410.3}, {176.0, 55.7}}, label: 'Rhythm'
+                                                Other, 0x101ea2430, {{2104.0, 472.0}, {184.3, 48.0}}, label: '0 of 29 lessons'
+                                                  StaticText, 0x101ea2550, {{2104.0, 472.0}, {94.0, 48.0}}, label: '0 of 29'
+                                                    StaticText, 0x101899080, {{2104.0, 472.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dd0e00, {{2130.0, 472.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101ea2670, {{2147.3, 472.5}, {50.7, 47.0}}, label: '29'
+                                                  StaticText, 0x101ea2790, {{2202.0, 478.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101ea28b0, {{2104.0, 526.0}, {192.0, 4.0}}
+                                              Button, 0x101ea29d0, {{2320.0, 374.0}, {220.0, 170.0}}, identifier: 'learn.course.voice', label: 'Singing, 0 of 30 lessons'
+                                                StaticText, 0x101ea2af0, {{2334.0, 410.3}, {175.7, 55.7}}, label: 'Singing'
+                                                Other, 0x101dd0f20, {{2334.0, 472.0}, {184.3, 48.0}}, label: '0 of 30 lessons'
+                                                  StaticText, 0x101dd1040, {{2334.0, 472.0}, {94.0, 48.0}}, label: '0 of 30'
+                                                    StaticText, 0x101dd1160, {{2334.0, 472.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dd1280, {{2360.0, 472.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dd13a0, {{2377.3, 472.5}, {50.7, 47.0}}, label: '30'
+                                                  StaticText, 0x101dd14c0, {{2432.0, 478.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101dd15e0, {{2334.0, 526.0}, {192.0, 4.0}}
+                                              Button, 0x101dd1700, {{2550.0, 374.0}, {220.0, 170.0}}, identifier: 'learn.course.songs', label: 'Songs, 0 of 38 lessons'
+                                                StaticText, 0x101ea2c10, {{2564.0, 410.3}, {142.3, 55.7}}, label: 'Songs'
+                                                Other, 0x101dd1820, {{2564.0, 472.0}, {184.3, 48.0}}, label: '0 of 38 lessons'
+                                                  StaticText, 0x101dd1940, {{2564.0, 472.0}, {94.0, 48.0}}, label: '0 of 38'
+                                                    StaticText, 0x101dd1a60, {{2564.0, 472.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dd1b80, {{2590.0, 472.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dd1ca0, {{2607.3, 472.5}, {50.7, 47.0}}, label: '38'
+                                                  StaticText, 0x101dd1dc0, {{2662.0, 478.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101dd1ee0, {{2564.0, 526.0}, {192.0, 4.0}}
+                                              Button, 0x101dd2000, {{2780.0, 374.0}, {220.0, 203.0}}, identifier: 'learn.course.originals', label: 'Originals, 0 of 60 lessons'
+                                                StaticText, 0x101dd2120, {{2794.0, 388.0}, {183.0, 111.0}}, label: 'Originals'
+                                                Other, 0x101ea2d30, {{2794.0, 505.0}, {184.3, 48.0}}, label: '0 of 60 lessons'
+                                                  StaticText, 0x101ea2e50, {{2794.0, 505.0}, {94.0, 48.0}}, label: '0 of 60'
+                                                    StaticText, 0x101ea2f70, {{2794.0, 505.0}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101ea3090, {{2820.0, 505.0}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101ea31b0, {{2837.3, 505.5}, {50.7, 47.0}}, label: '60'
+                                                  StaticText, 0x101ea32d0, {{2892.0, 511.8}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101dd2240, {{2794.0, 559.0}, {192.0, 4.0}}
+                                              Button, 0x101899410, {{3010.0, 374.0}, {220.0, 258.3}}, identifier: 'learn.course.standards', label: 'Standards & Classics, 0 of 47 lessons'
+                                                StaticText, 0x101899790, {{3024.0, 388.0}, {188.3, 166.3}}, label: 'Standards & Classics'
+                                                Other, 0x101899b00, {{3024.0, 560.3}, {184.3, 48.0}}, label: '0 of 47 lessons'
+                                                  StaticText, 0x101899e80, {{3024.0, 560.3}, {94.0, 48.0}}, label: '0 of 47'
+                                                    StaticText, 0x10189a200, {{3024.0, 560.3}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x10189a570, {{3050.0, 560.3}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x10189a8f0, {{3067.3, 560.8}, {50.7, 47.0}}, label: '47'
+                                                  StaticText, 0x10189ac90, {{3122.0, 567.2}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x10189afe0, {{3024.0, 614.3}, {192.0, 4.0}}
+                                              Button, 0x101dd2360, {{3240.0, 374.0}, {220.0, 258.3}}, identifier: 'learn.course.ukulele-songbook', label: 'Ukulele Songbook, 0 of 110 lessons'
+                                                StaticText, 0x101dd2480, {{3254.0, 388.0}, {180.3, 166.3}}, label: 'Ukulele Songbook'
+                                                Other, 0x101dd25a0, {{3254.0, 560.3}, {179.7, 48.0}}, label: '0 of 110 lessons'
+                                                  StaticText, 0x101dd26c0, {{3254.0, 560.3}, {89.3, 48.0}}, label: '0 of 110'
+                                                    StaticText, 0x101dd27e0, {{3254.0, 560.3}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dd2900, {{3280.0, 560.3}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dd2a20, {{3297.3, 565.0}, {46.0, 38.7}}, label: '110'
+                                                  StaticText, 0x101dd2b40, {{3347.3, 565.0}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101dd2c60, {{3254.0, 614.3}, {192.0, 4.0}}
+                                              Button, 0x101dd2d80, {{3470.0, 374.0}, {220.0, 258.3}}, identifier: 'learn.course.mandolin-songbook', label: 'Mandolin Songbook, 0 of 68 lessons'
+                                                StaticText, 0x101dd2ea0, {{3484.0, 388.0}, {186.0, 166.3}}, label: 'Mandolin Songbook'
+                                                Other, 0x101ea33f0, {{3484.0, 560.3}, {184.3, 48.0}}, label: '0 of 68 lessons'
+                                                  StaticText, 0x101ea3510, {{3484.0, 560.3}, {94.0, 48.0}}, label: '0 of 68'
+                                                    StaticText, 0x101dd2fc0, {{3484.0, 560.3}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dd30e0, {{3510.0, 560.3}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dd3200, {{3527.3, 560.8}, {50.7, 47.0}}, label: '68'
+                                                  StaticText, 0x101dd3320, {{3582.0, 567.2}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101ea3630, {{3484.0, 614.3}, {192.0, 4.0}}
+                                              Button, 0x101dd3440, {{3700.0, 374.0}, {220.0, 258.3}}, identifier: 'learn.course.violin-songbook', label: 'Violin Songbook, 0 of 66 lessons'
+                                                StaticText, 0x101dd3560, {{3714.0, 388.0}, {179.0, 166.3}}, label: 'Violin Songbook'
+                                                Other, 0x101dd3680, {{3714.0, 560.3}, {184.3, 48.0}}, label: '0 of 66 lessons'
+                                                  StaticText, 0x101dd37a0, {{3714.0, 560.3}, {94.0, 48.0}}, label: '0 of 66'
+                                                    StaticText, 0x101dd38c0, {{3714.0, 560.3}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dd39e0, {{3740.0, 560.3}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dd3b00, {{3757.3, 560.8}, {50.7, 47.0}}, label: '66'
+                                                  StaticText, 0x101dd3c20, {{3812.0, 567.2}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101dd3d40, {{3714.0, 614.3}, {192.0, 4.0}}
+                                              Button, 0x101dd3e60, {{3930.0, 374.0}, {220.0, 258.3}}, identifier: 'learn.course.cello-songbook', label: 'Cello Songbook, 0 of 65 lessons'
+                                                StaticText, 0x101dd3f80, {{3944.0, 388.0}, {179.0, 166.3}}, label: 'Cello Songbook'
+                                                Other, 0x101dd40a0, {{3944.0, 560.3}, {184.3, 48.0}}, label: '0 of 65 lessons'
+                                                  StaticText, 0x101dd41c0, {{3944.0, 560.3}, {94.0, 48.0}}, label: '0 of 65'
+                                                    StaticText, 0x101dd42e0, {{3944.0, 560.3}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dd4400, {{3970.0, 560.3}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dd4520, {{3987.3, 560.8}, {50.7, 47.0}}, label: '65'
+                                                  StaticText, 0x101dd4640, {{4042.0, 567.2}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101dd4760, {{3944.0, 614.3}, {192.0, 4.0}}
+                                              Button, 0x101dd4880, {{4160.0, 374.0}, {220.0, 258.3}}, identifier: 'learn.course.bass-songbook', label: 'Bass Songbook, 0 of 120 lessons'
+                                                StaticText, 0x101dd49a0, {{4174.0, 388.0}, {179.0, 166.3}}, label: 'Bass Songbook'
+                                                Other, 0x101dd4ac0, {{4174.0, 560.3}, {179.7, 48.0}}, label: '0 of 120 lessons'
+                                                  StaticText, 0x101dd4be0, {{4174.0, 560.3}, {89.3, 48.0}}, label: '0 of 120'
+                                                    StaticText, 0x101dd4d00, {{4174.0, 560.3}, {26.0, 48.0}}, label: '0'
+                                                    StaticText, 0x101dd4e20, {{4200.0, 560.3}, {17.3, 48.0}}, label: ' / '
+                                                    StaticText, 0x101dd4f40, {{4217.3, 565.0}, {46.0, 38.7}}, label: '120'
+                                                  StaticText, 0x101dd5060, {{4267.3, 565.0}, {86.3, 38.7}}, label: 'lessons'
+                                                Other, 0x101dd5180, {{4174.0, 614.3}, {192.0, 4.0}}
+                                          Button, 0x101dd52a0, {{20.0, 654.3}, {362.0, 473.7}}, identifier: 'learn.continue', label: 'Unit 1 · Hello, guitar, Your first chord: E minor, 5 min · +25 XP, Continue'
+                                            StaticText, 0x101dd53c0, {{40.0, 674.3}, {196.3, 48.0}}, label: 'Unit 1 · Hello, guitar'
+                                            StaticText, 0x101dd54e0, {{40.0, 730.3}, {205.3, 120.0}}, label: 'Your first chord: E minor'
+                                            StaticText, 0x101dd5600, {{40.0, 858.3}, {157.7, 116.7}}, label: '5 min · +25 XP'
+                                            Image, 0x10189b340, {{64.0, 1026.7}, {37.3, 42.0}}, identifier: 'play.fill', label: 'Play'
+                                            StaticText, 0x10189b6c0, {{108.3, 987.0}, {123.0, 121.0}}, label: 'Continue'
+                                            Image, 0x10189ba30, {{248.2, 822.5}, {137.6, 137.6}}, label: 'render_guitar_acoustic'
+                                          StaticText, 0x10189bd90, {{38.0, 1168.0}, {107.7, 48.0}}, label: 'Unit 1'
+                                          StaticText, 0x10189c0f0, {{38.0, 1221.0}, {140.3, 262.3}}, label: 'Hello, guitar'
+                                          StaticText, 0x10189c440, {{38.0, 1488.3}, {150.0, 348.7}}, label: 'Hold it, tune it, play your first notes.'
+                                          Other, 0x10189c7c0, {{220.0, 1168.0}, {144.3, 198.3}}, label: '8 of 18 stars, 3 of 6 lessons'
+                                            Image, 0x10189cb20, {{236.3, 1170.7}, {41.7, 39.7}}, identifier: 'star.fill', label: 'Favorite'
+                                            StaticText, 0x101ea3750, {{236.3, 1168.5}, {128.0, 48.0}}, label: '8 of 18'
+                                              StaticText, 0x101ea3870, {{289.7, 1168.5}, {26.0, 48.0}}, label: '8'
+                                              StaticText, 0x101ea3990, {{315.7, 1168.5}, {17.3, 48.0}}, label: ' / '
+                                              StaticText, 0x101ea3ab0, {{333.0, 1168.5}, {31.3, 48.0}}, label: '18'
+                                            Other, 0x10189ce80, {{220.0, 1222.5}, {144.3, 143.7}}, label: '3 of 6 lessons'
+                                              StaticText, 0x101dd5720, {{220.0, 1222.5}, {69.3, 48.0}}, label: '3 of 6'
+                                                StaticText, 0x10189d1e0, {{220.0, 1222.5}, {26.0, 48.0}}, label: '3'
+                                                StaticText, 0x10189d530, {{246.0, 1222.5}, {17.3, 48.0}}, label: ' / '
+                                                StaticText, 0x10189e030, {{263.3, 1222.5}, {26.0, 48.0}}, label: '6'
+                                              StaticText, 0x10189e3b0, {{293.3, 1222.5}, {71.0, 143.7}}, label: 'lessons'
+                                          Other, 0x10189e700, {{126.0, 1873.0}, {150.0, 624.0}}
+                                          Button, 0x10189ea60, {{187.7, 1883.7}, {64.0, 82.0}}, identifier: 'learn.lesson.gtr-1-1', label: 'Meet your guitar', value: 3 of 3 stars, Selected
+                                            Image, 0x10189edd0, {{210.0, 1906.3}, {19.7, 19.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                            Image, 0x10189f140, {{198.3, 1954.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'Favorite'
+                                            Image, 0x10189f4a0, {{214.0, 1954.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'Favorite'
+                                            Image, 0x10189f800, {{229.3, 1954.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'Favorite'
+                                          Button, 0x101ea3bd0, {{187.3, 1987.7}, {64.0, 82.0}}, identifier: 'learn.lesson.gtr-1-2', label: 'The open strings', value: 2 of 3 stars, Selected
+                                            Image, 0x101ea3cf0, {{209.7, 2010.3}, {19.7, 19.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                            Image, 0x101ea3e10, {{198.0, 2058.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'Favorite'
+                                            Image, 0x1018a0310, {{213.7, 2058.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'Favorite'
+                                            Image, 0x1018a0690, {{229.0, 2058.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'Favorite'
+                                          Button, 0x1018a0a00, {{165.7, 2091.7}, {64.0, 82.0}}, identifier: 'learn.lesson.gtr-1-3', label: 'Your first fretted notes', value: 3 of 3 stars, Selected
+                                            Image, 0x101ea3f30, {{188.0, 2114.3}, {19.7, 19.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                            Image, 0x101ea4050, {{176.3, 2162.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'Favorite'
+                                            Image, 0x101ea4170, {{192.0, 2162.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'Favorite'
+                                            Image, 0x101ea4290, {{207.3, 2162.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'Favorite'
+                                          Button, 0x101ea43b0, {{127.7, 2185.0}, {130.7, 104.0}}, identifier: 'learn.lesson.gtr-1-4', label: 'Your first chord: E minor', value: Next lesson
+                                            Image, 0x101ea44d0, {{171.3, 2223.7}, {17.0, 27.0}}, identifier: 'music.note', label: 'Song'
+                                            StaticText, 0x101ea45f0, {{142.7, 2213.0}, {97.0, 48.0}}, label: 'Start'
+                                            Image, 0x101ea4710, {{242.7, 2233.0}, {5.3, 8.3}}, identifier: 'chevron.forward', label: 'Forward'
+                                          Button, 0x101ea4830, {{151.0, 2305.0}, {72.0, 78.0}}, identifier: 'learn.lesson.gtr-1-5', label: 'First-steps challenge', value: Locked
+                                          Button, 0x101ea4950, {{179.0, 2413.0}, {64.0, 70.0}}, identifier: 'learn.lesson.gtr-1-6', label: 'Mary Had a Little Lamb: three notes', value: Locked
+                                      Other, 0x1018a0d70, {{369.0, 62.0}, {30.0, 729.0}}, label: 'Vertical scroll bar, 14 pages', value: 0%
+                                        Other, 0x1018a10f0, {{396.0, 65.0}, {3.0, 87.7}}
+                                      Other, 0x1018a1490, {{369.0, 62.0}, {30.0, 729.0}}, label: 'Vertical scroll bar, 14 pages', value: 0%
+                                        Other, 0x1018a1830, {{396.0, 65.0}, {3.0, 87.7}}
+                                    Other, 0x1018a1bb0, {{0.0, 0.0}, {402.0, 20.0}}
+                            Other, 0x1018a1f00, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x101ea4a70, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x1018a2270, {{0.0, 791.0}, {402.0, 83.0}}
+                Other, 0x1018a25f0, {{0.0, 791.0}, {402.0, 83.0}}
+                  Other, 0x1018a2970, {{0.0, 0.0}, {402.0, 874.0}}
+                    TabBar, 0x1018a2cc0, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar'
+                      Other, 0x1018a3020, {{21.0, 791.0}, {360.0, 62.0}}
+                        Other, 0x1018a33b0, {{21.0, 791.0}, {78.0, 54.0}}
+                        Other, 0x101ea4b90, {{21.0, 791.0}, {360.0, 62.0}}
+                          Button, 0x101ea4cb0, {{25.0, 795.0}, {78.0, 54.0}}, identifier: 'gauge.with.needle', label: 'Tune'
+                            Image, 0x101ea4dd0, {{50.0, 801.3}, {27.3, 27.3}}, identifier: 'gauge.with.needle.fill', label: 'gauge.with.needle.fill'
+                          Button, 0x101ea4ef0, {{93.5, 795.0}, {78.0, 54.0}}, identifier: 'graduationcap', label: 'Learn', Selected
+                            Image, 0x101ea5010, {{114.5, 801.7}, {36.7, 31.3}}, identifier: 'graduationcap.fill', label: 'itunes u'
+                          Button, 0x1018a3720, {{162.0, 795.0}, {78.0, 54.0}}, identifier: 'music.note.list', label: 'Songs'
+                            Image, 0x1018a3a80, {{186.0, 801.7}, {29.3, 27.0}}, identifier: 'music.note.list', label: 'playlist'
+                          Button, 0x1018a3dc0, {{230.5, 795.0}, {78.0, 54.0}}, identifier: 'metronome', label: 'Practice'
+                            Image, 0x1018a4130, {{255.5, 801.7}, {28.7, 26.0}}, identifier: 'metronome.fill', label: 'metronome.fill'
+                          Button, 0x1018a4480, {{299.0, 795.0}, {78.0, 54.0}}, identifier: 'chart.bar', label: 'Progress'
+                            Image, 0x1018a47d0, {{321.0, 802.3}, {35.0, 25.3}}, identifier: 'chart.bar.fill', label: 'chart column'
+                        Other, 0x1018a4b20, {{93.5, 795.0}, {78.0, 54.0}}
+                          Other, 0x1018a4e80, {{93.5, 795.0}, {78.0, 54.0}}
+                            Other, 0x1018a51e0, {{93.5, 795.0}, {78.0, 54.0}}
+                            Other, 0x1018a5560, {{93.5, 795.0}, {78.0, 54.0}}
+                              Other, 0x1018a58f0, {{93.5, 795.0}, {78.0, 54.0}}
+                                Other, 0x1018a5c50, {{93.5, 795.0}, {78.0, 54.0}}
+                                  Other, 0x1018a5ff0, {{93.5, 795.0}, {78.0, 54.0}}
+                                Other, 0x1018a6340, {{93.5, 795.0}, {78.0, 54.0}}
+                              Other, 0x1018a66d0, {{93.5, 795.0}, {78.0, 54.0}}
+                  Other, 0x1018a6a50, {{0.0, 791.0}, {402.0, 83.0}}
+                    Other, 0x1018a6da0, {{0.0, 791.0}, {402.0, 83.0}}
+                      Other, 0x1018a7140, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x1018a74c0, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x1018a7810, {{0.0, 791.0}, {402.0, 83.0}}
+                            Other, 0x1018a7b70, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x1018a7ef0, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x1018a8250, {{0.0, 791.0}, {402.0, 83.0}}
+      Other, 0x1018a85a0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1018a8900, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x1018a8c80, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x1018a9000, {{0.0, 62.0}, {402.0, 778.0}}
+            Button, 0x1018a9370, {{8.0, 66.0}, {44.0, 44.0}}, identifier: 'lesson.close', label: 'Close lesson'
+            Other, 0x1018a96e0, {{60.0, 68.2}, {322.0, 39.8}}, label: 'The open strings', value: Step 6 of 6
+              StaticText, 0x1018a9a40, {{60.0, 68.2}, {180.0, 26.7}}, label: 'The open strings'
+              StaticText, 0x1018a9da0, {{272.0, 69.2}, {110.0, 25.3}}, label: 'Step 6 of 6'
+              Other, 0x1018aa100, {{60.0, 102.0}, {322.0, 6.0}}
+            ScrollView, 0x1018aa480, {{0.0, 116.0}, {402.0, 758.0}}, identifier: 'along.scroll'
+              Other, 0x1018aa800, {{0.0, -193.7}, {402.0, 1515.3}}
+                StaticText, 0x1018aab90, {{20.0, -185.7}, {362.0, 141.3}}, label: 'Open-string roll call'
+                StaticText, 0x1018aaee0, {{20.0, -40.3}, {202.3, 116.7}}, label: '60 BPM · 6 notes'
+                Other, 0x1018ab270, {{230.3, -33.7}, {126.0, 54.0}}, label: 'Tempo', value: 100%
+                  StaticText, 0x1018ab5e0, {{238.3, -30.7}, {110.0, 48.0}}, label: '100%'
+                Button, 0x1018ab950, {{209.7, 91.0}, {44.0, 44.0}}, identifier: 'along.calibrate', label: 'Calibrate timing'
+                Image, 0x1018abc90, {{261.7, 84.3}, {68.3, 57.0}}, identifier: 'along.band.headphones', label: 'Full band in headphones'
+                Switch, 0x1018ac000, {{338.0, 91.0}, {44.0, 44.0}}, identifier: 'along.band', label: 'Backing band', value: 1
+                Other, 0x1018ac370, {{12.0, 155.3}, {378.0, 420.0}}, label: 'Play-along, 6 notes'
+                  Other, 0x1018ac6e0, {{12.0, 155.3}, {378.0, 420.0}}
+                Other, 0x1018aca40, {{20.0, 589.3}, {341.0, 141.3}}, identifier: 'along.next', label: 'Next: E, String 6, open'
+                  StaticText, 0x1018acd90, {{20.0, 602.7}, {95.0, 48.0}}, label: 'Next'
+                  StaticText, 0x1018ad0f0, {{125.0, 589.3}, {63.7, 65.7}}, label: 'E2'
+                  StaticText, 0x1018ad450, {{32.0, 669.0}, {317.0, 55.7}}, label: 'String 6, open'
+                Image, 0x1018ad7e0, {{21.3, 756.7}, {11.3, 9.7}}, identifier: 'arrow.turn.down.right', label: 'Next'
+                StaticText, 0x1018adb30, {{50.0, 746.7}, {30.0, 55.7}}, label: '0'
+                StaticText, 0x1018adeb0, {{104.0, 746.7}, {30.0, 55.7}}, label: '0'
+                StaticText, 0x1018ae230, {{158.8, 746.7}, {30.0, 55.7}}, label: '0'
+                StaticText, 0x1018ae590, {{213.7, 746.7}, {30.0, 55.7}}, label: '0'
+                StaticText, 0x1018ae8e0, {{267.7, 746.7}, {30.0, 55.7}}, label: '0'
+                StaticText, 0x1018aec60, {{50.2, 802.3}, {29.7, 48.0}}, label: 'A'
+                StaticText, 0x1018aefb0, {{104.0, 802.3}, {30.0, 48.0}}, label: 'D'
+                StaticText, 0x1018af300, {{158.0, 802.3}, {31.7, 48.0}}, label: 'G'
+                StaticText, 0x1018af670, {{215.5, 802.3}, {26.3, 48.0}}, label: 'B'
+                StaticText, 0x1018af9c0, {{271.3, 802.3}, {22.7, 48.0}}, label: 'E'
+                Button, 0x1018afd40, {{20.0, 1249.0}, {362.0, 60.7}}, identifier: 'lesson.continue', label: 'Start'
+                Other, 0x1018b00d0, {{0.0, 0.0}, {0.0, 0.0}}
+              Other, 0x1018b0440, {{369.0, 144.0}, {30.0, 668.0}}, label: 'Vertical scroll bar, 3 pages', value: 39%
+                Other, 0x1018b07e0, {{396.0, 279.3}, {3.0, 324.0}}
+              Other, 0x1018b0b30, {{369.0, 144.0}, {30.0, 668.0}}, label: 'Vertical scroll bar, 3 pages', value: 39%
+                Other, 0x1018b0e80, {{396.0, 279.3}, {3.0, 324.0}}
+Path to element:
+ →Application, 0x10188d960, pid: 10960, label: 'Timbre'
+Query chain:
+ →Find: Target Application 'com.shahradazerisharghi.timbre'
+  Output: {
+    Application, 0x101eb3430, pid: 10960, label: 'Timbre'
+  }
+)
