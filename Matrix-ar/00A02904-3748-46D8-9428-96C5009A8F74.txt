@@ -1,0 +1,403 @@
+Optional(Attributes: Application, 0x105c8eaa0, pid: 85890, label: 'Timbre'
+Element subtree:
+ →Application, 0x105c8eaa0, pid: 85890, label: 'Timbre'
+    Window (Main), 0x10aa59f50, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x105b89870, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x105ba4cf0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x105b8a330, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x105b77fa0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x105ba3b80, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x105ba6800, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x105b88300, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x105ba53c0, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x105ba4280, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x105ba4610, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x105ba5040, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x105ba5a70, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x105ba4980, {{0.0, 0.0}, {402.0, 874.0}}
+                                Other, 0x10acaebc0, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x105c8b6d0, {{0.0, 0.0}, {402.0, 874.0}}
+                                    ScrollView, 0x10aca8130, {{0.0, 0.0}, {402.0, 874.0}}
+                                      Other, 0x10aca8250, {{0.0, -471.7}, {402.0, 9862.0}}
+                                        Other, 0x10ac0f2f0, {{0.0, -459.7}, {402.0, 2229.3}}
+                                          StaticText, 0x10ac0f410, {{336.0, -455.3}, {46.0, 35.3}}, identifier: 'screen.header.title', label: 'تعلّم'
+                                          Button, 0x10ac0eed0, {{66.0, -459.7}, {52.3, 44.0}}, identifier: 'streak.chip', label: 'أيام متتالية: ٧'
+                                            Other, 0x10ac0eff0, {{92.1, -445.8}, {12.4, 15.2}}
+                                            StaticText, 0x10ac99aa0, {{66.0, -459.7}, {52.3, 44.0}}, identifier: 'screen.header.streak.count', label: '٧'
+                                          Button, 0x10ac99bc0, {{20.0, -459.7}, {44.0, 44.0}}, identifier: 'level.ring', label: 'المستوى ٥، ٢٤٠ من ٥٠٠ XP'
+                                            StaticText, 0x10ac1fa30, {{28.8, -448.8}, {26.3, 22.3}}, identifier: 'screen.header.level.mark', label: 'مس ٥'
+                                          Button, 0x10ac1fb50, {{20.0, -393.7}, {362.0, 64.0}}, identifier: 'daily.compact', label: '١ من ٣‏، اليوم‏، درس · تدريب الأذن'
+                                            Other, 0x10aca15b0, {{330.0, -381.1}, {40.0, 38.9}}, label: '١ من ٣'
+                                              Other, 0x10aca16d0, {{330.0, -381.1}, {40.0, 38.9}}
+                                              StaticText, 0x10ac10370, {{340.8, -369.3}, {18.3, 15.3}}, label: '١ من ٣'
+                                                StaticText, 0x10ac10490, {{340.8, -369.3}, {6.3, 15.3}}, label: '١'
+                                                StaticText, 0x10ac0d3f0, {{347.2, -369.3}, {5.7, 15.3}}, label: ' / '
+                                                StaticText, 0x10ac0d510, {{352.8, -369.3}, {6.3, 15.3}}, label: '٣'
+                                            StaticText, 0x10ac99ec0, {{287.7, -380.3}, {30.3, 19.0}}, label: 'اليوم'
+                                            StaticText, 0x10ac99fe0, {{229.7, -359.3}, {88.3, 16.3}}, label: 'درس · تدريب الأذن'
+                                            Image, 0x10ac93f50, {{34.7, -367.3}, {7.0, 11.7}}, identifier: 'chevron.right', label: 'الأمام'
+                                          ScrollView, 0x10ac94070, {{0.0, -307.7}, {402.0, 170.0}}
+                                            Other, 0x10ac946c0, {{-2402.0, -307.7}, {2804.0, 170.0}}
+                                              Button, 0x10ac947e0, {{246.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.guitar', label: 'جيتار‏، ٣ من ١٥٤ دروس', Selected
+                                                Image, 0x10acaf2d0, {{217.8, -327.9}, {132.4, 132.4}}, label: 'render_guitar_acoustic'
+                                                StaticText, 0x10acaf3f0, {{333.0, -202.0}, {35.0, 19.0}}, label: 'جيتار'
+                                                Other, 0x10ac22790, {{308.7, -177.0}, {59.3, 15.3}}, label: '٣ من ١٥٤ دروس'
+                                                  StaticText, 0x10ac228b0, {{337.0, -177.0}, {31.0, 15.3}}, label: '٣ من ١٥٤'
+                                                    StaticText, 0x10ac229d0, {{337.0, -177.0}, {6.3, 15.3}}, label: '٣'
+                                                    StaticText, 0x10ac22af0, {{343.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x1059f4ea0, {{349.0, -177.0}, {19.0, 15.3}}, label: '١٥٤'
+                                                  StaticText, 0x105974f00, {{308.7, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x105988d90, {{260.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10ab2fea0, {{100.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.ukulele', label: 'يوكوليلي‏، ٠ من ٦١ دروس'
+                                                Image, 0x10ab2e180, {{85.0, -322.2}, {106.0, 121.1}}, label: '10_ukulele_soprano_ukulele'
+                                                StaticText, 0x1059f51a0, {{164.3, -202.0}, {57.7, 19.0}}, label: 'يوكوليلي'
+                                                Other, 0x1059f52c0, {{169.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٦١ دروس'
+                                                  StaticText, 0x10ab5c8c0, {{197.3, -177.0}, {24.7, 15.3}}, label: '٠ من ٦١'
+                                                    StaticText, 0x10ab5c9e0, {{197.3, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10ab5d520, {{203.7, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10ab5d640, {{209.3, -177.0}, {12.7, 15.3}}, label: '٦١'
+                                                  StaticText, 0x10ab5e180, {{169.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10ab5e2a0, {{114.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10ab5d100, {{-46.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.bass', label: 'غيتار باس‏، ٠ من ٣٢ دروس'
+                                                Image, 0x10ab5d220, {{-71.0, -324.7}, {126.1, 126.1}}, label: 'render_bass_p4'
+                                                StaticText, 0x10ab5cce0, {{13.7, -202.0}, {62.3, 19.0}}, label: 'غيتار باس'
+                                                Other, 0x10ab5ce00, {{23.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٣٢ دروس'
+                                                  StaticText, 0x10ab5dd60, {{51.3, -177.0}, {24.7, 15.3}}, label: '٠ من ٣٢'
+                                                    StaticText, 0x105b87fa0, {{51.3, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x105bb2720, {{57.7, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x105bb0bd0, {{63.3, -177.0}, {12.7, 15.3}}, label: '٣٢'
+                                                  StaticText, 0x105ba5700, {{23.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x105ba5dc0, {{-32.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x105ba6120, {{-192.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.violin', label: 'كمان‏، ٠ من ٣٩ دروس'
+                                                Image, 0x105b7c1a0, {{-217.0, -324.7}, {126.1, 126.1}}, label: 'render_violin'
+                                                StaticText, 0x105ba6b80, {{-98.3, -202.0}, {28.3, 19.0}}, label: 'كمان'
+                                                Other, 0x105bb0860, {{-123.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٣٩ دروس'
+                                                  StaticText, 0x105baed20, {{-94.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٣٩'
+                                                    StaticText, 0x105bb2aa0, {{-94.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x105bacad0, {{-88.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x105bb2390, {{-82.7, -177.0}, {12.7, 15.3}}, label: '٣٩'
+                                                  StaticText, 0x105bb2040, {{-123.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x105ba9e00, {{-178.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x105bb1ce0, {{-338.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.cello', label: 'تشيلو‏، ٠ من ٣٢ دروس'
+                                                Image, 0x105bb1620, {{-363.0, -324.7}, {126.1, 126.1}}, label: 'render_cello'
+                                                StaticText, 0x105ba64b0, {{-254.0, -202.0}, {38.0, 19.0}}, label: 'تشيلو'
+                                                Other, 0x105bab2b0, {{-269.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٣٢ دروس'
+                                                  StaticText, 0x105baf0b0, {{-240.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٣٢'
+                                                    StaticText, 0x105bb1980, {{-240.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x105baabf0, {{-234.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x105bac780, {{-228.7, -177.0}, {12.7, 15.3}}, label: '٣٢'
+                                                  StaticText, 0x105ba8d00, {{-269.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x105bab9b0, {{-324.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x105b76460, {{-484.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.mandolin', label: 'مندولين‏، ٠ من ٣٤ دروس'
+                                                Image, 0x105baaf60, {{-509.0, -324.7}, {126.1, 126.1}}, label: 'render_mandolin'
+                                                StaticText, 0x105bac400, {{-407.7, -202.0}, {45.7, 19.0}}, label: 'مندولين'
+                                                Other, 0x105baa860, {{-415.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٣٤ دروس'
+                                                  StaticText, 0x105bab650, {{-386.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٣٤'
+                                                    StaticText, 0x105b75300, {{-386.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x105b760f0, {{-380.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x105b725f0, {{-374.7, -177.0}, {12.7, 15.3}}, label: '٣٤'
+                                                  StaticText, 0x105bac0a0, {{-415.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x105baa4d0, {{-470.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x105b76b10, {{-630.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.banjo', label: 'بانجو‏، ٠ من ٣١ دروس'
+                                                Image, 0x105b76e90, {{-645.0, -322.2}, {106.0, 121.1}}, label: '22_folk_world_strings_banjo_5_string'
+                                                StaticText, 0x105b767c0, {{-544.7, -202.0}, {36.7, 19.0}}, label: 'بانجو'
+                                                Other, 0x105b778d0, {{-561.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٣١ دروس'
+                                                  StaticText, 0x105b77210, {{-532.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٣١'
+                                                    StaticText, 0x105bb0f30, {{-532.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x105b78670, {{-526.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x105b78d30, {{-520.7, -177.0}, {12.7, 15.3}}, label: '٣١'
+                                                  StaticText, 0x105bb01d0, {{-561.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x105b84530, {{-616.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x105b83e40, {{-776.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.ear', label: 'تدريب الأذن‏، ٠ من ٤٠ دروس'
+                                                Other, 0x105bb12a0, {{-774.2, -297.9}, {72.5, 72.5}}
+                                                StaticText, 0x105babd30, {{-722.0, -202.0}, {68.0, 19.0}}, label: 'تدريب الأذن'
+                                                Other, 0x105b7be50, {{-707.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٤٠ دروس'
+                                                  StaticText, 0x105b7b770, {{-678.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٤٠'
+                                                    StaticText, 0x105bb0510, {{-678.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x105b81f10, {{-672.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10aaf5710, {{-666.7, -177.0}, {12.7, 15.3}}, label: '٤٠'
+                                                  StaticText, 0x10aafae60, {{-707.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10aaf4ed0, {{-762.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10aaf52f0, {{-922.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.theory', label: 'نظرية الموسيقى‏، ٠ من ٤٤ دروس'
+                                                Other, 0x10aa60390, {{-920.2, -297.9}, {72.5, 72.5}}
+                                                StaticText, 0x10aa604b0, {{-894.7, -202.0}, {94.7, 19.0}}, label: 'نظرية الموسيقى'
+                                                Other, 0x10aa59b30, {{-853.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٤٤ دروس'
+                                                  StaticText, 0x10aa59c50, {{-824.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٤٤'
+                                                    StaticText, 0x10aa5a790, {{-824.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10aa5a8b0, {{-818.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10aa6c8b0, {{-812.7, -177.0}, {12.7, 15.3}}, label: '٤٤'
+                                                  StaticText, 0x10aa6c9d0, {{-853.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10aa6ccd0, {{-908.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10aa6cdf0, {{-1068.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.rhythm', label: 'الإيقاع‏، ٠ من ٢٩ دروس'
+                                                Other, 0x10aa60770, {{-1066.2, -297.9}, {72.5, 72.5}}
+                                                StaticText, 0x10aa60890, {{-986.3, -202.0}, {40.3, 19.0}}, label: 'الإيقاع'
+                                                Other, 0x10aa6f950, {{-999.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٢٩ دروس'
+                                                  StaticText, 0x10aa6fa70, {{-970.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٢٩'
+                                                    StaticText, 0x10aa5abb0, {{-970.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10aa5acd0, {{-964.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10aa5a370, {{-958.7, -177.0}, {12.7, 15.3}}, label: '٢٩'
+                                                  StaticText, 0x10aa5a490, {{-999.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10aa6de20, {{-1054.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10aa6df40, {{-1214.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.voice', label: 'الغناء‏، ٠ من ٣٠ دروس'
+                                                Other, 0x10aa6e060, {{-1212.2, -297.9}, {72.5, 72.5}}
+                                                StaticText, 0x10ac22c10, {{-1127.0, -202.0}, {35.0, 19.0}}, label: 'الغناء'
+                                                Other, 0x10ac22d30, {{-1145.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٣٠ دروس'
+                                                  StaticText, 0x10ac22e50, {{-1116.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٣٠'
+                                                    StaticText, 0x10ac22f70, {{-1116.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10ab5de80, {{-1110.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10ab5e5a0, {{-1104.7, -177.0}, {12.7, 15.3}}, label: '٣٠'
+                                                  StaticText, 0x10ab5e6c0, {{-1145.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10ab5ede0, {{-1200.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10ac23090, {{-1360.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.songs', label: 'الأغاني‏، ٠ من ٣٨ دروس'
+                                                Other, 0x10ac231b0, {{-1358.2, -297.9}, {72.5, 72.5}}
+                                                StaticText, 0x10ac232d0, {{-1282.3, -202.0}, {44.3, 19.0}}, label: 'الأغاني'
+                                                Other, 0x10ac233f0, {{-1291.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٣٨ دروس'
+                                                  StaticText, 0x10ac23510, {{-1262.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٣٨'
+                                                    StaticText, 0x10ac23630, {{-1262.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10ac23750, {{-1256.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10ac23870, {{-1250.7, -177.0}, {12.7, 15.3}}, label: '٣٨'
+                                                  StaticText, 0x10ac23990, {{-1291.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10ac23ab0, {{-1346.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10ac23bd0, {{-1506.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.originals', label: 'أغانٍ أصلية‏، ٠ من ٦٠ دروس'
+                                                Other, 0x10ac23cf0, {{-1504.2, -297.9}, {72.5, 72.5}}
+                                                StaticText, 0x10ac23e10, {{-1450.7, -202.0}, {66.7, 19.0}}, label: 'أغانٍ أصلية'
+                                                Other, 0x10ac23f30, {{-1437.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٦٠ دروس'
+                                                  StaticText, 0x10ac24050, {{-1408.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٦٠'
+                                                    StaticText, 0x10ac24170, {{-1408.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10aa6e180, {{-1402.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10aa6e2a0, {{-1396.7, -177.0}, {12.7, 15.3}}, label: '٦٠'
+                                                  StaticText, 0x10aa6e3c0, {{-1437.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10aa6e4e0, {{-1492.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10aa6e600, {{-1652.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.standards', label: 'المعايير والكلاسيكيات‏، ٠ من ٤٧ دروس'
+                                                Image, 0x10aa6e720, {{-1677.0, -324.7}, {126.1, 126.1}}, label: 'render_guitar_acoustic'
+                                                StaticText, 0x10aa6e840, {{-1637.0, -199.0}, {107.0, 16.0}}, label: 'المعايير والكلاسيكيات'
+                                                Other, 0x10aa6e960, {{-1583.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٤٧ دروس'
+                                                  StaticText, 0x10ab5ef00, {{-1554.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٤٧'
+                                                    StaticText, 0x10ab613c0, {{-1554.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10ab614e0, {{-1548.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10ac24290, {{-1542.7, -177.0}, {12.7, 15.3}}, label: '٤٧'
+                                                  StaticText, 0x10ac243b0, {{-1583.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10ac244d0, {{-1638.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10ac245f0, {{-1798.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.ukulele-songbook', label: 'كتاب أغاني اليوكوليلي‏، ٠ من ١١٠ دروس'
+                                                Image, 0x10ac24710, {{-1813.0, -322.2}, {106.0, 121.1}}, label: '10_ukulele_soprano_ukulele'
+                                                StaticText, 0x10ac24830, {{-1782.0, -198.3}, {106.0, 15.3}}, label: 'كتاب أغاني اليوكوليلي'
+                                                Other, 0x10ac24950, {{-1735.3, -177.0}, {59.3, 15.3}}, label: '٠ من ١١٠ دروس'
+                                                  StaticText, 0x10ac24a70, {{-1707.0, -177.0}, {31.0, 15.3}}, label: '٠ من ١١٠'
+                                                    StaticText, 0x10ab617e0, {{-1707.0, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10aa6ea80, {{-1700.7, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10aa6eba0, {{-1695.0, -177.0}, {19.0, 15.3}}, label: '١١٠'
+                                                  StaticText, 0x10aa6ecc0, {{-1735.3, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10ac24b90, {{-1784.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10ac24cb0, {{-1944.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.mandolin-songbook', label: 'كتاب أغاني المندولين‏، ٠ من ٦٨ دروس'
+                                                Image, 0x10ac24dd0, {{-1969.0, -324.7}, {126.1, 126.1}}, label: 'render_mandolin'
+                                                StaticText, 0x10ac24ef0, {{-1928.7, -200.0}, {106.7, 17.0}}, label: 'كتاب أغاني المندولين'
+                                                Other, 0x10ac25010, {{-1875.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٦٨ دروس'
+                                                  StaticText, 0x10ac25130, {{-1846.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٦٨'
+                                                    StaticText, 0x10ac25250, {{-1846.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10ac25370, {{-1840.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10ac25490, {{-1834.7, -177.0}, {12.7, 15.3}}, label: '٦٨'
+                                                  StaticText, 0x10ac255b0, {{-1875.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10ac256d0, {{-1930.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10ac257f0, {{-2090.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.violin-songbook', label: 'كتاب أغاني الكمان‏، ٠ من ٦٦ دروس'
+                                                Image, 0x10ac25910, {{-2115.0, -324.7}, {126.1, 126.1}}, label: 'render_violin'
+                                                StaticText, 0x10ac25a30, {{-2075.3, -201.7}, {107.3, 18.7}}, label: 'كتاب أغاني الكمان'
+                                                Other, 0x10ac25b50, {{-2021.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٦٦ دروس'
+                                                  StaticText, 0x10ac25c70, {{-1992.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٦٦'
+                                                    StaticText, 0x10ac25d90, {{-1992.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10ac25eb0, {{-1986.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10ac25fd0, {{-1980.7, -177.0}, {12.7, 15.3}}, label: '٦٦'
+                                                  StaticText, 0x10ac260f0, {{-2021.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10ac26210, {{-2076.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10ac26330, {{-2236.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.cello-songbook', label: 'كتاب أغاني التشيلو‏، ٠ من ٦٥ دروس'
+                                                Image, 0x10ac26450, {{-2261.0, -324.7}, {126.1, 126.1}}, label: 'render_cello'
+                                                StaticText, 0x10ac26570, {{-2221.0, -200.3}, {107.0, 17.3}}, label: 'كتاب أغاني التشيلو'
+                                                Other, 0x10ac26690, {{-2167.0, -177.0}, {53.0, 15.3}}, label: '٠ من ٦٥ دروس'
+                                                  StaticText, 0x10ac267b0, {{-2138.7, -177.0}, {24.7, 15.3}}, label: '٠ من ٦٥'
+                                                    StaticText, 0x10ac268d0, {{-2138.7, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10ac269f0, {{-2132.3, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10ac26b10, {{-2126.7, -177.0}, {12.7, 15.3}}, label: '٦٥'
+                                                  StaticText, 0x10ac26c30, {{-2167.0, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10ac26d50, {{-2222.0, -155.7}, {108.0, 4.0}}
+                                              Button, 0x10ac26e70, {{-2382.0, -307.7}, {136.0, 170.0}}, identifier: 'learn.course.bass-songbook', label: 'كتاب أغاني غيتار الباس‏، ٠ من ١٢٠ دروس'
+                                                Image, 0x10ac26f90, {{-2407.0, -324.7}, {126.1, 126.1}}, label: 'render_bass_p4'
+                                                StaticText, 0x10ac270b0, {{-2366.7, -198.3}, {106.7, 15.3}}, label: 'كتاب أغاني غيتار الباس'
+                                                Other, 0x10ac271d0, {{-2319.3, -177.0}, {59.3, 15.3}}, label: '٠ من ١٢٠ دروس'
+                                                  StaticText, 0x10ac272f0, {{-2291.0, -177.0}, {31.0, 15.3}}, label: '٠ من ١٢٠'
+                                                    StaticText, 0x10ac27410, {{-2291.0, -177.0}, {6.3, 15.3}}, label: '٠'
+                                                    StaticText, 0x10ac27530, {{-2284.7, -177.0}, {5.7, 15.3}}, label: ' / '
+                                                    StaticText, 0x10ac27650, {{-2279.0, -177.0}, {19.0, 15.3}}, label: '١٢٠'
+                                                  StaticText, 0x10acc0a70, {{-2319.3, -177.0}, {24.3, 15.3}}, label: 'دروس'
+                                                Other, 0x10acc0b90, {{-2368.0, -155.7}, {108.0, 4.0}}
+                                          Button, 0x10acc0cb0, {{20.0, -115.7}, {362.0, 218.0}}, identifier: 'learn.continue', label: 'الوحدة ١ · ⁨مرحبًا أيها الجيتار⁩‏، تآلفك الأول: E الصغير‏، ٥ د · +٢٥ XP‏، متابعة'
+                                            StaticText, 0x10acc0dd0, {{223.3, -95.7}, {138.7, 15.3}}, label: 'الوحدة ١ · ⁨مرحبًا أيها الجيتار⁩'
+                                            StaticText, 0x10acc0ef0, {{236.3, -72.3}, {125.7, 70.7}}, label: 'تآلفك الأول: E الصغير'
+                                            StaticText, 0x10acc1010, {{283.0, 6.3}, {79.0, 20.0}}, label: '٥ د · +٢٥ XP'
+                                            Image, 0x10acc1130, {{330.3, 52.7}, {13.3, 15.0}}, identifier: 'play.fill', label: 'تشغيل'
+                                            StaticText, 0x10acc1250, {{277.7, 49.5}, {44.7, 21.7}}, label: 'متابعة'
+                                            Image, 0x10acc1370, {{16.2, -75.5}, {137.6, 137.6}}, label: 'render_guitar_acoustic'
+                                          StaticText, 0x10acc1490, {{321.0, 142.3}, {43.0, 15.3}}, label: 'الوحدة ١'
+                                          StaticText, 0x10acc15b0, {{218.3, 162.7}, {145.7, 25.3}}, label: 'مرحبًا أيها الجيتار'
+                                          StaticText, 0x10acc16d0, {{147.3, 193.0}, {216.7, 20.0}}, label: 'أمسكه واضبطه واعزف نغماتك الأولى.'
+                                          Other, 0x10acc17f0, {{38.0, 142.3}, {48.0, 44.0}}, label: 'النجوم: ٨ من ١٨, ٣ من ٦ دروس'
+                                            Image, 0x10acc1910, {{71.7, 143.0}, {13.3, 12.7}}, identifier: 'star.fill', label: 'المفضلة'
+                                            StaticText, 0x10acc1a30, {{38.0, 142.5}, {47.0, 15.3}}, label: '٨ من ١٨'
+                                              StaticText, 0x10acc1b50, {{38.0, 142.5}, {6.3, 15.3}}, label: '٨'
+                                              StaticText, 0x10acc1c70, {{44.3, 142.5}, {5.7, 15.3}}, label: ' / '
+                                              StaticText, 0x10acc1d90, {{50.0, 142.5}, {12.7, 15.3}}, label: '١٨'
+                                            Other, 0x10acc1eb0, {{38.0, 163.9}, {46.7, 15.3}}, label: '٣ من ٦ دروس'
+                                              StaticText, 0x10acc1fd0, {{66.3, 163.9}, {18.3, 15.3}}, label: '٣ من ٦'
+                                                StaticText, 0x10acc20f0, {{66.3, 163.9}, {6.3, 15.3}}, label: '٣'
+                                                StaticText, 0x10acc2210, {{72.7, 163.9}, {5.7, 15.3}}, label: ' / '
+                                                StaticText, 0x10acc2330, {{78.3, 163.9}, {6.3, 15.3}}, label: '٦'
+                                              StaticText, 0x10acc2450, {{38.0, 163.9}, {24.3, 15.3}}, label: 'دروس'
+                                          Other, 0x10acc2570, {{126.0, 249.0}, {150.0, 624.0}}
+                                          Button, 0x10acc2690, {{150.3, 259.7}, {64.0, 82.0}}, identifier: 'learn.lesson.gtr-1-1', label: 'تعرّف على جيتارك', value: ٣ من 3 نجوم, Selected
+                                            Image, 0x10acc27b0, {{172.7, 282.3}, {19.7, 19.0}}, identifier: 'checkmark', label: 'محدد', Selected
+                                            Image, 0x10acc28d0, {{192.3, 330.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'المفضلة'
+                                            Image, 0x10acc29f0, {{176.7, 330.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'المفضلة'
+                                            Image, 0x10acc2b10, {{161.0, 330.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'المفضلة'
+                                          Button, 0x10acc2c30, {{150.7, 363.7}, {64.0, 82.0}}, identifier: 'learn.lesson.gtr-1-2', label: 'الأوتار المطلقة', value: ٢ من 3 نجوم, Selected
+                                            Image, 0x10acc2d50, {{173.0, 386.3}, {19.7, 19.0}}, identifier: 'checkmark', label: 'محدد', Selected
+                                            Image, 0x10acc2e70, {{192.7, 434.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'المفضلة'
+                                            Image, 0x10acc2f90, {{177.0, 434.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'المفضلة'
+                                            Image, 0x10acc30b0, {{161.3, 434.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'المفضلة'
+                                          Button, 0x10acc31d0, {{172.3, 467.7}, {64.0, 82.0}}, identifier: 'learn.lesson.gtr-1-3', label: 'نغماتك الأولى على الدساتين', value: ٣ من 3 نجوم, Selected
+                                            Image, 0x10acc32f0, {{194.7, 490.3}, {19.7, 19.0}}, identifier: 'checkmark', label: 'محدد', Selected
+                                            Image, 0x10acc3410, {{214.3, 538.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'المفضلة'
+                                            Image, 0x10acc3530, {{198.7, 538.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'المفضلة'
+                                            Image, 0x10acc3650, {{183.0, 538.7}, {11.7, 11.0}}, identifier: 'star.fill', label: 'المفضلة'
+                                          Button, 0x10acc3770, {{169.6, 560.3}, {105.4, 105.4}}, identifier: 'learn.lesson.gtr-1-4', label: 'تآلفك الأول: E الصغير', value: الدرس التالي
+                                            Image, 0x10acc3890, {{213.7, 599.7}, {17.0, 27.0}}, identifier: 'music.note', label: 'أغنية'
+                                            StaticText, 0x10acc39b0, {{242.0, 605.3}, {17.3, 15.3}}, label: 'ابدأ'
+                                            Image, 0x10acc3ad0, {{233.5, 609.0}, {5.3, 8.3}}, identifier: 'chevron.forward', label: 'الأمام'
+                                          Button, 0x10acc3bf0, {{179.0, 681.0}, {72.0, 78.0}}, identifier: 'learn.lesson.gtr-1-5', label: 'تحدّي الخطوات الأولى', value: مقفل
+                                          Button, 0x10acc3d10, {{159.0, 789.0}, {64.0, 70.0}}, identifier: 'learn.lesson.gtr-1-6', label: 'كان لدى ماري حمل صغير: ثلاث نغمات', value: مقفل
+                                          StaticText, 0x10accb8a0, {{321.0, 913.0}, {43.0, 15.3}}, label: 'الوحدة ٢'
+                                          StaticText, 0x10accb9c0, {{257.0, 933.3}, {107.0, 25.3}}, label: 'ألحانك الأولى'
+                                          StaticText, 0x10accbae0, {{121.7, 963.7}, {242.3, 42.0}}, label: 'نغمات على الوترين 1 و2، وقراءة التابلتشر، وأول لحنين لك.'
+                                          Other, 0x10accbc00, {{38.0, 913.0}, {24.0, 24.0}}, label: 'Timbre Pro'
+                                            Image, 0x10accbd20, {{46.3, 919.7}, {7.7, 10.7}}, identifier: 'lock.fill', label: 'قفل'
+                                          Other, 0x10accbe40, {{38.0, 943.0}, {48.0, 44.0}}, label: 'النجوم: ٠ من ٢١, ٠ من ٧ دروس'
+                                            Image, 0x10accbf60, {{71.7, 943.7}, {13.3, 12.7}}, identifier: 'star.fill', label: 'المفضلة'
+                                            StaticText, 0x10accc080, {{38.0, 943.2}, {47.0, 15.3}}, label: '٠ من ٢١'
+                                              StaticText, 0x10accc1a0, {{38.0, 943.2}, {6.3, 15.3}}, label: '٠'
+                                              StaticText, 0x10accc2c0, {{44.3, 943.2}, {5.7, 15.3}}, label: ' / '
+                                              StaticText, 0x10accc3e0, {{50.0, 943.2}, {12.7, 15.3}}, label: '٢١'
+                                            Other, 0x10accc500, {{38.0, 964.5}, {46.7, 15.3}}, label: '٠ من ٧ دروس'
+                                              StaticText, 0x10accc620, {{66.3, 964.5}, {18.3, 15.3}}, label: '٠ من ٧'
+                                                StaticText, 0x10accc740, {{66.3, 964.5}, {6.3, 15.3}}, label: '٠'
+                                                StaticText, 0x10accc860, {{72.7, 964.5}, {5.7, 15.3}}, label: ' / '
+                                                StaticText, 0x10accc980, {{78.3, 964.5}, {6.3, 15.3}}, label: '٧'
+                                              StaticText, 0x10acccaa0, {{38.0, 964.5}, {24.3, 15.3}}, label: 'دروس'
+                                          Other, 0x10acccbc0, {{126.0, 1041.7}, {150.0, 728.0}}
+                                          Button, 0x10acccce0, {{145.0, 1057.7}, {68.0, 74.0}}, identifier: 'learn.lesson.gtr-2-1', label: 'ثلاث نغمات على الوتر 2', value: Timbre Pro
+                                            Image, 0x10accce00, {{174.0, 1082.7}, {14.0, 22.3}}, identifier: 'music.note', label: 'أغنية'
+                                            Other, 0x10acccf20, {{145.0, 1057.7}, {24.0, 24.0}}, label: 'Timbre Pro'
+                                              Image, 0x10accd040, {{153.0, 1064.3}, {7.7, 10.7}}, identifier: 'lock.fill', label: 'قفل'
+                                          Button, 0x10accd160, {{165.3, 1161.7}, {68.0, 74.0}}, identifier: 'learn.lesson.gtr-2-2', label: 'قراءة التابلتشر', value: Timbre Pro
+                                            Image, 0x10ac9bbc0, {{194.3, 1186.7}, {14.0, 22.3}}, identifier: 'music.note', label: 'أغنية'
+                                            Other, 0x10ac9bce0, {{165.3, 1161.7}, {24.0, 24.0}}, label: 'Timbre Pro'
+                                              Image, 0x10ac9be00, {{173.3, 1168.3}, {7.7, 10.7}}, identifier: 'lock.fill', label: 'قفل'
+                                          Button, 0x10acbe3d0, {{185.0, 1265.7}, {68.0, 74.0}}, identifier: 'learn.lesson.gtr-2-3', label: 'نغمات طويلة وقصيرة', value: Timbre Pro
+                                            Image, 0x10acbe4f0, {{214.0, 1290.7}, {14.0, 22.3}}, identifier: 'music.note', label: 'أغنية'
+                                            Other, 0x10acbe610, {{185.0, 1265.7}, {24.0, 24.0}}, label: 'Timbre Pro'
+                                              Image, 0x10acbe730, {{193.0, 1272.3}, {7.7, 10.7}}, identifier: 'lock.fill', label: 'قفل'
+                                          Button, 0x10acbe850, {{181.3, 1369.7}, {68.0, 74.0}}, identifier: 'learn.lesson.gtr-2-4', label: 'نشيد الفرح', value: Timbre Pro
+                                            Image, 0x10acbdb90, {{204.7, 1394.7}, {25.3, 22.0}}, identifier: 'music.quarternote.3', label: 'music.quarternote.3'
+                                            Other, 0x10acbdcb0, {{181.3, 1369.7}, {24.0, 24.0}}, label: 'Timbre Pro'
+                                              Image, 0x10acbddd0, {{189.3, 1376.3}, {7.7, 10.7}}, identifier: 'lock.fill', label: 'قفل'
+                                          Button, 0x10acbe040, {{158.0, 1473.7}, {68.0, 74.0}}, identifier: 'learn.lesson.gtr-2-5', label: 'كان لدى ماري حمل صغير', value: Timbre Pro
+                                            Image, 0x10ac9d880, {{181.3, 1498.7}, {25.3, 22.0}}, identifier: 'music.quarternote.3', label: 'music.quarternote.3'
+                                            Other, 0x10ac9d9a0, {{158.0, 1473.7}, {24.0, 24.0}}, label: 'Timbre Pro'
+                                              Image, 0x10ac9dac0, {{166.0, 1480.3}, {7.7, 10.7}}, identifier: 'lock.fill', label: 'قفل'
+                                          Button, 0x10ac9dbe0, {{143.0, 1577.7}, {68.0, 74.0}}, identifier: 'learn.lesson.gtr-2-spotlight', label: 'أغنية تحت الضوء: رسائل في علبة أحذية', value: Timbre Pro
+                                            Image, 0x10ac9dd00, {{172.0, 1602.7}, {14.0, 22.3}}, identifier: 'music.note', label: 'أغنية'
+                                            Other, 0x10ac9de20, {{143.0, 1577.7}, {24.0, 24.0}}, label: 'Timbre Pro'
+                                              Image, 0x10ac9df40, {{151.0, 1584.3}, {7.7, 10.7}}, identifier: 'lock.fill', label: 'قفل'
+                                          Button, 0x10ac9e060, {{150.0, 1677.7}, {76.0, 82.0}}, identifier: 'learn.lesson.gtr-2-6', label: 'تحدّي الألحان', value: Timbre Pro
+                                            Image, 0x10ac9e180, {{173.7, 1705.0}, {32.7, 25.7}}, identifier: 'crown.fill', label: 'crown.fill'
+                                            Other, 0x10ac9e2a0, {{150.0, 1677.7}, {24.0, 24.0}}, label: 'Timbre Pro'
+                                              Image, 0x10ac9e3c0, {{158.0, 1684.3}, {7.7, 10.7}}, identifier: 'lock.fill', label: 'قفل'
+                                      Other, 0x10ac9e6e0, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x10ac9e800, {{0.0, 726.2}, {402.0, 147.8}}
+                                      Other, 0x10ab61900, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x10ab5f200, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Other, 0x10ab5f320, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x10ab5d940, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Other, 0x10ab5da60, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x10ab60fa0, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x10ab610c0, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Image, 0x10ac9e920, {{-120.0, 731.0}, {642.0, 286.0}}, identifier: 'AdditionalDimmingOverlay'
+                                      Other, 0x10ac9ea40, {{-24.0, 62.0}, {30.0, 729.0}}, label: 'شريط تمرير رأسي, ‏١٤ صفحة', value: ‏٦٪؜
+                                        Other, 0x10ac9eb60, {{3.0, 106.0}, {3.0, 67.0}}
+                                      Other, 0x10ac9ec80, {{-24.0, 62.0}, {30.0, 729.0}}, label: 'شريط تمرير رأسي, ‏١٤ صفحة', value: ‏٦٪؜
+                                        Other, 0x10ac9eda0, {{3.0, 106.0}, {3.0, 67.0}}
+                                    Other, 0x10ac9eec0, {{0.0, 0.0}, {402.0, 20.0}}
+                            Other, 0x10aa6ede0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x10aa6ef00, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x10aa6f020, {{0.0, 791.0}, {402.0, 83.0}}
+                Other, 0x10aa6f140, {{0.0, 791.0}, {402.0, 83.0}}
+                  Other, 0x10aa6f260, {{0.0, 0.0}, {402.0, 874.0}}
+                    TabBar, 0x10aa6f380, {{0.0, 791.0}, {402.0, 83.0}}, label: 'شريط علامات التبويب'
+                      Other, 0x10aa6f4a0, {{21.0, 791.0}, {360.0, 62.0}}
+                        Other, 0x10aa6f5c0, {{231.2, 795.0}, {77.0, 54.0}}
+                          Other, 0x10aa6f6e0, {{231.2, 795.0}, {77.0, 54.0}}
+                            Other, 0x10aa6d210, {{231.2, 795.0}, {77.0, 54.0}}
+                            Other, 0x10aa6d330, {{231.2, 795.0}, {77.0, 54.0}}
+                              Other, 0x10aa6d450, {{231.2, 795.0}, {77.0, 54.0}}
+                                Other, 0x10aa6d570, {{231.2, 795.0}, {77.0, 54.0}}
+                                  Other, 0x10aa6d690, {{231.2, 795.0}, {77.0, 54.0}}
+                                Other, 0x10aa6d7b0, {{231.2, 795.0}, {77.0, 54.0}}
+                              Other, 0x10ac9efe0, {{231.2, 795.0}, {77.0, 54.0}}
+                        Other, 0x10ac9f100, {{21.0, 791.0}, {77.0, 54.0}}
+                        Other, 0x10ac9f220, {{21.0, 791.0}, {360.0, 62.0}}
+                          Button, 0x10ac9f340, {{300.0, 795.0}, {77.0, 54.0}}, identifier: 'gauge.with.needle', label: 'ضبط'
+                            Image, 0x10ac9f460, {{325.0, 801.3}, {27.3, 27.3}}, identifier: 'gauge.with.needle.fill', label: 'gauge.with.needle.fill'
+                          Button, 0x10ac9f580, {{231.2, 795.0}, {77.0, 54.0}}, identifier: 'graduationcap', label: 'تعلّم', Selected
+                            Image, 0x10ac9f6a0, {{251.2, 801.7}, {36.7, 31.3}}, identifier: 'graduationcap.fill', label: 'itunes u'
+                          Button, 0x10ac9f7c0, {{162.5, 795.0}, {77.0, 54.0}}, identifier: 'music.note.list', label: 'الأغاني'
+                            Image, 0x10ac9f8e0, {{186.5, 801.7}, {29.3, 27.0}}, identifier: 'music.note.list', label: 'قائمة تشغيل'
+                          Button, 0x10ac9fa00, {{93.8, 795.0}, {77.0, 54.0}}, identifier: 'metronome', label: 'التمرين'
+                            Image, 0x10ac9af50, {{117.8, 801.7}, {28.7, 26.0}}, identifier: 'metronome.fill', label: 'metronome.fill'
+                          Button, 0x10ac9b070, {{25.0, 795.0}, {77.0, 54.0}}, identifier: 'chart.bar', label: 'التقدّم'
+                            Image, 0x10ac9b190, {{46.0, 802.3}, {35.0, 25.3}}, identifier: 'chart.bar.fill', label: 'مخطط عمودي'
+                  Other, 0x10ac9b2b0, {{0.0, 791.0}, {402.0, 83.0}}
+                    Other, 0x10ac9b3d0, {{0.0, 791.0}, {402.0, 83.0}}
+                      Other, 0x10ac9b4f0, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x10ac9a700, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x10ac9a820, {{0.0, 791.0}, {402.0, 83.0}}
+                            Other, 0x10ac9a940, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x10ac9aa60, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x10ac9ab80, {{0.0, 791.0}, {402.0, 83.0}}
+      Other, 0x10ac9aca0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10ac94f30, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x10ac95050, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x10aa6d8d0, {{0.0, 62.0}, {402.0, 778.0}}
+            Button, 0x10aa6d9f0, {{350.0, 66.0}, {44.0, 44.0}}, identifier: 'lesson.close', label: 'إغلاق الدرس'
+            Other, 0x10aa6db10, {{20.0, 73.2}, {322.0, 29.8}}, label: 'الأوتار المطلقة', value: الخطوة ٤ من ٦
+              StaticText, 0x10aa619b0, {{273.3, 73.2}, {68.7, 16.7}}, label: 'الأوتار المطلقة'
+              StaticText, 0x10aa61ad0, {{20.0, 74.2}, {61.3, 15.3}}, label: 'الخطوة ٤ من ٦'
+              Other, 0x10aa61bf0, {{20.0, 97.0}, {322.0, 6.0}}
+            ScrollView, 0x10aa61d10, {{0.0, 116.0}, {402.0, 658.0}}
+              Other, 0x10aa61e30, {{0.0, 116.0}, {402.0, 658.0}}
+                StaticText, 0x10aa61f50, {{219.0, 134.0}, {163.0, 35.3}}, label: 'ما اسم الوتر 5؟'
+                Other, 0x10aa62070, {{36.0, 205.3}, {330.0, 342.7}}, label: 'الوتر ٥ مفتوح'
+                Other, 0x10aa62190, {{20.0, 496.0}, {404.0, 266.0}}
+                  Other, 0x10aa622b0, {{164.0, 496.0}, {260.0, 260.0}}
+                  Button, 0x10aa623d0, {{206.0, 584.0}, {176.0, 84.0}}, identifier: 'lesson.option.0', label: '‏⁨A⁩'
+                  Button, 0x10aa624f0, {{20.0, 584.0}, {176.0, 84.0}}, identifier: 'lesson.option.1', label: '‏⁨D⁩'
+                  Button, 0x10aa62610, {{206.0, 678.0}, {176.0, 84.0}}, identifier: 'lesson.option.2', label: '‏⁨B⁩'
+                  Button, 0x10aa62730, {{20.0, 678.0}, {176.0, 84.0}}, identifier: 'lesson.option.3', label: '‏⁨G⁩'
+              Other, 0x10aa62850, {{-24.0, 116.0}, {30.0, 658.0}}, label: 'شريط تمرير رأسي, صفحة واحدة', value: ‏٠٪؜
+                Other, 0x10ab62020, {{3.0, 764.0}, {3.0, 7.0}}
+              Other, 0x10ab62140, {{-24.0, 116.0}, {30.0, 658.0}}, label: 'شريط تمرير رأسي, صفحة واحدة', value: ‏٠٪؜
+                Other, 0x10ab4c840, {{3.0, 764.0}, {3.0, 7.0}}
+            Button, 0x10ab4c960, {{20.0, 774.0}, {362.0, 54.0}}, identifier: 'lesson.continue', label: 'تحقّق', Disabled
+Path to element:
+ →Application, 0x105c8eaa0, pid: 85890, label: 'Timbre'
+Query chain:
+ →Find: Target Application 'com.shahradazerisharghi.timbre'
+  Output: {
+    Application, 0x10ab48bb0, pid: 85890, label: 'Timbre'
+  }
+)
