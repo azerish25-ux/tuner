@@ -1,0 +1,140 @@
+Optional(Attributes: Application, 0x103ce6be0, pid: 77180, label: 'Timbre'
+Element subtree:
+ →Application, 0x103ce6be0, pid: 77180, label: 'Timbre'
+    Window (Main), 0x103ce0760, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x103cdd500, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x103cdef40, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x103ce6160, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x103cde6e0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x103cdfce0, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x103cce610, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x103cea6a0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x103cea7c0, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x103cea8e0, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x103ceaa00, {{-108.0, 0.0}, {566.0, 874.0}}
+                          Other, 0x103ceab20, {{-108.0, 117.7}, {566.0, 598.0}}, identifier: 'tune.stage'
+                            Image, 0x103ceac40, {{-108.0, 149.7}, {566.0, 566.0}}, label: 'render_guitar_acoustic'
+                            Other, 0x103cead60, {{16.0, 117.7}, {370.0, 283.0}}
+                            StaticText, 0x103ceae80, {{59.0, 209.0}, {66.3, 28.7}}, label: 'Play E2'
+                            Other, 0x103ceafa0, {{181.3, 202.7}, {44.0, 44.0}}
+                            Other, 0x103ceb0c0, {{183.0, 181.3}, {44.0, 44.0}}
+                            Other, 0x103ceb1e0, {{185.7, 160.3}, {44.0, 44.0}}
+                            Other, 0x103ceb300, {{138.7, 159.7}, {44.0, 44.0}}
+                            Other, 0x103ceb420, {{138.0, 180.3}, {44.0, 44.0}}
+                            Other, 0x103ceb540, {{137.3, 201.3}, {44.0, 44.0}}
+                            Other, 0x103ceb660, {{334.0, 188.0}, {44.0, 62.3}}
+                            Button, 0x103ceb780, {{334.0, 188.0}, {44.0, 62.3}}, identifier: 'tune.strum', label: 'Strum to tune'
+                              Other, 0x103ceb8a0, {{345.0, 199.0}, {22.0, 22.0}}
+                              StaticText, 0x103ceb9c0, {{337.0, 235.0}, {38.0, 15.3}}, label: 'Strum'
+                            Button, 0x103cebae0, {{330.0, 264.3}, {52.0, 66.3}}, identifier: 'listenButton', label: 'Pause listening'
+                              Image, 0x103cebc00, {{330.0, 264.3}, {52.0, 66.3}}, identifier: 'pause.fill', label: 'Pause'
+                              StaticText, 0x103cebd20, {{337.7, 315.2}, {36.7, 15.3}}, label: 'Pause'
+                            Other, 0x103cebe40, {{44.7, 407.7}, {165.3, 38.0}}, identifier: 'tune.detection'
+                              Button, 0x103cebf60, {{44.7, 407.7}, {79.3, 38.0}}, identifier: 'tune.auto', label: 'Automatic', Selected
+                                Image, 0x103cec080, {{59.3, 423.7}, {6.3, 6.3}}, identifier: 'circle.fill', label: 'Circle'
+                                StaticText, 0x103cec1a0, {{44.7, 407.7}, {79.3, 38.0}}, label: 'Auto'
+                              Button, 0x103cec2c0, {{126.0, 407.7}, {84.0, 38.0}}, identifier: 'tune.manual', label: 'Manual'
+                            Button, 0x103cec3e0, {{223.0, 404.7}, {137.7, 44.0}}, identifier: 'tune.tone', label: 'Play reference tone'
+                              Image, 0x103cec500, {{241.7, 419.3}, {15.0, 15.0}}, identifier: 'tuningfork', label: 'Tune'
+                              StaticText, 0x103cec620, {{223.0, 404.7}, {137.7, 44.0}}, label: 'Reference'
+                          Other, 0x103cec740, {{141.0, 454.7}, {120.0, 138.0}}, label: 'Target E 2', value: No pitch
+                            StaticText, 0x103cec860, {{165.8, 454.7}, {48.7, 113.0}}, label: 'E'
+                            StaticText, 0x103cec980, {{217.5, 512.3}, {18.7, 38.0}}, label: '2'
+                            StaticText, 0x103cecaa0, {{141.0, 573.7}, {120.0, 19.0}}, label: 'Target 82.41 Hz'
+                          Other, 0x103cecbc0, {{32.0, 606.7}, {338.0, 38.0}}
+                          StaticText, 0x103cecce0, {{199.2, 658.7}, {3.7, 15.7}}, identifier: 'tune.status', label: 'Play E2'
+                          StaticText, 0x103cece00, {{22.0, 684.3}, {358.0, 15.3}}, label: 'Quest · tune every string, 0 of 6, +20 XP'
+                            StaticText, 0x103cecf20, {{22.0, 684.7}, {139.7, 14.3}}, label: 'Quest · tune every string'
+                            StaticText, 0x103ced040, {{167.7, 684.7}, {24.0, 14.3}}, label: '0 of 6'
+                              StaticText, 0x103ced160, {{167.7, 684.7}, {8.3, 14.3}}, label: '0'
+                              StaticText, 0x103ced280, {{176.0, 684.7}, {7.3, 14.3}}, label: ' / '
+                              StaticText, 0x103ced440, {{183.3, 684.7}, {8.3, 14.3}}, label: '6'
+                            StaticText, 0x103ced560, {{337.0, 684.3}, {43.0, 15.3}}, label: '+20 XP'
+                          Other, 0x1050ce6c0, {{24.0, 709.2}, {354.5, 73.8}}, identifier: 'tune.string.rail'
+                            Button, 0x1050c2820, {{26.0, 711.7}, {50.0, 50.0}}, identifier: 'string.6', label: 'String 1, E 4'
+                              StaticText, 0x1050c2400, {{41.3, 725.8}, {10.3, 21.7}}, label: 'E'
+                              StaticText, 0x1050c0720, {{52.7, 730.5}, {8.0, 15.3}}, label: '4'
+                              StaticText, 0x1050c17a0, {{42.1, 726.7}, {9.5, 19.9}}, label: 'E'
+                              StaticText, 0x1050c1fe0, {{52.5, 731.0}, {7.4, 14.1}}, label: '4'
+                            Button, 0x1050c3060, {{86.0, 711.7}, {50.0, 50.0}}, identifier: 'string.5', label: 'String 2, B 3'
+                              StaticText, 0x1050c3480, {{100.7, 725.8}, {12.0, 21.7}}, label: 'B'
+                              StaticText, 0x1050be5e0, {{113.7, 730.5}, {7.7, 15.3}}, label: '3'
+                              StaticText, 0x1050cd090, {{101.5, 726.7}, {11.0, 19.9}}, label: 'B'
+                              StaticText, 0x1050ceb50, {{113.5, 731.0}, {7.1, 14.1}}, label: '3'
+                            Button, 0x1050cec70, {{146.0, 711.7}, {50.0, 50.0}}, identifier: 'string.4', label: 'String 3, G 3'
+                              StaticText, 0x1050cefd0, {{159.5, 725.8}, {14.3, 21.7}}, label: 'G'
+                              StaticText, 0x1050cf0f0, {{174.8, 730.5}, {7.7, 15.3}}, label: '3'
+                              StaticText, 0x1050cf210, {{160.4, 726.7}, {13.2, 19.9}}, label: 'G'
+                              StaticText, 0x1050cf330, {{174.5, 731.0}, {7.1, 14.1}}, label: '3'
+                            Button, 0x1050cf450, {{206.0, 711.7}, {50.0, 50.0}}, identifier: 'string.3', label: 'String 4, D 3'
+                              StaticText, 0x1050cf570, {{219.8, 725.8}, {13.7, 21.7}}, label: 'D'
+                              StaticText, 0x1050cf690, {{234.5, 730.5}, {7.7, 15.3}}, label: '3'
+                              StaticText, 0x105151150, {{220.7, 726.7}, {12.6, 19.9}}, label: 'D'
+                              StaticText, 0x105197f20, {{234.2, 731.0}, {7.1, 14.1}}, label: '3'
+                            Button, 0x1051962b0, {{266.0, 711.7}, {50.0, 50.0}}, identifier: 'string.2', label: 'String 5, A 2'
+                              StaticText, 0x105198940, {{280.0, 725.8}, {13.3, 21.7}}, label: 'A'
+                              StaticText, 0x1051835f0, {{294.3, 730.5}, {7.7, 15.3}}, label: '2'
+                              StaticText, 0x1051985c0, {{280.9, 726.7}, {12.3, 19.9}}, label: 'A'
+                              StaticText, 0x105199400, {{294.1, 731.0}, {7.1, 14.1}}, label: '2'
+                            Button, 0x105199ac0, {{323.5, 709.2}, {55.0, 55.0}}, identifier: 'string.1', label: 'String 6, E 2', Selected
+                              StaticText, 0x105199750, {{340.6, 724.8}, {11.4, 23.8}}, label: 'E'
+                              StaticText, 0x10519a1c0, {{353.0, 729.9}, {8.4, 16.9}}, label: '2'
+                              StaticText, 0x105199e40, {{341.4, 725.7}, {10.5, 21.9}}, label: 'E'
+                              StaticText, 0x10519a510, {{352.9, 730.4}, {7.8, 15.5}}, label: '2'
+                            StaticText, 0x105193940, {{24.0, 769.7}, {47.0, 13.3}}, label: 'Thinnest'
+                            StaticText, 0x105195f50, {{332.0, 769.7}, {46.0, 13.3}}, label: 'Thickest'
+                          Button, 0x10518f7b0, {{20.0, 68.0}, {158.0, 24.0}}, identifier: 'tune.instrument', label: 'Acoustic guitar'
+                            StaticText, 0x105180c90, {{20.0, 68.0}, {138.3, 24.0}}, identifier: 'tune.instrument.name', label: 'Acoustic guitar'
+                            Image, 0x105194370, {{165.7, 76.7}, {11.0, 6.7}}, identifier: 'chevron.down', label: 'Go Down'
+                          Button, 0x10518ed20, {{20.0, 94.0}, {146.3, 23.7}}, identifier: 'tunings.menu', label: 'Standard · A4 440 Hz'
+                            Button, 0x10518f0a0, {{20.0, 94.0}, {146.3, 23.7}}
+                              StaticText, 0x10518f410, {{20.0, 94.0}, {146.3, 23.7}}, label: 'Standard · A4 440 Hz'
+                              Image, 0x1051862b0, {{156.7, 100.0}, {8.3, 11.7}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons'
+                          Button, 0x10518fb20, {{236.0, 71.0}, {54.0, 44.0}}, identifier: 'streak.chip', label: '7-day streak', value: Today: 1 of 3
+                            Other, 0x105195c00, {{249.8, 84.9}, {12.4, 15.2}}
+                            StaticText, 0x105196990, {{236.0, 71.0}, {54.0, 44.0}}, identifier: 'screen.header.streak.count', label: '7'
+                          Button, 0x105196cf0, {{292.0, 71.0}, {44.0, 44.0}}, identifier: 'level.ring', label: 'Level 5, 240 of 500 XP'
+                            StaticText, 0x1050cf7b0, {{301.8, 82.7}, {24.3, 20.3}}, identifier: 'screen.header.level.mark', label: 'LV 5'
+                          Button, 0x1050cf8d0, {{338.0, 71.0}, {44.0, 44.0}}, identifier: 'settings.open', label: 'Settings'
+                          Other, 0x1050cf9f0, {{0.0, 791.0}, {402.0, 83.0}}
+                Other, 0x103ced680, {{0.0, 791.0}, {402.0, 83.0}}
+                  Other, 0x103ced7a0, {{0.0, 0.0}, {402.0, 874.0}}
+                    TabBar, 0x103ced8c0, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar'
+                      Other, 0x103ced9e0, {{21.0, 791.0}, {360.0, 62.0}}
+                        Other, 0x1050cfb10, {{21.0, 791.0}, {78.0, 54.0}}
+                        Other, 0x1050cfc30, {{21.0, 791.0}, {360.0, 62.0}}
+                          Button, 0x103cedb00, {{25.0, 795.0}, {78.0, 54.0}}, identifier: 'gauge.with.needle', label: 'Tune', Selected
+                            Image, 0x103cedc20, {{50.0, 801.3}, {27.3, 27.3}}, identifier: 'gauge.with.needle.fill', label: 'gauge.with.needle.fill'
+                          Button, 0x103cedd40, {{93.5, 795.0}, {78.0, 54.0}}, identifier: 'graduationcap', label: 'Learn'
+                            Image, 0x103cede60, {{114.5, 801.7}, {36.7, 31.3}}, identifier: 'graduationcap.fill', label: 'itunes u'
+                          Button, 0x103cedf80, {{162.0, 795.0}, {78.0, 54.0}}, identifier: 'music.note.list', label: 'Songs'
+                            Image, 0x105198ce0, {{186.0, 801.7}, {29.3, 27.0}}, identifier: 'music.note.list', label: 'playlist'
+                          Button, 0x10519a870, {{230.5, 795.0}, {78.0, 54.0}}, identifier: 'metronome', label: 'Practice'
+                            Image, 0x10519ac00, {{255.5, 801.7}, {28.7, 26.0}}, identifier: 'metronome.fill', label: 'metronome.fill'
+                          Button, 0x10519af70, {{299.0, 795.0}, {78.0, 54.0}}, identifier: 'chart.bar', label: 'Progress'
+                            Image, 0x10519b2d0, {{321.0, 802.3}, {35.0, 25.3}}, identifier: 'chart.bar.fill', label: 'chart column'
+                        Other, 0x10519b610, {{25.0, 795.0}, {78.0, 54.0}}
+                          Other, 0x10519b980, {{25.0, 795.0}, {78.0, 54.0}}
+                            Other, 0x10519bcd0, {{25.0, 795.0}, {78.0, 54.0}}
+                            Other, 0x10519c020, {{25.0, 795.0}, {78.0, 54.0}}
+                              Other, 0x10519c370, {{25.0, 795.0}, {78.0, 54.0}}
+                                Other, 0x10519c6d0, {{25.0, 795.0}, {78.0, 54.0}}
+                                  Other, 0x10519ca30, {{25.0, 795.0}, {78.0, 54.0}}
+                                Other, 0x10519cdb0, {{25.0, 795.0}, {78.0, 54.0}}
+                              Other, 0x10519d140, {{25.0, 795.0}, {78.0, 54.0}}
+                  Other, 0x10519d4a0, {{0.0, 791.0}, {402.0, 83.0}}
+                    Other, 0x10519d840, {{0.0, 791.0}, {402.0, 83.0}}
+                      Other, 0x1050cfd50, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x1050cfe70, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x1050cff90, {{0.0, 791.0}, {402.0, 83.0}}
+                            Other, 0x1050d00b0, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x1050d01d0, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x1050d02f0, {{0.0, 791.0}, {402.0, 83.0}}
+Path to element:
+ →Application, 0x103ce6be0, pid: 77180, label: 'Timbre'
+Query chain:
+ →Find: Target Application 'com.shahradazerisharghi.timbre'
+  Output: {
+    Application, 0x1050745f0, pid: 77180, label: 'Timbre'
+  }
+)

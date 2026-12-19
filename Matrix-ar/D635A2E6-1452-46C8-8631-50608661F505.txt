@@ -1,0 +1,145 @@
+Optional(Attributes: Application, 0x105f0a130, pid: 86745, label: 'Timbre'
+Element subtree:
+ →Application, 0x105f0a130, pid: 86745, label: 'Timbre'
+    Window (Main), 0x106172750, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x106172e10, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x106173160, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x1061719c0, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x106172ab0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x1061734f0, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x106173bb0, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x1061745e0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x106174280, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x106174930, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x106174c80, {{-54.0, 0.0}, {562.0, 874.0}}
+                          Other, 0x106173f30, {{-54.0, 121.7}, {562.0, 594.0}}, identifier: 'tune.stage'
+                            Image, 0x106173860, {{-54.0, 153.7}, {562.0, 562.0}}, label: 'render_guitar_acoustic'
+                            Other, 0x106175010, {{16.0, 121.7}, {370.0, 281.0}}
+                            StaticText, 0x106175370, {{111.0, 212.7}, {66.3, 28.7}}, label: 'اعزف ⁨E2⁩'
+                            Other, 0x1061756c0, {{233.0, 206.3}, {44.0, 44.0}}
+                            Other, 0x106175a40, {{234.7, 185.0}, {44.0, 44.0}}
+                            Other, 0x106175de0, {{237.3, 164.0}, {44.0, 44.0}}
+                            Other, 0x106176150, {{190.7, 163.7}, {44.0, 44.0}}
+                            Other, 0x1061764b0, {{190.3, 184.0}, {44.0, 44.0}}
+                            Other, 0x106176810, {{189.3, 205.0}, {44.0, 44.0}}
+                            Other, 0x106176b80, {{0.0, 121.7}, {402.0, 281.0}}
+                            Other, 0x106176ec0, {{0.0, 0.0}, {0.0, 0.0}}
+                            Other, 0x106177220, {{20.0, 191.0}, {84.3, 62.3}}
+                            Button, 0x106177580, {{20.0, 191.0}, {84.3, 62.3}}, identifier: 'tune.strum', label: 'اضبط بالعزف على الأوتار'
+                              Other, 0x106177900, {{51.3, 202.0}, {22.0, 22.0}}
+                              StaticText, 0x106177c80, {{20.0, 238.0}, {84.3, 15.3}}, label: 'العزف على الأوتار'
+                            Button, 0x106177ff0, {{33.7, 267.3}, {57.0, 66.3}}, identifier: 'listenButton', label: 'إيقاف الاستماع مؤقتًا'
+                              Image, 0x106178370, {{33.7, 267.3}, {57.0, 66.3}}, identifier: 'pause.fill', label: 'إيقاف مؤقت'
+                              StaticText, 0x106178700, {{33.7, 318.2}, {57.0, 15.3}}, label: 'إيقاف مؤقت'
+                            Other, 0x106178a50, {{180.0, 409.7}, {144.0, 38.0}}, identifier: 'tune.detection'
+                              Button, 0x106178df0, {{242.0, 409.7}, {82.0, 38.0}}, identifier: 'tune.auto', label: 'تلقائي', Selected
+                                Image, 0x106179170, {{303.0, 425.7}, {6.3, 6.3}}, identifier: 'circle.fill', label: 'دائرة'
+                                StaticText, 0x106179500, {{242.0, 409.7}, {82.0, 38.0}}, label: 'تلقائي'
+                              Button, 0x106179860, {{180.0, 409.7}, {60.0, 38.0}}, identifier: 'tune.manual', label: 'يدوي'
+                            Button, 0x106179bd0, {{75.3, 406.7}, {91.7, 44.0}}, identifier: 'tune.tone', label: 'تشغيل النغمة المرجعية'
+                              Image, 0x106179f40, {{133.7, 421.3}, {15.0, 15.0}}, identifier: 'tuningfork', label: 'تناغم'
+                              StaticText, 0x106286630, {{75.3, 406.7}, {91.7, 44.0}}, label: 'مرجع'
+                          Other, 0x106286750, {{152.2, 456.7}, {97.7, 131.0}}, label: 'الهدف ⁨مي 2⁩', value: لا توجد نغمة
+                            StaticText, 0x106286870, {{167.5, 456.7}, {45.3, 106.0}}, label: 'E'
+                            StaticText, 0x106286990, {{215.8, 509.0}, {18.7, 38.0}}, label: '2'
+                            StaticText, 0x10617a2d0, {{152.2, 568.7}, {97.7, 19.0}}, label: 'الهدف ⁨٨٢٫٤١ Hz⁩'
+                          Other, 0x10617a640, {{32.0, 601.7}, {338.0, 38.0}}
+                          StaticText, 0x10617a9c0, {{199.2, 653.7}, {3.7, 17.7}}, identifier: 'tune.status', label: 'اعزف ⁨E2⁩'
+                          StaticText, 0x10617ad30, {{22.0, 681.3}, {358.0, 16.3}}, label: 'مهمة · اضبط كل وتر‏، ٠ من ٦‏، +٢٠ XP'
+                            StaticText, 0x10617b090, {{284.7, 681.3}, {95.3, 16.3}}, label: 'مهمة · اضبط كل وتر'
+                            StaticText, 0x10617b3e0, {{256.7, 681.3}, {22.0, 16.3}}, label: '٠ من ٦'
+                              StaticText, 0x10617b760, {{256.7, 681.3}, {7.3, 16.3}}, label: '٠'
+                              StaticText, 0x10617bae0, {{264.0, 681.3}, {7.3, 16.3}}, label: ' / '
+                              StaticText, 0x10617be30, {{271.3, 681.3}, {7.3, 16.3}}, label: '٦'
+                            StaticText, 0x106286ab0, {{22.0, 682.0}, {39.3, 15.3}}, label: '+٢٠ XP'
+                          Other, 0x106286bd0, {{23.5, 707.2}, {354.5, 75.8}}, identifier: 'tune.string.rail'
+                            Button, 0x106286cf0, {{23.5, 707.2}, {55.0, 55.0}}, identifier: 'string.1', label: 'الوتر ٦، ⁨مي 2⁩', Selected
+                              StaticText, 0x106286e10, {{40.5, 722.8}, {11.4, 23.8}}, label: 'E'
+                              StaticText, 0x106286f30, {{53.0, 727.9}, {8.4, 16.9}}, label: '2'
+                              StaticText, 0x106287050, {{41.4, 723.7}, {10.5, 21.9}}, label: 'E'
+                              StaticText, 0x106287170, {{52.9, 728.4}, {7.8, 15.5}}, label: '2'
+                            Button, 0x10617c1a0, {{86.0, 709.7}, {50.0, 50.0}}, identifier: 'string.2', label: 'الوتر ٥، ⁨لا 2⁩'
+                              StaticText, 0x10617c510, {{100.0, 723.8}, {13.3, 21.7}}, label: 'A'
+                              StaticText, 0x10617c870, {{114.3, 728.5}, {7.7, 15.3}}, label: '2'
+                              StaticText, 0x10617cbd0, {{100.9, 724.7}, {12.3, 19.9}}, label: 'A'
+                              StaticText, 0x10617cf40, {{114.1, 729.0}, {7.1, 14.1}}, label: '2'
+                            Button, 0x10617d290, {{146.0, 709.7}, {50.0, 50.0}}, identifier: 'string.3', label: 'الوتر ٤، ⁨ري 3⁩'
+                              StaticText, 0x105f58ef0, {{159.8, 723.8}, {13.7, 21.7}}, label: 'D'
+                              StaticText, 0x106287290, {{174.5, 728.5}, {7.7, 15.3}}, label: '3'
+                              StaticText, 0x10617d600, {{160.7, 724.7}, {12.6, 19.9}}, label: 'D'
+                              StaticText, 0x10617d9a0, {{174.2, 729.0}, {7.1, 14.1}}, label: '3'
+                            Button, 0x10617dd00, {{206.0, 709.7}, {50.0, 50.0}}, identifier: 'string.4', label: 'الوتر ٣، ⁨صول 3⁩'
+                              StaticText, 0x10617e080, {{219.5, 723.8}, {14.3, 21.7}}, label: 'G'
+                              StaticText, 0x105f25b00, {{234.8, 728.5}, {7.7, 15.3}}, label: '3'
+                              StaticText, 0x105f1d2c0, {{220.4, 724.7}, {13.2, 19.9}}, label: 'G'
+                              StaticText, 0x105f83dd0, {{234.5, 729.0}, {7.1, 14.1}}, label: '3'
+                            Button, 0x105f83ef0, {{266.0, 709.7}, {50.0, 50.0}}, identifier: 'string.5', label: 'الوتر ٢، ⁨سي 3⁩'
+                              StaticText, 0x105f7b030, {{280.7, 723.8}, {12.0, 21.7}}, label: 'B'
+                              StaticText, 0x105f7b150, {{293.7, 728.5}, {7.7, 15.3}}, label: '3'
+                              StaticText, 0x105f7b5a0, {{281.5, 724.7}, {11.0, 19.9}}, label: 'B'
+                              StaticText, 0x105f7b6c0, {{293.5, 729.0}, {7.1, 14.1}}, label: '3'
+                            Button, 0x105f7b7e0, {{326.0, 709.7}, {50.0, 50.0}}, identifier: 'string.6', label: 'الوتر ١، ⁨مي 4⁩'
+                              StaticText, 0x105f7bcc0, {{341.3, 723.8}, {10.3, 21.7}}, label: 'E'
+                              StaticText, 0x105f7bde0, {{352.7, 728.5}, {8.0, 15.3}}, label: '4'
+                              StaticText, 0x105f7bf00, {{342.1, 724.7}, {9.5, 19.9}}, label: 'E'
+                              StaticText, 0x105f73360, {{352.5, 729.0}, {7.4, 14.1}}, label: '4'
+                            StaticText, 0x1062873b0, {{24.0, 767.7}, {33.0, 15.3}}, label: 'الأسمك'
+                            StaticText, 0x1062874d0, {{347.3, 767.7}, {30.7, 15.3}}, label: 'الأنحف'
+                          Button, 0x1062875f0, {{267.7, 68.0}, {114.3, 26.0}}, identifier: 'tune.instrument', label: 'جيتار صوتي'
+                            StaticText, 0x106287710, {{287.3, 68.0}, {94.7, 26.0}}, identifier: 'tune.instrument.name', label: 'جيتار صوتي'
+                            Image, 0x106287830, {{269.0, 77.7}, {11.0, 6.7}}, identifier: 'chevron.down', label: 'الانتقال لأسفل'
+                          Button, 0x106287950, {{269.3, 96.0}, {112.7, 25.7}}, identifier: 'tunings.menu', label: '⁨قياسي⁩ · A4 ٤٤٠ Hz'
+                            Button, 0x106287a70, {{269.3, 96.0}, {112.7, 25.7}}
+                              StaticText, 0x106287b90, {{269.3, 96.0}, {112.7, 25.7}}, label: '⁨قياسي⁩ · A4 ٤٤٠ Hz'
+                              Image, 0x106287ed0, {{270.7, 103.0}, {8.3, 11.7}}, identifier: 'chevron.up.chevron.down', label: 'شارة رتبة لأعلى وأسفل'
+                          Button, 0x106287ff0, {{112.0, 73.0}, {52.3, 44.0}}, identifier: 'streak.chip', label: 'أيام متتالية: ٧', value: اليوم: ١ من ٣
+                            Other, 0x106288110, {{138.1, 86.9}, {12.4, 15.2}}
+                            StaticText, 0x106288230, {{112.0, 73.0}, {52.3, 44.0}}, identifier: 'screen.header.streak.count', label: '٧'
+                          Button, 0x1062887b0, {{66.0, 73.0}, {44.0, 44.0}}, identifier: 'level.ring', label: 'المستوى ٥، ٢٤٠ من ٥٠٠ XP'
+                            StaticText, 0x10617e410, {{74.8, 83.7}, {26.3, 22.3}}, identifier: 'screen.header.level.mark', label: 'مس ٥'
+                          Button, 0x10617e7b0, {{20.0, 73.0}, {44.0, 44.0}}, identifier: 'settings.open', label: 'الإعدادات'
+                          Other, 0x10617eb30, {{0.0, 791.0}, {402.0, 83.0}}
+                Other, 0x105f73480, {{0.0, 791.0}, {402.0, 83.0}}
+                  Other, 0x105f735a0, {{0.0, 0.0}, {402.0, 874.0}}
+                    TabBar, 0x105f739a0, {{0.0, 791.0}, {402.0, 83.0}}, label: 'شريط علامات التبويب'
+                      Other, 0x105f73ac0, {{21.0, 791.0}, {360.0, 62.0}}
+                        Other, 0x105f73be0, {{300.0, 795.0}, {77.0, 54.0}}
+                          Other, 0x105f73d00, {{300.0, 795.0}, {77.0, 54.0}}
+                            Other, 0x105f73e20, {{300.0, 795.0}, {77.0, 54.0}}
+                            Other, 0x105f73f40, {{300.0, 795.0}, {77.0, 54.0}}
+                              Other, 0x105f741a0, {{300.0, 795.0}, {77.0, 54.0}}
+                                Other, 0x105f742c0, {{300.0, 795.0}, {77.0, 54.0}}
+                                  Other, 0x105f743e0, {{300.0, 795.0}, {77.0, 54.0}}
+                                Other, 0x105f74500, {{300.0, 795.0}, {77.0, 54.0}}
+                              Other, 0x105f74880, {{300.0, 795.0}, {77.0, 54.0}}
+                        Other, 0x1062888d0, {{21.0, 791.0}, {77.0, 54.0}}
+                        Other, 0x1062889f0, {{21.0, 791.0}, {360.0, 62.0}}
+                          Button, 0x106288b10, {{300.0, 795.0}, {77.0, 54.0}}, identifier: 'gauge.with.needle', label: 'ضبط', Selected
+                            Image, 0x106288ef0, {{325.0, 801.3}, {27.3, 27.3}}, identifier: 'gauge.with.needle.fill', label: 'gauge.with.needle.fill'
+                          Button, 0x106289010, {{231.2, 795.0}, {77.0, 54.0}}, identifier: 'graduationcap', label: 'تعلّم'
+                            Image, 0x106289130, {{251.2, 801.7}, {36.7, 31.3}}, identifier: 'graduationcap.fill', label: 'itunes u'
+                          Button, 0x106289250, {{162.5, 795.0}, {77.0, 54.0}}, identifier: 'music.note.list', label: 'الأغاني'
+                            Image, 0x106289370, {{186.5, 801.7}, {29.3, 27.0}}, identifier: 'music.note.list', label: 'قائمة تشغيل'
+                          Button, 0x106289490, {{93.8, 795.0}, {77.0, 54.0}}, identifier: 'metronome', label: 'التمرين'
+                            Image, 0x1062895b0, {{117.8, 801.7}, {28.7, 26.0}}, identifier: 'metronome.fill', label: 'metronome.fill'
+                          Button, 0x1062896d0, {{25.0, 795.0}, {77.0, 54.0}}, identifier: 'chart.bar', label: 'التقدّم'
+                            Image, 0x1062897f0, {{46.0, 802.3}, {35.0, 25.3}}, identifier: 'chart.bar.fill', label: 'مخطط عمودي'
+                  Other, 0x106289910, {{0.0, 791.0}, {402.0, 83.0}}
+                    Other, 0x106289a30, {{0.0, 791.0}, {402.0, 83.0}}
+                      Other, 0x106289b50, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x106289c70, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x106289d90, {{0.0, 791.0}, {402.0, 83.0}}
+                            Other, 0x106289eb0, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x106289fd0, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x10628a0f0, {{0.0, 791.0}, {402.0, 83.0}}
+              Image, 0x10628a210, {{355.7, 88.7}, {11.0, 14.7}}, identifier: 'rosette', label: 'rosette'
+              StaticText, 0x10628a330, {{241.3, 79.5}, {97.7, 16.7}}, label: 'إنجازات مفتوحة: ٣'
+              StaticText, 0x10628a450, {{250.3, 97.2}, {88.7, 15.3}}, label: 'نجم صاعد, إحماء …'
+Path to element:
+ →Application, 0x105f0a130, pid: 86745, label: 'Timbre'
+Query chain:
+ →Find: Target Application 'com.shahradazerisharghi.timbre'
+  Output: {
+    Application, 0x1061856a0, pid: 86745, label: 'Timbre'
+  }
+)
