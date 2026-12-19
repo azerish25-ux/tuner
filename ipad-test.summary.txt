@@ -1,0 +1,92 @@
+# Errors
+
+# Matches
+--- line 25004
+    t =   146.96s Collecting debug information to assist test failure triage
+    t =   146.96s     Requesting snapshot of accessibility hierarchy for app with pid 30639
+/Users/runner/work/tuner/tuner/ios/TimbreUITests/TabletScreenshotsUITests.swift:52: error: -[TimbreUITests.TabletScreenshotsUITests testTabletLayouts] : XCTAssertTrue failed
+    t =   168.53s Find the Window (First Match)
+    t =   168.85s Getting device orientation
+    t =   168.85s Checking existence of `"instrument.30_folk_world_strings_sitar" Any`
+--- line 25210
+    t =   284.42s Checking existence of `"tune.stage" Any`
+    t =   284.54s Find the "tune.stage" Any
+/Users/runner/work/tuner/tuner/ios/TimbreUITests/TabletScreenshotsUITests.swift:111: error: -[TimbreUITests.TabletScreenshotsUITests testTabletLayouts] : failed - ipad-landscape-instruments: the tuner is still on screen around the browser
+    t =   285.05s Added attachment named 'ipad-landscape-instruments-wrong'
+    t =   285.05s Waiting 6.0s for "instruments.done" Any to exist
+    t =   286.11s     Checking `Expect predicate `existsNoRetry == 1` for object "instruments.done" Any`
+--- line 25368
+    t =   476.08s     Setting device orientation to Portrait
+    t =   476.14s         Wait for com.shahradazerisharghi.timbre to idle
+Test Case '-[TimbreUITests.TabletScreenshotsUITests testTabletLayouts]' failed (478.275 seconds).
+Test Suite 'TabletScreenshotsUITests' failed at 2026-12-19 09:45:57.605.
+	 Executed 1 test, with 2 failures (0 unexpected) in 478.275 (478.281) seconds
+Test Suite 'TimbreUITests.xctest' failed at 2026-12-19 09:45:57.606.
+--- line 25404
+	/Users/runner/work/tuner/tuner/ios/build/TabletScreenshots.xcresult
+
+** TEST FAILED **
+
+Testing started
+
+# Tail
+    t =   452.32s     Checking `Expect predicate `existsNoRetry == 1` for object "learn.inspector" Any`
+    t =   452.33s         Checking existence of `"learn.inspector" Any`
+    t =   452.89s Checking existence of `"learn.inspector" Any`
+    t =   456.16s Added attachment named 'ipad-portrait-learn'
+    t =   456.17s Waiting 5.0s for "Songs" Button to exist
+    t =   457.21s     Checking `Expect predicate `existsNoRetry == 1` for object "Songs" Button`
+    t =   457.21s         Checking existence of `"Songs" Button`
+    t =   457.26s Tap "Songs" Button
+    t =   457.26s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   457.27s     Find the "Songs" Button
+    t =   457.33s     Check for interrupting elements affecting "music.note.list" Button
+    t =   457.48s     Synthesize event
+    t =   457.82s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   467.54s Waiting 6.0s for "songs.hero" Any to exist
+    t =   468.59s     Checking `Expect predicate `existsNoRetry == 1` for object "songs.hero" Any`
+    t =   468.59s         Checking existence of `"songs.hero" Any`
+    t =   471.24s Checking existence of `"songs.hero" Any`
+    t =   476.03s Added attachment named 'ipad-portrait-songs'
+    t =   476.08s Tear Down
+    t =   476.08s     Setting device orientation to Portrait
+    t =   476.14s         Wait for com.shahradazerisharghi.timbre to idle
+Test Case '-[TimbreUITests.TabletScreenshotsUITests testTabletLayouts]' failed (478.275 seconds).
+Test Suite 'TabletScreenshotsUITests' failed at 2026-12-19 09:45:57.605.
+	 Executed 1 test, with 2 failures (0 unexpected) in 478.275 (478.281) seconds
+Test Suite 'TimbreUITests.xctest' failed at 2026-12-19 09:45:57.606.
+	 Executed 1 test, with 2 failures (0 unexpected) in 478.275 (478.282) seconds
+Test Suite 'Selected tests' failed at 2026-12-19 09:45:57.608.
+	 Executed 1 test, with 2 failures (0 unexpected) in 478.275 (478.285) seconds
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+2026-12-19 09:46:39.155 xcodebuild[11062:37546] [MT] IDETestOperationsObserverDebug: 562.879 elapsed -- Testing started completed.
+2026-12-19 09:46:39.155 xcodebuild[11062:37546] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-19 09:46:39.155 xcodebuild[11062:37546] [MT] IDETestOperationsObserverDebug: 562.879 sec, +562.879 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/TabletScreenshots.xcresult
+
+** TEST FAILED **
+
+Testing started
