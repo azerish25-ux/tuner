@@ -1,0 +1,36 @@
+Attributes: Button, 0x10ad82b70, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+Element subtree:
+ →Button, 0x10ad82b70, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+Path to element:
+ →Application, 0x10ae110d0, pid: 45409, label: 'Timbre'
+  ↳Window, 0x10adc35e0, {{inf, inf}, {0.0, 0.0}}
+   ↳Other, 0x10ade4630, {{inf, inf}, {0.0, 0.0}}
+    ↳Other, 0x10ad961d0, {{inf, inf}, {0.0, 0.0}}
+     ↳Other, 0x10adaff50, {{inf, inf}, {0.0, 0.0}}
+      ↳Other, 0x10ad790b0, {{inf, inf}, {0.0, 0.0}}
+       ↳Other, 0x10ad7e330, {{inf, inf}, {0.0, 0.0}}
+        ↳Other, 0x10ad950d0, {{inf, inf}, {0.0, 0.0}}
+         ↳Other, 0x10ad1dd20, {{inf, inf}, {0.0, 0.0}}
+          ↳Other, 0x10ad94cb0, {{inf, inf}, {0.0, 0.0}}
+           ↳Other, 0x10ad814b0, {{inf, inf}, {0.0, 0.0}}
+            ↳Other, 0x10ad818d0, {{inf, inf}, {0.0, 0.0}}
+             ↳Other, 0x10ad954f0, {{inf, inf}, {0.0, 0.0}}
+              ↳Other, 0x10ad94470, {{inf, inf}, {0.0, 0.0}}
+               ↳Other, 0x10ad95910, {{inf, inf}, {0.0, 0.0}}
+                ↳Other, 0x10ad81090, {{inf, inf}, {0.0, 0.0}}
+                 ↳Other, 0x10ad1e140, {{inf, inf}, {0.0, 0.0}}
+                  ↳ScrollView, 0x10ad95d30, {{inf, inf}, {0.0, 0.0}}, identifier: 'songs.page'
+                   ↳Other, 0x10ad96570, {{inf, inf}, {0.0, 0.0}}
+                    ↳Other, 0x10ad96990, {{inf, inf}, {0.0, 0.0}}
+                     ↳ScrollView, 0x10ad94890, {{inf, inf}, {0.0, 0.0}}, identifier: 'songs.rail.bass-songbook'
+                      ↳Other, 0x10ad96db0, {{inf, inf}, {0.0, 0.0}}
+                       ↳Other, 0x10ad4f1c0, {{inf, inf}, {0.0, 0.0}}
+                        ↳Button, 0x10ad82b70, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+Query chain:
+ →Find: Target Application 'com.shahradazerisharghi.timbre'
+  ↪︎Find: Descendants matching type ScrollView
+    ↪︎Find: Elements matching predicate '"songs.rail.bass-songbook" IN identifiers'
+      ↪︎Find: First Match
+        ↪︎Find: Descendants matching type Button
+          ↪︎Find: Elements matching predicate '"songs.sample.bass-sb-orig-constellation-prize" IN identifiers'
+            ↪︎Find: First Match

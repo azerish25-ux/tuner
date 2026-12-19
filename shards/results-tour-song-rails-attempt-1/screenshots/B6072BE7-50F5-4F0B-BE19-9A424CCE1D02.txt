@@ -1,0 +1,81 @@
+Attributes: Button, 0x116b068e0, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+Element subtree:
+ →Button, 0x116b068e0, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+Path to element:
+ →Application, 0x10ac738f0, pid: 45409, label: 'Timbre'
+  ↳Window, 0x10ac8cfc0, {{0.0, 0.0}, {402.0, 874.0}}
+   ↳Other, 0x10ac8c1a0, {{0.0, 0.0}, {402.0, 874.0}}
+    ↳Other, 0x10ac5b430, {{0.0, 0.0}, {402.0, 874.0}}
+     ↳Other, 0x10ac71dc0, {{0.0, 0.0}, {402.0, 874.0}}
+      ↳Other, 0x10ac64b60, {{0.0, 0.0}, {402.0, 874.0}}
+       ↳Other, 0x116b08140, {{0.0, 0.0}, {402.0, 874.0}}
+        ↳Other, 0x10acfd6c0, {{0.0, 0.0}, {402.0, 874.0}}
+         ↳Other, 0x10ac4d100, {{0.0, 0.0}, {402.0, 874.0}}
+          ↳Other, 0x10ac37170, {{0.0, 0.0}, {402.0, 874.0}}
+           ↳Other, 0x10ac74490, {{0.0, 0.0}, {402.0, 874.0}}
+            ↳Other, 0x10abfb170, {{0.0, 0.0}, {402.0, 874.0}}
+             ↳Other, 0x10ab98410, {{0.0, 0.0}, {402.0, 874.0}}
+              ↳Other, 0x10abbfb40, {{0.0, 0.0}, {402.0, 874.0}}
+               ↳Other, 0x116b64510, {{0.0, 0.0}, {402.0, 874.0}}
+                ↳Other, 0x10ac419a0, {{0.0, 0.0}, {402.0, 874.0}}
+                 ↳Other, 0x10ac4c490, {{0.0, 0.0}, {402.0, 874.0}}
+                  ↳ScrollView, 0x116b13480, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'songs.page'
+                   ↳Other, 0x116b13060, {{0.0, -3197.3}, {402.0, 6298.0}}
+                    ↳Other, 0x116b62e30, {{0.0, -1182.3}, {442.0, 3263.7}}
+                     ↳ScrollView, 0x116b12400, {{0.0, 260.0}, {402.0, 643.7}}, identifier: 'songs.rail.bass-songbook'
+                      ↳Other, 0x116b61c40, {{-19064.0, 260.0}, {19426.0, 643.7}}
+                       ↳Other, 0x116b117a0, {{-428.1, 260.0}, {790.1, 487.7}}
+                        ↳Button, 0x116b068e0, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+Query chain:
+ →Find: Target Application 'com.shahradazerisharghi.timbre'
+  Output: {
+    Application, 0x116d19b40, pid: 45409, label: 'Timbre'
+  }
+  ↪︎Find: Descendants matching type ScrollView
+    Output: {
+      ScrollView, 0x116d17a20, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'songs.page'
+      ScrollView, 0x116d166d0, {{0.0, -1104.7}, {402.0, 539.7}}, identifier: 'songs.rail.carols'
+      ScrollView, 0x116d215a0, {{0.0, -397.7}, {402.0, 435.7}}, identifier: 'songs.rail.few'
+      ScrollView, 0x10addb570, {{0.0, 260.0}, {402.0, 643.7}}, identifier: 'songs.rail.bass-songbook'
+      ScrollView, 0x116d266a0, {{0.0, 1071.0}, {402.0, 435.7}}, identifier: 'songs.rail.campfire'
+      ScrollView, 0x10ade2710, {{0.0, 1662.7}, {402.0, 418.7}}, identifier: 'songs.rail.bass'
+    }
+    ↪︎Find: Elements matching predicate '"songs.rail.bass-songbook" IN identifiers'
+      Output: {
+        ScrollView, 0x116d11ed0, {{0.0, 260.0}, {402.0, 643.7}}, identifier: 'songs.rail.bass-songbook'
+      }
+      ↪︎Find: First Match
+        Output: {
+          ScrollView, 0x116926960, {{0.0, 260.0}, {402.0, 643.7}}, identifier: 'songs.rail.bass-songbook'
+        }
+        ↪︎Find: Descendants matching type Button
+          Output: {
+            Button, 0x10adbc560, {{-428.1, 277.4}, {136.2, 400.8}}, identifier: 'songs.song.bass-sb-orig-slow-motion-strobe', label: 'Slow Motion Strobe, Bass Songbook', value: Pro, Hard, F#m D A E
+            Button, 0x10adbd520, {{-336.1, 369.4}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-orig-slow-motion-strobe', label: 'Hear it', value: Slow Motion Strobe
+            Button, 0x10adbd640, {{-332.4, 422.8}, {40.5, 40.5}}, identifier: 'songs.versions.bass-sb-orig-slow-motion-strobe', label: 'Versions', value: Originals, Ukulele...
+            Button, 0x10adbdac0, {{-266.1, 279.5}, {136.2, 448.7}}, identifier: 'songs.song.bass-sb-orig-bright-side-of-the-block', label: 'Bright Side of the Block, Bass Songbook', value: Pro, Hard, G A F#m...
+            Button, 0x10adbeba0, {{-174.1, 371.5}, {40.5, 40.5}}, identifier: 'songs.sample.bass-sb-orig-bright-side-of-the-block', label: 'Hear it', value: Bright Side of the...
+            Button, 0x10adbecc0, {{-170.4, 424.9}, {40.5, 40.5}}, identifier: 'songs.versions.bass-sb-orig-bright-side-of-the-block', label: 'Versions', value: Originals, Ukulele...
+            Button, 0x10adbf140, {{-104.3, 278.9}, {136.5, 449.8}}, identifier: 'songs.song.bass-sb-orig-over-you-soon', label: 'Over You Soon, Bass Songbook', value: Pro, Hard, G D A B...
+            Button, 0x10ae52630, {{-12.0, 371.2}, {40.6, 40.6}}, identifier: 'songs.sample.bass-sb-orig-over-you-soon', label: 'Hear it', value: Over You Soon
+            Button, 0x10ae52750, {{-8.3, 424.7}, {40.6, 40.6}}, identifier: 'songs.versions.bass-sb-orig-over-you-soon', label: 'Versions', value: Originals, Ukulele...
+            Button, 0x10ae52bd0, {{52.0, 260.0}, {148.0, 487.7}}, identifier: 'songs.song.bass-sb-orig-spray-paint-sunrise', label: 'Spray Paint Sunrise, Bass Songbook', value: Pro, Hard, E B C#m A
+            Button, 0x10ae53b90, {{152.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-spray-paint-sunrise', label: 'Hear it', value: Spray Paint Sunrise
+            Button, 0x10ae53cb0, {{156.0, 418.0}, {44.0, 44.0}}, identifier: 'songs.versions.bass-sb-orig-spray-paint-sunrise', label: 'Versions', value: Originals, Ukulele...
+            Button, 0x10ae54130, {{214.0, 260.0}, {148.0, 435.7}}, identifier: 'songs.song.bass-sb-orig-constellation-prize', label: 'Constellation Prize, Bass Songbook', value: Pro, Medium, Bb F ...
+            Button, 0x10adbfb60, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+            Button, 0x10adbfc80, {{318.0, 418.0}, {44.0, 44.0}}, identifier: 'songs.versions.bass-sb-orig-constellation-prize', label: 'Versions', value: Originals, Ukulele...
+            Button, 0x10adbd760, {{-332.4, 422.8}, {40.5, 40.5}}
+            Button, 0x10adbede0, {{-170.4, 424.9}, {40.5, 40.5}}
+            Button, 0x10ae52870, {{-8.3, 424.7}, {40.6, 40.6}}
+            Button, 0x10ae53dd0, {{156.0, 418.0}, {44.0, 44.0}}
+            Button, 0x10adbfda0, {{318.0, 418.0}, {44.0, 44.0}}
+          }
+          ↪︎Find: Elements matching predicate '"songs.sample.bass-sb-orig-constellation-prize" IN identifiers'
+            Output: {
+              Button, 0x10ace4bb0, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+            }
+            ↪︎Find: First Match
+              Output: {
+                Button, 0x10accd500, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+              }

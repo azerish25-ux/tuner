@@ -1,0 +1,79 @@
+# Errors
+
+# Matches
+--- line 25
+    t =     2.23s Open com.shahradazerisharghi.timbre
+    t =     2.23s     Launch com.shahradazerisharghi.timbre
+<unknown>:0: error: -[TimbreUITests.TimbreUITests test01Onboarding] : Application 'com.shahradazerisharghi.timbre' does not have a process ID
+    t =    84.36s Tear Down
+    t =    85.00s     Added attachment named 'zz-failure--[TimbreUITests test01Onboarding]'
+Test Case '-[TimbreUITests.TimbreUITests test01Onboarding]' failed (97.075 seconds).
+--- line 28
+    t =    84.36s Tear Down
+    t =    85.00s     Added attachment named 'zz-failure--[TimbreUITests test01Onboarding]'
+Test Case '-[TimbreUITests.TimbreUITests test01Onboarding]' failed (97.075 seconds).
+Test Case '-[TimbreUITests.TimbreUITests test02TuneScreen]' started.
+    t =     0.11s Start Test at 2026-12-19 09:33:33.827
+    t =     8.84s Set Up
+
+# Tail
+    t =    44.25s Added attachment named '49e-tune-cello-locked'
+    t =    44.25s Tear Down
+    t =    44.25s             Terminate com.shahradazerisharghi.timbre:63293
+Test Case '-[TimbreUITests.TimbreUITests test20StoreCelloStage]' passed (45.379 seconds).
+Test Case '-[TimbreUITests.TimbreUITests test21StoreUkuleleStage]' started.
+    t =     0.00s Start Test at 2026-12-19 10:04:02.837
+    t =     0.05s Set Up
+    t =     0.11s         Open com.shahradazerisharghi.timbre
+    t =     0.12s             Launch com.shahradazerisharghi.timbre
+    t =     1.75s                 Setting up automation session
+    t =     5.35s                 Wait for com.shahradazerisharghi.timbre to idle
+    t =     6.95s         Waiting 25.0s for "tune.stage" Any to exist
+    t =     8.00s             Checking `Expect predicate `existsNoRetry == 1` for object "tune.stage" Any`
+    t =     8.00s                 Checking existence of `"tune.stage" Any`
+    t =     8.67s         Find the "stage.state" Any
+The tuner's stage is '2d', not 3D
+    t =    13.12s         Find the "stage.state" Any
+    t =    21.17s         Find the "debug.state" Any
+    t =    22.95s         Find the "debug.state" Any
+    t =    23.07s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    23.40s         Find the Target Application 'com.shahradazerisharghi.timbre'
+TUNER FRAME: no comet caught; the settled lock
+    t =    30.78s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    32.99s Added attachment named 'tuner-lock-state-evidence'
+    t =    33.45s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    33.76s Added attachment named '17b-tune-ukulele-locked'
+    t =    33.77s Tear Down
+    t =    33.77s             Terminate com.shahradazerisharghi.timbre:64346
+Test Case '-[TimbreUITests.TimbreUITests test21StoreUkuleleStage]' passed (35.619 seconds).
+Test Case '-[TimbreUITests.TimbreUITests testCaptureLocalizationNavigationFixture]' started.
+    t =     0.00s Start Test at 2026-12-19 10:04:38.459
+    t =     0.08s Set Up
+    t =     0.14s Tear Down
+Test Case '-[TimbreUITests.TimbreUITests testCaptureLocalizationNavigationFixture]' passed (0.460 seconds).
+Test Case '-[TimbreUITests.TimbreUITests testInstrumentFamilyChipMustClearBothFades]' started.
+    t =     0.00s Start Test at 2026-12-19 10:04:38.919
+    t =     0.03s Set Up
+    t =     0.04s Tear Down
+Test Case '-[TimbreUITests.TimbreUITests testInstrumentFamilyChipMustClearBothFades]' passed (0.136 seconds).
+Test Case '-[TimbreUITests.TimbreUITests testStoreResultsBoundsCalculation]' started.
+    t =     0.00s Start Test at 2026-12-19 10:04:39.056
+    t =     0.03s Set Up
+    t =     0.04s Tear Down
+Test Case '-[TimbreUITests.TimbreUITests testStoreResultsBoundsCalculation]' passed (0.342 seconds).
+Test Suite 'TimbreUITests' failed at 2026-12-19 10:04:39.399.
+	 Executed 24 tests, with 1 failure (0 unexpected) in 1962.727 (1962.807) seconds
+Test Suite 'TimbreUITests.xctest' failed at 2026-12-19 10:04:39.402.
+	 Executed 24 tests, with 1 failure (0 unexpected) in 1962.727 (1962.810) seconds
+Test Suite 'Selected tests' failed at 2026-12-19 10:04:39.403.
+	 Executed 24 tests, with 1 failure (0 unexpected) in 1962.727 (1962.813) seconds
+2026-12-19 10:05:34.119 xcodebuild[4466:18147] [MT] IDETestOperationsObserverDebug: 2197.758 elapsed -- Testing started completed.
+2026-12-19 10:05:34.119 xcodebuild[4466:18147] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-19 10:05:34.119 xcodebuild[4466:18147] [MT] IDETestOperationsObserverDebug: 2197.758 sec, +2197.758 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started

@@ -1,0 +1,966 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /Users/runner/work/tuner/tuner/ios/build/dd/Build/Products/Timbre_iphonesimulator26.2-arm64.xctestrun -parallel-testing-enabled NO "-only-testing:TimbreUITests/LessonAccessibilityLayoutUITests" -destination "platform=iOS Simulator,id=364BE462-64FB-4DF8-8207-68405537E436" -resultBundlePath ios/build/UITests.xcresult CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+2026-12-19 09:38:00.545 xcodebuild[3852:16902] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+2026-12-19 09:38:00.709 xcodebuild[3852:16902] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:364BE462-64FB-4DF8-8207-68405537E436, OS:26.2, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:364BE462-64FB-4DF8-8207-68405537E436, OS:26.2, name:iPhone 17 Pro }
+2026-12-19 09:38:09.398 xcodebuild[3852:16902] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 09:38:38.404684+0000 TimbreUITests-Runner[5452:21831] [Default] Running tests...
+2026-12-19 09:38:38.537713+0000 TimbreUITests-Runner[5452:22626] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-19 09:38:38.583047+0000 TimbreUITests-Runner[5452:22626] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-19 09:38:48.019.
+Test Suite 'TimbreUITests.xctest' started at 2026-12-19 09:38:48.020.
+Test Suite 'LessonAccessibilityLayoutUITests' started at 2026-12-19 09:38:48.020.
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testNotesAndTeachingContentRemainReachableAtAX5]' started.
+    t =     0.00s Start Test at 2026-12-19 09:38:48.021
+    t =     0.65s Set Up
+    t =     0.68s Open com.shahradazerisharghi.timbre
+    t =     0.68s     Launch com.shahradazerisharghi.timbre
+    t =    16.33s         Setting up automation session
+    t =    19.94s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    22.77s Waiting 40.0s for "tune.stage" Any to exist
+    t =    23.85s     Checking `Expect predicate `existsNoRetry == 1` for object "tune.stage" Any`
+    t =    23.87s         Checking existence of `"tune.stage" Any`
+    t =    33.93s Tap Button (Element at index 1)
+    t =    33.93s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    35.89s     Find the Button (Element at index 1)
+    t =    41.57s     Check for interrupting elements affecting "graduationcap" Button
+    t =    44.43s     Synthesize event
+    t =    45.73s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    50.54s Find the "learn.lesson.gtr-1-2" Any
+    t =    53.19s Swipe up Target Application 'com.shahradazerisharghi.timbre'
+    t =    53.20s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    53.23s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    53.88s     Check for interrupting elements affecting "Timbre" Application
+    t =    54.37s     Synthesize event
+    t =    55.10s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    57.30s Find the "learn.lesson.gtr-1-2" Button
+    t =    59.64s Swipe up Target Application 'com.shahradazerisharghi.timbre'
+    t =    59.64s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    59.65s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    59.84s     Check for interrupting elements affecting "Timbre" Application
+    t =    60.06s     Synthesize event
+    t =    60.58s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    63.10s Find the "learn.lesson.gtr-1-2" Button
+    t =    67.00s Swipe up Target Application 'com.shahradazerisharghi.timbre'
+    t =    67.01s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    67.05s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    67.53s     Check for interrupting elements affecting "Timbre" Application
+    t =    68.83s     Synthesize event
+    t =    69.75s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    71.83s Find the "learn.lesson.gtr-1-2" Button
+    t =    80.56s Find the "learn.lesson.gtr-1-2" Button
+    t =    84.25s Find the "learn.lesson.gtr-1-2" Button
+    t =    90.35s Find the "learn.lesson.gtr-1-2" Button
+    t =   101.00s Find the "learn.lesson.gtr-1-2" Button
+    t =   110.03s Find the "learn.lesson.gtr-1-2" Button
+    t =   117.80s Find the "learn.lesson.gtr-1-2" Button
+    t =   121.87s Find the "learn.lesson.gtr-1-2" Button
+    t =   124.05s Tap "learn.lesson.gtr-1-2" Button
+    t =   124.05s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   124.15s     Find the "learn.lesson.gtr-1-2" Button
+    t =   129.93s     Check for interrupting elements affecting "learn.lesson.gtr-1-2" Button
+    t =   134.56s     Synthesize event
+    t =   135.26s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   137.23s Waiting 15.0s for "lesson.continue" Any to exist
+    t =   138.27s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.continue" Any`
+    t =   138.34s         Checking existence of `"lesson.continue" Any`
+    t =   138.93s Find the "lesson.hear" Any
+    t =   139.31s Checking existence of `ScrollView (First Match)`
+    t =   139.49s Find the ScrollView (First Match)
+    t =   139.98s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   140.37s Checking existence of `StaticText (First Match)`
+    t =   140.57s Find the StaticText (First Match)
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 580.6666666666666) target=(20.0, 503.77333333333337, 343.3333333333333, 405.6666666666667) contained=false hittableWhenContained=false
+    t =   140.93s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 406.3) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 145.0) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   140.94s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   140.97s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   141.78s     Check for interrupting elements affecting "Timbre" Application
+    t =   142.28s     Synthesize event
+    t =   142.31s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   142.59s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   142.88s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   143.12s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   143.50s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   145.33s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   145.82s Find the ScrollView at {{0.0, 116.0}, {402.0, 580.7}}
+    t =   146.43s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   146.62s Checking existence of `"From thick to thin: E, A, D, G, B, E. Try: Every Amateur Does Get Better Eventually." StaticText`
+    t =   146.98s Find the "From thick to thin: E, A, D, G, B, E. Try: Every Amateur Does Get Better Eventually." StaticText
+    t =   147.37s Find the "From thick to thin: E, A, D, G, B, E. Try: Every Amateur Does Get Better Eventually." StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=1 viewport=(0.0, 116.0, 402.0, 580.6666666666666) target=(20.0, 279.1066666666668, 343.3333333333333, 405.66666666666663) contained=true hittableWhenContained=true
+    t =   148.05s Find the "From thick to thin: E, A, D, G, B, E. Try: Every Amateur Does Get Better Eventually." StaticText
+    t =   148.54s Added attachment named 'layout-ax5-scroll-geometry-'
+    t =   149.36s Added attachment named 'layout-ax5-explanation-scroll-clear'
+    t =   149.38s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   151.24s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   151.59s Added attachment named 'layout-ax5-explanation-scroll-clear-hierarchy'
+    t =   151.59s Tap "lesson.continue" Any
+    t =   151.59s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   151.59s     Find the "lesson.continue" Any
+    t =   152.22s     Check for interrupting elements affecting "lesson.continue" Button
+    t =   153.16s     Synthesize event
+    t =   153.79s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   154.53s Waiting 10.0s for "lesson.tunecheck.skip" Any to exist
+    t =   155.66s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.tunecheck.skip" Any`
+    t =   155.68s         Checking existence of `"lesson.tunecheck.skip" Any`
+    t =   156.70s Added attachment named 'layout-ax5-tunecheck-arrival'
+    t =   156.71s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   161.45s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   162.10s Added attachment named 'layout-ax5-tunecheck-arrival-hierarchy'
+    t =   162.10s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   162.55s Checking existence of `"lesson.tunecheck.skip" Any`
+    t =   163.17s Find the "lesson.tunecheck.skip" Any
+    t =   163.94s Find the "lesson.tunecheck.skip" Button
+    t =   164.42s Find the "lesson.tunecheck.skip" Button
+    t =   164.75s Find the "lesson.tunecheck.instructions" Any
+    t =   165.39s Find the "lesson.tunecheck.skip" Button
+    t =   165.83s Checking existence of `ScrollView (First Match)`
+    t =   166.11s Find the ScrollView (First Match)
+    t =   166.25s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   166.39s Checking existence of `"lesson.tunecheck.title" Any`
+    t =   166.87s Find the "lesson.tunecheck.title" Any
+    t =   167.82s Find the "lesson.tunecheck.title" StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 658.0) target=(20.0, 130.0, 322.0, 141.33333333333331) contained=true hittableWhenContained=true
+    t =   168.62s Find the "lesson.tunecheck.title" StaticText
+    t =   169.28s Added attachment named 'layout-ax5-scroll-geometry-lesson.tunecheck.title'
+    t =   169.28s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   169.39s Checking existence of `"lesson.tunecheck.skip" Button`
+    t =   169.59s Find the "lesson.tunecheck.skip" Button
+    t =   169.95s Find the "lesson.tunecheck.skip" Button
+    t =   170.59s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   170.78s Checking existence of `"lesson.close" Any`
+    t =   171.24s Find the "lesson.close" Any
+    t =   171.67s Find the "lesson.close" Button
+    t =   172.56s Added attachment named 'layout-ax5-tunecheck-scroll-clear-lesson.tunecheck.title'
+    t =   172.57s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   174.61s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   174.87s Added attachment named 'layout-ax5-tunecheck-scroll-clear-lesson.tunecheck.title-hierarchy'
+    t =   174.87s Find the "lesson.tunecheck.skip" Button
+    t =   175.19s Checking existence of `ScrollView (First Match)`
+    t =   175.28s Find the ScrollView (First Match)
+    t =   175.41s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   175.54s Checking existence of `"lesson.tunecheck.instructions" Any`
+    t =   176.08s Find the "lesson.tunecheck.instructions" Any
+    t =   176.51s Find the "lesson.tunecheck.instructions" StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 658.0) target=(20.0, 277.3333333333333, 352.6666666666667, 290.6666666666667) contained=true hittableWhenContained=true
+    t =   176.97s Find the "lesson.tunecheck.instructions" StaticText
+    t =   177.29s Added attachment named 'layout-ax5-scroll-geometry-lesson.tunecheck.instructions'
+    t =   177.29s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   177.48s Checking existence of `"lesson.tunecheck.skip" Button`
+    t =   177.69s Find the "lesson.tunecheck.skip" Button
+    t =   177.91s Find the "lesson.tunecheck.skip" Button
+    t =   178.22s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   178.34s Checking existence of `"lesson.close" Any`
+    t =   178.44s Find the "lesson.close" Any
+    t =   178.58s Find the "lesson.close" Button
+    t =   179.18s Added attachment named 'layout-ax5-tunecheck-scroll-clear-lesson.tunecheck.instructions'
+    t =   179.20s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   183.01s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   185.07s Added attachment named 'layout-ax5-tunecheck-scroll-clear-lesson.tunecheck.instructions-hierarchy'
+    t =   185.08s Find the "lesson.tunecheck.skip" Button
+    t =   185.66s Checking existence of `ScrollView (First Match)`
+    t =   185.75s Find the ScrollView (First Match)
+    t =   185.97s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   186.08s Checking existence of `"lesson.tunecheck.hint" Any`
+    t =   186.44s Find the "lesson.tunecheck.hint" Any
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 658.0) target=(17.833333333333343, 1093.6666666666665, 366.33333333333337, 63.333333333333485) contained=false hittableWhenContained=false
+    t =   186.73s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 445.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 148.9) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   186.73s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   186.76s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   186.85s     Check for interrupting elements affecting "Timbre" Application
+    t =   187.11s     Synthesize event
+    t =   187.12s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   187.25s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   187.44s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   187.53s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   187.63s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   189.56s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   189.83s Find the "lesson.tunecheck.scroll" ScrollView
+    t =   190.28s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   190.46s Checking existence of `"lesson.tunecheck.hint" StaticText`
+    t =   191.02s Find the "lesson.tunecheck.hint" StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=1 viewport=(0.0, 116.0, 402.0, 658.0) target=(17.833333333333343, 825.6666666666666, 366.33333333333337, 63.33333333333337) contained=false hittableWhenContained=false
+    t =   191.63s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 445.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 148.9) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   191.63s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   191.64s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   192.31s     Check for interrupting elements affecting "Timbre" Application
+    t =   193.09s     Synthesize event
+    t =   193.12s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   193.33s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   193.65s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   193.81s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   194.28s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   196.22s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   196.47s Find the "lesson.tunecheck.scroll" ScrollView
+    t =   196.56s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   196.77s Checking existence of `"lesson.tunecheck.hint" StaticText`
+    t =   197.13s Find the "lesson.tunecheck.hint" StaticText
+    t =   197.70s Find the "lesson.tunecheck.hint" StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=2 viewport=(0.0, 116.0, 402.0, 658.0) target=(17.833333333333343, 557.6666666666666, 366.33333333333337, 63.33333333333337) contained=true hittableWhenContained=true
+    t =   198.18s Find the "lesson.tunecheck.hint" StaticText
+    t =   198.59s Added attachment named 'layout-ax5-scroll-geometry-lesson.tunecheck.hint'
+    t =   198.59s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   198.77s Checking existence of `"lesson.tunecheck.skip" Button`
+    t =   198.94s Find the "lesson.tunecheck.skip" Button
+    t =   199.15s Find the "lesson.tunecheck.skip" Button
+    t =   199.44s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   199.58s Checking existence of `"lesson.close" Any`
+    t =   199.70s Find the "lesson.close" Any
+    t =   199.82s Find the "lesson.close" Button
+    t =   200.47s Added attachment named 'layout-ax5-tunecheck-scroll-clear-lesson.tunecheck.hint'
+    t =   200.47s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   203.50s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   203.77s Added attachment named 'layout-ax5-tunecheck-scroll-clear-lesson.tunecheck.hint-hierarchy'
+    t =   203.77s Find the "lesson.tunecheck.hint" Any
+    t =   204.54s Tap "lesson.tunecheck.skip" Button
+    t =   204.54s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   204.57s     Find the "lesson.tunecheck.skip" Button
+    t =   205.38s     Check for interrupting elements affecting "lesson.tunecheck.skip" Button
+    t =   206.70s     Synthesize event
+    t =   207.08s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   209.99s Waiting 20.0s for "lesson.override" Any to exist
+    t =   211.01s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.override" Any`
+    t =   211.14s         Checking existence of `"lesson.override" Any`
+    t =   214.36s         Capturing element debug description
+    t =   215.03s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.override" Any`
+    t =   215.03s         Checking existence of `"lesson.override" Any`
+    t =   216.94s         Capturing element debug description
+    t =   217.02s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.override" Any`
+    t =   217.02s         Checking existence of `"lesson.override" Any`
+    t =   217.35s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   217.49s Checking existence of `"lesson.close" Any`
+    t =   217.61s Find the "lesson.close" Any
+    t =   217.84s Find the "lesson.close" Button
+    t =   218.67s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   218.97s Checking existence of `"lesson.hear" Any`
+    t =   219.11s Find the "lesson.hear" Any
+    t =   219.35s Find the "lesson.hear" Button
+    t =   219.59s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   219.73s Checking existence of `"lesson.override" Any`
+    t =   219.88s Find the "lesson.override" Any
+    t =   220.15s Find the "lesson.override" Button
+    t =   220.50s Find the "lesson.override" Button
+    t =   220.73s Checking existence of `ScrollView (First Match)`
+    t =   220.83s Find the ScrollView (First Match)
+    t =   220.92s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   221.00s Checking existence of `"lesson.notes.target" Any`
+    t =   221.40s Find the "lesson.notes.target" Any
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 580.6666666666666) target=(0.0, 460.0, 402.0, 356.66666666666663) contained=false hittableWhenContained=false
+    t =   221.83s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 406.3) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 174.3) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   221.83s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   221.84s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   222.23s     Check for interrupting elements affecting "Timbre" Application
+    t =   222.88s     Synthesize event
+    t =   222.97s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   223.36s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   223.56s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   223.69s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   223.80s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   225.69s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   225.87s Find the ScrollView at {{0.0, 116.0}, {402.0, 580.7}}
+    t =   226.00s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   226.11s Checking existence of `"lesson.notes.target" Other`
+    t =   226.50s Find the "lesson.notes.target" Other
+    t =   226.88s Find the "lesson.notes.target" Other
+TIMBRE_SCROLL_GEOMETRY attempt=1 viewport=(0.0, 116.0, 402.0, 580.6666666666666) target=(0.0, 256.66666666666663, 402.0, 356.66666666666663) contained=true hittableWhenContained=true
+    t =   227.51s Find the "lesson.notes.target" Other
+    t =   227.97s Added attachment named 'layout-ax5-scroll-geometry-lesson.notes.target'
+    t =   227.98s Find the "lesson.notes.target" Other
+    t =   228.46s Find the "lesson.notes.target" Other
+    t =   228.71s Find the "lesson.override" Button
+    t =   228.92s Find the ScrollView (First Match)
+    t =   229.09s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   229.19s Find the "lesson.notes.target" Other
+    t =   229.63s Checking existence of `StaticText (First Match)`
+    t =   230.17s Find the StaticText (First Match)
+    t =   230.49s Find the "lesson.notes.target" Other
+    t =   231.43s Find the "E" StaticText
+    t =   232.96s Checking existence of `StaticText (First Match)`
+    t =   233.31s Find the StaticText (First Match)
+    t =   234.11s Find the "lesson.notes.target" Other
+    t =   234.52s Find the "Listening…" StaticText
+    t =   235.56s Added attachment named 'layout-ax5-notes-status-scroll-clear'
+    t =   235.56s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   237.54s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   237.90s Added attachment named 'layout-ax5-notes-status-scroll-clear-hierarchy'
+    t =   237.90s Tap "lesson.hear" Button
+    t =   237.91s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   237.92s     Find the "lesson.hear" Button
+    t =   238.16s     Check for interrupting elements affecting "lesson.hear" Button
+    t =   238.46s     Synthesize event
+    t =   238.98s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   242.60s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   243.08s Checking existence of `"lesson.hear" Button`
+    t =   243.66s Find the "lesson.hear" Button
+    t =   243.82s Find the "lesson.hear" Button
+    t =   244.52s Tap "lesson.override" Button
+    t =   244.52s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   244.57s     Find the "lesson.override" Button
+    t =   244.77s     Check for interrupting elements affecting "lesson.override" Button
+    t =   245.21s     Synthesize event
+    t =   245.57s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   252.71s Waiting 20.0s for "lesson.override" Button to exist
+    t =   253.75s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.override" Button`
+    t =   253.80s         Checking existence of `"lesson.override" Button`
+    t =   254.08s Tap "lesson.override" Button
+    t =   254.08s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   254.23s     Find the "lesson.override" Button
+    t =   254.76s     Check for interrupting elements affecting "lesson.override" Button
+    t =   255.65s     Synthesize event
+    t =   256.16s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   256.26s Waiting 20.0s for "lesson.option.0" Button to exist
+    t =   257.48s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.option.0" Button`
+    t =   257.53s         Checking existence of `"lesson.option.0" Button`
+    t =   258.43s Get number of matches for: Elements matching predicate 'label == "What is string 5 called?"'
+    t =   259.61s Get number of matches for: Elements matching predicate 'label == "The open strings"'
+    t =   259.85s Find the Other (First Match)
+    t =   260.02s Get all elements bound by index for: Descendants matching type ScrollView
+    t =   260.15s Get number of matches for: Elements matching predicate 'label == "What is string 5 called?"'
+    t =   260.31s Get number of matches for: Elements matching predicate 'label == "What is string 5 called?"'
+    t =   260.49s Checking existence of `"lesson.option.0" Button`
+    t =   260.70s Get number of matches for: Elements matching predicate '"lesson.option.0" IN identifiers'
+    t =   260.93s Find the "lesson.option.0" Button
+    t =   261.13s Find the "lesson.continue" Button
+    t =   261.33s Checking existence of `ScrollView (First Match)`
+    t =   261.40s Find the ScrollView (First Match)
+    t =   261.45s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   261.57s Checking existence of `"lesson.option.0" Button`
+    t =   261.77s Find the "lesson.option.0" Button
+    t =   262.01s Find the "lesson.option.0" Button
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 651.3333333333334) target=(20.0, 620.0, 176.0, 84.0) contained=true hittableWhenContained=true
+    t =   262.36s Find the "lesson.option.0" Button
+    t =   262.52s Added attachment named 'layout-ax5-scroll-geometry-lesson.option.0'
+    t =   262.53s Find the "lesson.option.0" Button
+    t =   263.16s Added attachment named 'layout-ax5-quiz-option-0-scroll-clear'
+    t =   263.17s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   264.31s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   264.57s Added attachment named 'layout-ax5-quiz-option-0-scroll-clear-hierarchy'
+    t =   264.57s Checking existence of `"lesson.option.1" Button`
+    t =   264.83s Get number of matches for: Elements matching predicate '"lesson.option.1" IN identifiers'
+    t =   264.94s Find the "lesson.option.1" Button
+    t =   265.10s Find the "lesson.continue" Button
+    t =   265.21s Checking existence of `ScrollView (First Match)`
+    t =   265.26s Find the ScrollView (First Match)
+    t =   265.31s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   265.40s Checking existence of `"lesson.option.1" Button`
+    t =   265.53s Find the "lesson.option.1" Button
+    t =   265.70s Find the "lesson.option.1" Button
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 651.3333333333334) target=(206.0, 620.0, 176.0, 84.0) contained=true hittableWhenContained=true
+    t =   266.08s Find the "lesson.option.1" Button
+    t =   266.21s Added attachment named 'layout-ax5-scroll-geometry-lesson.option.1'
+    t =   266.22s Find the "lesson.option.1" Button
+    t =   266.55s Added attachment named 'layout-ax5-quiz-option-1-scroll-clear'
+    t =   266.55s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   267.84s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   268.00s Added attachment named 'layout-ax5-quiz-option-1-scroll-clear-hierarchy'
+    t =   268.00s Checking existence of `"lesson.option.2" Button`
+    t =   268.20s Get number of matches for: Elements matching predicate '"lesson.option.2" IN identifiers'
+    t =   268.38s Find the "lesson.option.2" Button
+    t =   268.50s Find the "lesson.continue" Button
+    t =   268.60s Checking existence of `ScrollView (First Match)`
+    t =   268.64s Find the ScrollView (First Match)
+    t =   268.70s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   268.75s Checking existence of `"lesson.option.2" Button`
+    t =   268.85s Find the "lesson.option.2" Button
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 651.3333333333334) target=(20.0, 714.0, 176.0, 84.0) contained=false hittableWhenContained=false
+    t =   268.99s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 441.7) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 148.6) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   268.99s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   268.99s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   269.09s     Check for interrupting elements affecting "Timbre" Application
+    t =   269.57s     Synthesize event
+    t =   269.58s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   269.67s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   269.81s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   269.87s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   269.98s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   271.88s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   272.28s Find the ScrollView at {{0.0, 116.0}, {402.0, 651.3}}
+    t =   272.33s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   272.41s Checking existence of `"lesson.option.2" Button`
+    t =   272.49s Find the "lesson.option.2" Button
+    t =   272.57s Find the "lesson.option.2" Button
+TIMBRE_SCROLL_GEOMETRY attempt=1 viewport=(0.0, 116.0, 402.0, 651.3333333333334) target=(20.0, 671.3333333333334, 176.0, 84.0) contained=true hittableWhenContained=true
+    t =   272.79s Find the "lesson.option.2" Button
+    t =   272.88s Added attachment named 'layout-ax5-scroll-geometry-lesson.option.2'
+    t =   272.89s Find the "lesson.option.2" Button
+    t =   273.54s Added attachment named 'layout-ax5-quiz-option-2-scroll-clear'
+    t =   273.54s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   274.77s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   274.95s Added attachment named 'layout-ax5-quiz-option-2-scroll-clear-hierarchy'
+    t =   274.95s Checking existence of `"lesson.option.3" Button`
+    t =   275.22s Get number of matches for: Elements matching predicate '"lesson.option.3" IN identifiers'
+    t =   275.57s Find the "lesson.option.3" Button
+    t =   275.76s Find the "lesson.continue" Button
+    t =   275.84s Checking existence of `ScrollView (First Match)`
+    t =   275.91s Find the ScrollView (First Match)
+    t =   275.96s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   276.03s Checking existence of `"lesson.option.3" Button`
+    t =   276.47s Find the "lesson.option.3" Button
+    t =   276.62s Find the "lesson.option.3" Button
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 651.3333333333334) target=(206.0, 671.3333333333334, 176.0, 84.0) contained=true hittableWhenContained=true
+    t =   276.77s Find the "lesson.option.3" Button
+    t =   276.95s Added attachment named 'layout-ax5-scroll-geometry-lesson.option.3'
+    t =   276.96s Find the "lesson.option.3" Button
+    t =   277.37s Added attachment named 'layout-ax5-quiz-option-3-scroll-clear'
+    t =   277.37s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   278.44s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   278.64s Added attachment named 'layout-ax5-quiz-option-3-scroll-clear-hierarchy'
+    t =   278.64s Find the "lesson.continue" Button
+    t =   278.70s Checking existence of `ScrollView (First Match)`
+    t =   278.72s Find the ScrollView (First Match)
+    t =   278.79s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   278.88s Checking existence of `"lesson.option.0" Button`
+    t =   278.99s Find the "lesson.option.0" Button
+    t =   279.07s Find the "lesson.option.0" Button
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 651.3333333333334) target=(20.0, 577.3333333333333, 176.0, 84.00000000000011) contained=true hittableWhenContained=true
+    t =   279.34s Find the "lesson.option.0" Button
+    t =   279.47s Added attachment named 'layout-ax5-scroll-geometry-lesson.option.0'
+    t =   279.47s Find the "lesson.option.0" Button
+    t =   279.56s Find the "lesson.continue" Button
+    t =   279.61s Find the ScrollView (Element at index 0)
+    t =   279.74s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   279.84s Find the "lesson.option.0" Button
+    t =   280.06s Find the "lesson.option.0" Button
+    t =   280.14s Find the "lesson.option.0" Button
+    t =   280.26s Find the "lesson.option.0" Button
+    t =   280.33s Get number of matches for: Elements matching predicate '"lesson.option.0" IN identifiers'
+    t =   280.44s Find the "The open strings" Other
+    t =   280.48s Tap "lesson.option.0" Button
+    t =   280.48s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   280.49s     Find the "lesson.option.0" Button
+    t =   280.60s     Check for interrupting elements affecting "lesson.option.0" Button
+    t =   281.07s     Synthesize event
+    t =   281.46s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   283.59s Waiting 10.0s for StaticText (First Match) to exist
+    t =   284.63s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =   284.66s         Checking existence of `StaticText (First Match)`
+    t =   286.39s Find the "lesson.continue" Button
+    t =   286.54s Find the "lesson.continue" Button
+    t =   286.93s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   287.40s Checking existence of `"lesson.continue" Button`
+    t =   287.51s Find the "lesson.continue" Button
+    t =   287.75s Find the "lesson.continue" Button
+    t =   288.01s Checking existence of `"lesson.option.0" Button`
+    t =   289.09s Added attachment named 'layout-ax5-quiz-post-feedback-before-rediscovery'
+    t =   289.11s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   291.36s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   292.38s Added attachment named 'layout-ax5-quiz-post-feedback-before-rediscovery-hierarchy'
+    t =   292.97s Checking existence of `"The open strings" Other`
+    t =   293.09s Find the "The open strings" Other
+    t =   293.17s Find the "The open strings" Other
+    t =   293.33s Get number of matches for: Elements matching predicate 'label == "The open strings"'
+    t =   293.52s Checking existence of `StaticText (First Match)`
+    t =   293.65s Find the StaticText (First Match)
+    t =   294.13s Checking existence of `ScrollView at {{0.0, 116.0}, {402.0, 651.3}}`
+    t =   294.27s Get number of matches for: Elements matching predicate 'label == "What is string 5 called?"'
+    t =   295.28s Get number of matches for: Elements matching predicate 'label == "Nice — that’s right."'
+    t =   295.48s Checking existence of `"lesson.continue" Button`
+    t =   295.57s Find the "lesson.continue" Button
+    t =   295.69s Find the "lesson.continue" Button
+    t =   295.77s Find the "lesson.continue" Button
+    t =   295.92s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   296.02s Checking existence of `"lesson.continue" Button`
+    t =   296.11s Find the "lesson.continue" Button
+    t =   296.28s Find the "lesson.continue" Button
+    t =   296.45s Get all elements bound by index for: Descendants matching type ScrollView
+    t =   296.57s Get number of matches for: Elements matching predicate 'label == "What is string 5 called?"'
+    t =   296.67s Get number of matches for: Elements matching predicate 'label == "What is string 5 called?"'
+    t =   296.76s Checking existence of `"lesson.option.0" Button`
+    t =   297.16s Checking existence of `"lesson.option.0" Button`
+    t =   297.70s Find the "lesson.continue" Button
+    t =   297.78s Find the ScrollView at {{0.0, 116.0}, {402.0, 651.3}}
+    t =   297.89s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   298.04s Find the "What is string 5 called?" StaticText
+TIMBRE_QUIZ_REDISCOVERY attempt=0 missing=lesson.option.0 viewport=(0.0, 116.0, 402.0, 427.66666666666663) promptBefore=(20.0, 91.33333333333333, 227.33333333333334, 212.00000000000006) dragDelta=-120.0
+    t =   298.24s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (12.0, 329.8) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (12.0, 209.8) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   298.24s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   298.25s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   298.36s     Check for interrupting elements affecting "Timbre" Application
+    t =   298.56s     Synthesize event
+    t =   298.57s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   298.65s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   298.73s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   298.81s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   298.94s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   300.13s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   300.15s Checking existence of `"The open strings" Other`
+    t =   300.18s Find the "The open strings" Other
+    t =   300.25s Find the "The open strings" Other
+    t =   300.31s Get number of matches for: Elements matching predicate 'label == "The open strings"'
+    t =   300.45s Checking existence of `"What is string 5 called?" StaticText`
+    t =   300.52s Find the "What is string 5 called?" StaticText
+    t =   300.62s Checking existence of `ScrollView at {{0.0, 116.0}, {402.0, 427.7}}`
+    t =   300.71s Get number of matches for: Elements matching predicate 'label == "What is string 5 called?"'
+    t =   300.82s Get number of matches for: Elements matching predicate 'label == "Nice — that’s right."'
+    t =   300.93s Checking existence of `"lesson.continue" Button`
+    t =   301.04s Find the "lesson.continue" Button
+    t =   301.22s Find the "lesson.continue" Button
+    t =   301.30s Find the "lesson.continue" Button
+    t =   301.39s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   301.45s Checking existence of `"lesson.continue" Button`
+    t =   301.56s Find the "lesson.continue" Button
+    t =   301.65s Find the "lesson.continue" Button
+    t =   301.77s Get all elements bound by index for: Descendants matching type ScrollView
+    t =   301.84s Get number of matches for: Elements matching predicate 'label == "What is string 5 called?"'
+    t =   302.00s Get number of matches for: Elements matching predicate 'label == "What is string 5 called?"'
+    t =   302.15s Find the "What is string 5 called?" StaticText
+    t =   302.25s Checking existence of `"lesson.option.0" Button`
+    t =   302.32s Find the "lesson.continue" Button
+    t =   302.47s Find the ScrollView at {{0.0, 116.0}, {402.0, 427.7}}
+    t =   302.60s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   302.67s Checking existence of `"lesson.option.0" Button`
+    t =   303.14s Find the "lesson.option.0" Button
+    t =   303.27s Find the "lesson.option.0" Button
+    t =   303.42s Find the "lesson.option.0" Button
+    t =   303.49s Get number of matches for: Elements matching predicate 'label == "A"'
+    t =   303.59s Get number of matches for: Elements matching predicate '"lesson.option.0" IN identifiers'
+    t =   303.75s Get number of matches for: Elements matching predicate '"lesson.option.0" IN identifiers'
+    t =   303.97s Find the "lesson.option.0" Button
+    t =   304.06s Find the "lesson.option.0" Button
+    t =   304.19s Added attachment named 'layout-ax5-selected-quiz-rediscovery'
+    t =   304.19s Find the "lesson.continue" Button
+    t =   304.30s Checking existence of `ScrollView at {{0.0, 116.0}, {402.0, 427.7}}`
+    t =   304.46s Find the ScrollView at {{0.0, 116.0}, {402.0, 427.7}}
+    t =   304.57s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   304.66s Checking existence of `"lesson.option.0" Button`
+    t =   304.85s Find the "lesson.option.0" Button
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 427.66666666666663) target=(20.0, 508.3333333333333, 176.33333333333334, 84.00000000000006) contained=false hittableWhenContained=false
+    t =   305.02s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 329.8) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 137.4) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   305.02s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   305.03s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   305.11s     Check for interrupting elements affecting "Timbre" Application
+    t =   305.20s     Synthesize event
+    t =   305.21s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   305.30s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   305.37s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   305.44s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   305.59s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   307.12s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   307.33s Find the ScrollView at {{0.0, 116.0}, {402.0, 427.7}}
+    t =   307.56s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   307.68s Checking existence of `"lesson.option.0" Button`
+    t =   308.09s Find the "lesson.option.0" Button
+    t =   308.49s Find the "lesson.option.0" Button
+TIMBRE_SCROLL_GEOMETRY attempt=1 viewport=(0.0, 116.0, 402.0, 427.66666666666674) target=(20.0, 353.6666666666667, 176.33333333333334, 84.0) contained=true hittableWhenContained=true
+    t =   308.69s Find the "lesson.option.0" Button
+    t =   308.89s Added attachment named 'layout-ax5-scroll-geometry-lesson.option.0'
+    t =   308.90s Get number of matches for: Elements matching predicate '"lesson.option.0" IN identifiers'
+    t =   309.02s Find the "lesson.option.0" Button
+    t =   309.19s Find the "lesson.option.0" Button
+    t =   309.42s Find the "lesson.option.0" Button
+    t =   309.57s Get number of matches for: Elements matching predicate 'label == "A"'
+    t =   309.75s Find the StaticText (First Match)
+    t =   309.94s Find the "lesson.option.0" Button
+    t =   310.13s Find the StaticText (First Match)
+    t =   310.30s Find the "lesson.continue" Button
+    t =   310.46s Find the ScrollView at {{0.0, 116.0}, {402.0, 427.7}}
+    t =   310.62s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   310.73s Find the "The open strings" Other
+    t =   311.29s Added attachment named 'layout-ax5-quiz-correct-answer-scroll-clear'
+    t =   311.31s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   312.95s Requesting snapshot of accessibility hierarchy for app with pid 6415
+    t =   313.20s Added attachment named 'layout-ax5-quiz-correct-answer-scroll-clear-hierarchy'
+    t =   313.24s Tear Down
+    t =   313.24s     Terminate com.shahradazerisharghi.timbre:6415
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testNotesAndTeachingContentRemainReachableAtAX5]' passed (316.143 seconds).
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testPlayAlongStartAndCompletedTakeAtAX5]' started.
+    t =     0.01s Start Test at 2026-12-19 09:44:04.179
+    t =     0.20s Set Up
+    t =     0.21s Open com.shahradazerisharghi.timbre
+    t =     0.21s     Launch com.shahradazerisharghi.timbre
+    t =     2.33s         Setting up automation session
+    t =     8.75s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    10.75s Waiting 30.0s for "lesson.close" Any to exist
+    t =    11.78s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.close" Any`
+    t =    11.78s         Checking existence of `"lesson.close" Any`
+    t =    15.71s         Capturing element debug description
+    t =    15.79s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.close" Any`
+    t =    15.79s         Checking existence of `"lesson.close" Any`
+    t =    18.83s         Capturing element debug description
+    t =    19.77s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.close" Any`
+    t =    19.77s         Checking existence of `"lesson.close" Any`
+    t =    26.36s Waiting 15.0s for "lesson.continue" Any to exist
+    t =    27.37s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.continue" Any`
+    t =    27.37s         Checking existence of `"lesson.continue" Any`
+    t =    28.64s Waiting 15.0s for "along.next" Any to exist
+    t =    29.66s     Checking `Expect predicate `existsNoRetry == 1` for object "along.next" Any`
+    t =    29.66s         Checking existence of `"along.next" Any`
+    t =    30.07s Checking existence of `ScrollView (First Match)`
+    t =    30.21s Find the ScrollView (First Match)
+    t =    30.30s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    30.53s Checking existence of `"along.next" Any`
+    t =    30.88s Find the "along.next" Any
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(20.0, 899.0, 341.0, 141.3333740234375) contained=false hittableWhenContained=false
+    t =    31.46s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 495.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 153.9) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =    31.46s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    31.47s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    31.75s     Check for interrupting elements affecting "Timbre" Application
+    t =    32.24s     Synthesize event
+    t =    32.27s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    32.51s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    32.67s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    32.86s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    33.06s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    35.17s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    35.22s Find the "along.scroll" ScrollView
+    t =    35.29s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    35.46s Checking existence of `"along.next" Other`
+    t =    35.58s Find the "along.next" Other
+    t =    35.79s Find the "along.next" Other
+TIMBRE_SCROLL_GEOMETRY attempt=1 viewport=(0.0, 116.0, 402.0, 758.0) target=(20.0, 585.3333129882812, 341.0, 141.3333740234375) contained=true hittableWhenContained=true
+    t =    36.15s Find the "along.next" Other
+    t =    36.37s Added attachment named 'layout-ax5-scroll-geometry-along.next'
+    t =    36.37s Find the "along.next" Other
+    t =    36.66s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    36.77s Checking existence of `"along.next" Other`
+    t =    36.92s Find the "along.next" Other
+    t =    37.22s Find the "along.next" Other
+    t =    37.73s Added attachment named 'layout-ax5-along-ready-cue-clear'
+    t =    37.73s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    39.07s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    39.48s Added attachment named 'layout-ax5-along-ready-cue-clear-hierarchy'
+    t =    39.48s Checking existence of `ScrollView (First Match)`
+    t =    39.57s Find the ScrollView (First Match)
+    t =    39.60s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    39.75s Checking existence of `"lesson.continue" Any`
+    t =    40.71s Find the "lesson.continue" Any
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(20.0, 1244.9999999999998, 362.0, 60.66666666666674) contained=false hittableWhenContained=false
+    t =    41.48s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 495.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 153.9) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =    41.48s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    41.49s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    41.72s     Check for interrupting elements affecting "Timbre" Application
+    t =    41.90s     Synthesize event
+    t =    41.91s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    42.02s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    42.15s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    42.23s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    42.34s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    44.36s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    44.39s Find the "along.scroll" ScrollView
+    t =    44.49s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    44.64s Checking existence of `"lesson.continue" Button`
+    t =    44.90s Find the "lesson.continue" Button
+TIMBRE_SCROLL_GEOMETRY attempt=1 viewport=(0.0, 116.0, 402.0, 758.0) target=(20.0, 931.3333333333331, 362.0, 60.66666666666674) contained=false hittableWhenContained=false
+    t =    45.25s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 495.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 153.9) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =    45.25s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    45.48s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    45.62s     Check for interrupting elements affecting "Timbre" Application
+    t =    45.80s     Synthesize event
+    t =    45.80s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    45.95s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    46.07s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    46.20s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    46.31s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    48.32s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    48.76s Find the "along.scroll" ScrollView
+    t =    48.84s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    49.03s Checking existence of `"lesson.continue" Button`
+    t =    49.47s Find the "lesson.continue" Button
+    t =    50.20s Find the "lesson.continue" Button
+TIMBRE_SCROLL_GEOMETRY attempt=2 viewport=(0.0, 116.0, 402.0, 758.0) target=(20.0, 767.3333333333331, 362.0, 60.66666666666674) contained=true hittableWhenContained=true
+    t =    51.77s Find the "lesson.continue" Button
+    t =    52.64s Added attachment named 'layout-ax5-scroll-geometry-lesson.continue'
+    t =    52.64s Find the "lesson.continue" Button
+    t =    53.85s Added attachment named 'layout-ax5-along-ready-start-clear'
+    t =    53.85s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    55.07s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    55.65s Added attachment named 'layout-ax5-along-ready-start-clear-hierarchy'
+    t =    55.66s Tap "lesson.continue" Button
+    t =    55.66s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    55.66s     Find the "lesson.continue" Button
+    t =    57.31s     Check for interrupting elements affecting "lesson.continue" Button
+    t =    57.64s     Synthesize event
+    t =    58.15s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    66.20s Added attachment named 'layout-ax5-along-playing'
+    t =    80.23s Waiting 30.0s for "along.again" Any to exist
+    t =    81.28s     Checking `Expect predicate `existsNoRetry == 1` for object "along.again" Any`
+    t =    81.28s         Checking existence of `"along.again" Any`
+    t =    81.75s Added attachment named 'layout-ax5-along-done-overlay'
+    t =    81.75s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    82.85s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    83.05s Added attachment named 'layout-ax5-along-done-overlay-hierarchy'
+    t =    83.05s Checking existence of `"along.scroll" ScrollView`
+    t =    83.24s Waiting 15.0s for "along.result.stat.perfect" Any to exist
+    t =    84.28s     Checking `Expect predicate `existsNoRetry == 1` for object "along.result.stat.perfect" Any`
+    t =    84.28s         Checking existence of `"along.result.stat.perfect" Any`
+    t =    84.47s Find the "along.result.stat.perfect" Any
+    t =    84.63s Checking existence of `"along.scroll" ScrollView`
+    t =    84.80s Find the "along.scroll" ScrollView
+    t =    85.04s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    85.15s Checking existence of `"along.result.stat.perfect" StaticText`
+    t =    85.27s Find the "along.result.stat.perfect" StaticText
+    t =    85.41s Find the "along.result.stat.perfect" StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(42.166666666666686, 409.6666666666667, 129.33333333333331, 51.333333333333314) contained=true hittableWhenContained=true
+    t =    85.57s Find the "along.result.stat.perfect" StaticText
+    t =    85.71s Added attachment named 'layout-ax5-scroll-geometry-along.result.stat.perfect'
+    t =    85.72s Find the "along.scroll" ScrollView
+    t =    85.92s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    86.02s Checking existence of `"along.result.stat.perfect" StaticText`
+    t =    86.12s Find the "along.result.stat.perfect" StaticText
+    t =    86.24s Find the "along.result.stat.perfect" StaticText
+    t =    86.56s Added attachment named 'layout-ax5-along-result-stat-perfect-clear'
+    t =    86.56s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    87.42s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    87.63s Added attachment named 'layout-ax5-along-result-stat-perfect-clear-hierarchy'
+    t =    87.63s Waiting 15.0s for "along.result.stat.good" Any to exist
+    t =    88.66s     Checking `Expect predicate `existsNoRetry == 1` for object "along.result.stat.good" Any`
+    t =    88.66s         Checking existence of `"along.result.stat.good" Any`
+    t =    88.80s Find the "along.result.stat.good" Any
+    t =    88.95s Checking existence of `"along.scroll" ScrollView`
+    t =    89.10s Find the "along.scroll" ScrollView
+    t =    89.25s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    89.36s Checking existence of `"along.result.stat.good" StaticText`
+    t =    89.46s Find the "along.result.stat.good" StaticText
+    t =    89.57s Find the "along.result.stat.good" StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(189.5, 409.6666666666667, 101.33333333333331, 51.333333333333314) contained=true hittableWhenContained=true
+    t =    89.66s Find the "along.result.stat.good" StaticText
+    t =    89.77s Added attachment named 'layout-ax5-scroll-geometry-along.result.stat.good'
+    t =    89.78s Find the "along.scroll" ScrollView
+    t =    89.94s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    90.06s Checking existence of `"along.result.stat.good" StaticText`
+    t =    90.16s Find the "along.result.stat.good" StaticText
+    t =    90.28s Find the "along.result.stat.good" StaticText
+    t =    90.68s Added attachment named 'layout-ax5-along-result-stat-good-clear'
+    t =    90.68s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    91.64s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    91.94s Added attachment named 'layout-ax5-along-result-stat-good-clear-hierarchy'
+    t =    91.94s Waiting 15.0s for "along.result.stat.early-late" Any to exist
+    t =    93.00s     Checking `Expect predicate `existsNoRetry == 1` for object "along.result.stat.early-late" Any`
+    t =    93.00s         Checking existence of `"along.result.stat.early-late" Any`
+    t =    93.18s Find the "along.result.stat.early-late" Any
+    t =    93.29s Checking existence of `"along.scroll" ScrollView`
+    t =    93.56s Find the "along.scroll" ScrollView
+    t =    93.78s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    93.93s Checking existence of `"along.result.stat.early-late" StaticText`
+    t =    94.07s Find the "along.result.stat.early-late" StaticText
+    t =    94.25s Find the "along.result.stat.early-late" StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(42.166666666666686, 538.6666666666666, 166.99999999999997, 51.33333333333337) contained=true hittableWhenContained=true
+    t =    94.54s Find the "along.result.stat.early-late" StaticText
+    t =    94.70s Added attachment named 'layout-ax5-scroll-geometry-along.result.stat.early-late'
+    t =    94.71s Find the "along.scroll" ScrollView
+    t =    94.95s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    95.07s Checking existence of `"along.result.stat.early-late" StaticText`
+    t =    95.21s Find the "along.result.stat.early-late" StaticText
+    t =    95.36s Find the "along.result.stat.early-late" StaticText
+    t =    95.78s Added attachment named 'layout-ax5-along-result-stat-early-late-clear'
+    t =    95.78s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    97.09s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =    97.38s Added attachment named 'layout-ax5-along-result-stat-early-late-clear-hierarchy'
+    t =    97.38s Waiting 15.0s for "along.result.stat.missed" Any to exist
+    t =    98.41s     Checking `Expect predicate `existsNoRetry == 1` for object "along.result.stat.missed" Any`
+    t =    98.41s         Checking existence of `"along.result.stat.missed" Any`
+    t =    98.56s Find the "along.result.stat.missed" Any
+    t =    98.66s Checking existence of `"along.scroll" ScrollView`
+    t =    98.88s Find the "along.scroll" ScrollView
+    t =    99.10s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    99.22s Checking existence of `"along.result.stat.missed" StaticText`
+    t =    99.33s Find the "along.result.stat.missed" StaticText
+    t =    99.46s Find the "along.result.stat.missed" StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(227.16666666666666, 538.6666666666666, 132.66666666666666, 51.33333333333337) contained=true hittableWhenContained=true
+    t =    99.59s Find the "along.result.stat.missed" StaticText
+    t =    99.70s Added attachment named 'layout-ax5-scroll-geometry-along.result.stat.missed'
+    t =    99.71s Find the "along.scroll" ScrollView
+    t =    99.92s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   100.03s Checking existence of `"along.result.stat.missed" StaticText`
+    t =   100.12s Find the "along.result.stat.missed" StaticText
+    t =   100.24s Find the "along.result.stat.missed" StaticText
+    t =   100.57s Added attachment named 'layout-ax5-along-result-stat-missed-clear'
+    t =   100.58s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   101.53s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   101.87s Added attachment named 'layout-ax5-along-result-stat-missed-clear-hierarchy'
+    t =   101.87s Checking existence of `"along.result.tempo-up" Any`
+    t =   101.94s Find the "along.result.tempo-up" Any
+    t =   102.05s Find the "along.result.tempo-up" StaticText
+    t =   102.12s Checking existence of `"along.scroll" ScrollView`
+    t =   102.29s Find the "along.scroll" ScrollView
+    t =   102.50s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   102.63s Checking existence of `"along.result.tempo-up" StaticText`
+    t =   102.74s Find the "along.result.tempo-up" StaticText
+    t =   102.83s Find the "along.result.tempo-up" StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(70.66666666666666, 222.0, 261.0, 112.0) contained=true hittableWhenContained=true
+    t =   102.93s Find the "along.result.tempo-up" StaticText
+    t =   103.04s Added attachment named 'layout-ax5-scroll-geometry-along.result.tempo-up'
+    t =   103.28s Added attachment named 'layout-ax5-along-result-tempo-up-clear'
+    t =   103.28s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   104.61s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   104.88s Added attachment named 'layout-ax5-along-result-tempo-up-clear-hierarchy'
+    t =   104.88s Find the "along.result.timing" Any
+    t =   105.01s Checking existence of `"along.scroll" ScrollView`
+    t =   105.19s Find the "along.scroll" ScrollView
+    t =   105.44s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   105.62s Checking existence of `"along.result.timing" StaticText`
+    t =   105.74s Find the "along.result.timing" StaticText
+    t =   105.89s Find the "along.result.timing" StaticText
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(105.16666666666667, 598.0, 191.66666666666663, 116.66666666666663) contained=true hittableWhenContained=true
+    t =   106.03s Find the "along.result.timing" StaticText
+    t =   106.16s Added attachment named 'layout-ax5-scroll-geometry-along.result.timing'
+    t =   106.40s Added attachment named 'layout-ax5-along-result-timing-clear'
+    t =   106.40s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   107.39s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   107.72s Added attachment named 'layout-ax5-along-result-timing-clear-hierarchy'
+    t =   107.72s Waiting 15.0s for "along.share" Button to exist
+    t =   108.76s     Checking `Expect predicate `existsNoRetry == 1` for object "along.share" Button`
+    t =   108.76s         Checking existence of `"along.share" Button`
+    t =   109.05s Checking existence of `"along.scroll" ScrollView`
+    t =   109.23s Find the "along.scroll" ScrollView
+    t =   109.51s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   109.68s Checking existence of `"along.share" Button`
+    t =   109.91s Find the "along.share" Button
+    t =   110.13s Find the "along.share" Button
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(107.0, 785.3333333333334, 188.33333333333331, 48.0) contained=true hittableWhenContained=true
+    t =   110.35s Find the "along.share" Button
+    t =   110.53s Added attachment named 'layout-ax5-scroll-geometry-along.share'
+    t =   110.53s Find the "along.scroll" ScrollView
+    t =   110.73s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   110.85s Checking existence of `"along.share" Button`
+    t =   111.06s Find the "along.share" Button
+    t =   111.27s Find the "along.share" Button
+    t =   111.55s Find the "along.share" Button
+    t =   111.96s Added attachment named 'layout-ax5-along-result-share-clear'
+    t =   111.96s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   112.94s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   113.27s Added attachment named 'layout-ax5-along-result-share-clear-hierarchy'
+    t =   113.27s Checking existence of `ScrollView (First Match)`
+    t =   113.29s Find the ScrollView (First Match)
+    t =   113.31s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   113.44s Checking existence of `"along.again" Any`
+    t =   113.57s Find the "along.again" Any
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(20.0, 1447.3333333333333, 362.0, 76.66666666666674) contained=false hittableWhenContained=false
+    t =   113.74s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 495.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 153.9) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   113.74s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   113.74s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   113.88s     Check for interrupting elements affecting "Timbre" Application
+    t =   114.08s     Synthesize event
+    t =   114.08s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   114.28s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   114.45s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   114.57s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   114.71s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   116.74s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   116.76s Find the "along.scroll" ScrollView
+    t =   116.83s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   116.95s Checking existence of `"along.again" Button`
+    t =   117.14s Find the "along.again" Button
+TIMBRE_SCROLL_GEOMETRY attempt=1 viewport=(0.0, 116.0, 402.0, 757.9999999999999) target=(20.0, 1133.6666666666665, 362.0, 76.66666666666697) contained=false hittableWhenContained=false
+    t =   117.29s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 495.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 153.9) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   117.30s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   117.30s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   117.44s     Check for interrupting elements affecting "Timbre" Application
+    t =   117.60s     Synthesize event
+    t =   117.60s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   117.74s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   117.89s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   118.04s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   118.17s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   120.21s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   120.23s Find the "along.scroll" ScrollView
+    t =   120.25s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   120.40s Checking existence of `"along.again" Button`
+    t =   120.55s Find the "along.again" Button
+TIMBRE_SCROLL_GEOMETRY attempt=2 viewport=(0.0, 116.0, 402.0, 758.0) target=(20.0, 819.9999999999999, 362.0, 76.66666666666674) contained=false hittableWhenContained=false
+    t =   120.70s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 495.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (24.0, 153.9) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   120.70s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   120.70s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   120.82s     Check for interrupting elements affecting "Timbre" Application
+    t =   120.98s     Synthesize event
+    t =   120.98s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   121.10s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   121.24s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   121.38s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   121.52s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   123.60s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   123.99s Find the "along.scroll" ScrollView
+    t =   124.03s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   124.14s Checking existence of `"along.again" Button`
+    t =   124.23s Find the "along.again" Button
+    t =   124.37s Find the "along.again" Button
+TIMBRE_SCROLL_GEOMETRY attempt=3 viewport=(0.0, 116.0, 402.0, 758.0) target=(20.0, 664.6666666666665, 362.0, 76.66666666666686) contained=true hittableWhenContained=true
+    t =   124.47s Find the "along.again" Button
+    t =   124.58s Added attachment named 'layout-ax5-scroll-geometry-along.again'
+    t =   124.58s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   124.69s Checking existence of `"along.again" Button`
+    t =   124.76s Find the "along.again" Button
+    t =   124.88s Find the "along.again" Button
+    t =   124.98s Checking existence of `ScrollView (First Match)`
+    t =   124.99s Find the ScrollView (First Match)
+    t =   125.00s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   125.13s Checking existence of `"lesson.continue" Button`
+    t =   125.23s Find the "lesson.continue" Button
+    t =   125.34s Find the "lesson.continue" Button
+TIMBRE_SCROLL_GEOMETRY attempt=0 viewport=(0.0, 116.0, 402.0, 758.0) target=(20.0, 751.3333333333334, 362.0, 76.66666666666663) contained=true hittableWhenContained=true
+    t =   125.43s Find the "lesson.continue" Button
+    t =   125.54s Added attachment named 'layout-ax5-scroll-geometry-lesson.continue'
+    t =   125.54s Find the "lesson.continue" Button
+    t =   125.65s Find the "along.again" Button
+    t =   125.73s Find the "lesson.continue" Button
+    t =   125.84s Find the "lesson.continue" Button
+    t =   125.95s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   126.07s Find the "along.again" Button
+    t =   126.19s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   126.59s Added attachment named 'layout-ax5-along-done-actions-clear'
+    t =   126.59s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   127.74s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   128.21s Added attachment named 'layout-ax5-along-done-actions-clear-hierarchy'
+    t =   128.21s Tap "lesson.continue" Button
+    t =   128.21s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   128.22s     Find the "lesson.continue" Button
+    t =   129.38s     Check for interrupting elements affecting "lesson.continue" Button
+    t =   129.77s     Synthesize event
+    t =   130.18s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   130.78s Waiting 20.0s for "lesson.results.level" Any to exist
+    t =   131.80s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.results.level" Any`
+    t =   131.80s         Checking existence of `"lesson.results.level" Any`
+    t =   137.67s         Capturing element debug description
+    t =   137.78s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.results.level" Any`
+    t =   137.78s         Checking existence of `"lesson.results.level" Any`
+    t =   140.22s         Capturing element debug description
+    t =   140.86s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.results.level" Any`
+    t =   140.86s         Checking existence of `"lesson.results.level" Any`
+    t =   144.82s         Capturing element debug description
+    t =   145.79s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.results.level" Any`
+    t =   145.79s         Checking existence of `"lesson.results.level" Any`
+    t =   146.23s Added attachment named 'layout-ax5-lesson-results'
+    t =   146.23s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   147.31s Requesting snapshot of accessibility hierarchy for app with pid 11221
+    t =   147.62s Added attachment named 'layout-ax5-lesson-results-hierarchy'
+    t =   147.63s Tear Down
+    t =   147.63s     Terminate com.shahradazerisharghi.timbre:11221
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testPlayAlongStartAndCompletedTakeAtAX5]' passed (149.083 seconds).
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testQuizRediscoveryRequiresPreviouslyClearTargetAndShrunkenViewport]' started.
+    t =     0.00s Start Test at 2026-12-19 09:46:33.260
+    t =     0.10s Set Up
+    t =     0.11s Tear Down
+    t =     0.11s     Terminate com.shahradazerisharghi.timbre:0
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testQuizRediscoveryRequiresPreviouslyClearTargetAndShrunkenViewport]' passed (0.344 seconds).
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testReachabilityPlanRequiresCompleteGeometry]' started.
+    t =     0.00s Start Test at 2026-12-19 09:46:33.605
+    t =     0.04s Set Up
+    t =     0.04s Tear Down
+    t =     0.04s     Terminate com.shahradazerisharghi.timbre:0
+Test Case '-[TimbreUITests.LessonAccessibilityLayoutUITests testReachabilityPlanRequiresCompleteGeometry]' passed (0.124 seconds).
+Test Suite 'LessonAccessibilityLayoutUITests' passed at 2026-12-19 09:46:33.729.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 465.694 (465.709) seconds
+Test Suite 'TimbreUITests.xctest' passed at 2026-12-19 09:46:33.729.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 465.694 (465.709) seconds
+Test Suite 'Selected tests' passed at 2026-12-19 09:46:33.730.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 465.694 (465.710) seconds
+2026-12-19 09:46:34.913 xcodebuild[3852:16902] [MT] IDETestOperationsObserverDebug: 505.250 elapsed -- Testing started completed.
+2026-12-19 09:46:34.913 xcodebuild[3852:16902] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-19 09:46:34.913 xcodebuild[3852:16902] [MT] IDETestOperationsObserverDebug: 505.250 sec, +505.250 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

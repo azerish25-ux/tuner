@@ -1,0 +1,458 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /Users/runner/work/tuner/tuner/ios/build/dd/Build/Products/Timbre_iphonesimulator26.2-arm64.xctestrun -parallel-testing-enabled NO "-only-testing:TimbreUITests/FirstSessionUITests" -destination "platform=iOS Simulator,id=364BE462-64FB-4DF8-8207-68405537E436" -resultBundlePath ios/build/UITests.xcresult CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+2026-12-19 09:47:12.824 xcodebuild[4660:19359] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+2026-12-19 09:47:12.906 xcodebuild[4660:19359] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:364BE462-64FB-4DF8-8207-68405537E436, OS:26.2, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:364BE462-64FB-4DF8-8207-68405537E436, OS:26.2, name:iPhone 17 Pro }
+2026-12-19 09:47:25.779 xcodebuild[4660:19359] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 09:47:53.933784+0000 TimbreUITests-Runner[6752:25007] [Default] Running tests...
+2026-12-19 09:47:54.079589+0000 TimbreUITests-Runner[6752:25405] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-19 09:47:54.120697+0000 TimbreUITests-Runner[6752:25409] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-19 09:48:05.261.
+Test Suite 'TimbreUITests.xctest' started at 2026-12-19 09:48:05.262.
+Test Suite 'FirstSessionUITests' started at 2026-12-19 09:48:05.262.
+Test Case '-[TimbreUITests.FirstSessionUITests testADeadStringIsNamedWithoutCompletingTheChord]' started.
+    t =     0.00s Start Test at 2026-12-19 09:48:05.263
+    t =     0.85s Set Up
+    t =     2.67s Open com.shahradazerisharghi.timbre
+    t =     2.67s     Launch com.shahradazerisharghi.timbre
+    t =    24.64s         Setting up automation session
+    t =    27.19s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    29.85s Waiting 30.0s for "lesson.close" Any to exist
+    t =    30.95s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.close" Any`
+    t =    30.96s         Checking existence of `"lesson.close" Any`
+    t =    44.51s         Capturing element debug description
+    t =    44.88s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.close" Any`
+    t =    44.88s         Checking existence of `"lesson.close" Any`
+    t =    57.84s         Capturing element debug description
+    t =    57.91s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.close" Any`
+    t =    57.92s         Checking existence of `"lesson.close" Any`
+    t =    60.14s         Capturing element debug description
+    t =    60.14s     Checking existence of `"lesson.close" Any`
+    t =    60.62s Waiting 30.0s for "lesson.chord.string.3.silent" Any to exist
+    t =    61.62s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.chord.string.3.silent" Any`
+    t =    61.63s         Checking existence of `"lesson.chord.string.3.silent" Any`
+    t =    68.42s         Capturing element debug description
+    t =    68.64s     Checking `Expect predicate `existsNoRetry == 1` for object "lesson.chord.string.3.silent" Any`
+    t =    68.65s         Checking existence of `"lesson.chord.string.3.silent" Any`
+    t =    68.84s Checking existence of `"lesson.chord.pending" Any`
+    t =    68.90s Checking existence of `"lesson.chord.complete" Any`
+    t =    71.16s Checking existence of `"lesson.chord.string.6.heard" Any`
+    t =    71.35s Tear Down
+    t =    71.36s     Terminate com.shahradazerisharghi.timbre:7398
+Test Case '-[TimbreUITests.FirstSessionUITests testADeadStringIsNamedWithoutCompletingTheChord]' passed (74.273 seconds).
+Test Case '-[TimbreUITests.FirstSessionUITests testDeferredQuestionsPersistOnlyForTheInstallationThatSkippedThem]' started.
+    t =     0.00s Start Test at 2026-12-19 09:49:19.540
+    t =     0.13s Set Up
+    t =     0.19s Open com.shahradazerisharghi.timbre
+    t =     0.19s     Launch com.shahradazerisharghi.timbre
+    t =     1.93s         Setting up automation session
+    t =     5.61s         Wait for com.shahradazerisharghi.timbre to idle
+    t =     7.23s Waiting 25.0s for "onboarding.justTune" Any to exist
+    t =     8.26s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding.justTune" Any`
+    t =     8.26s         Checking existence of `"onboarding.justTune" Any`
+    t =    11.84s Tap "onboarding.justTune" Any
+    t =    11.84s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    13.36s     Find the "onboarding.justTune" Any
+    t =    13.70s     Check for interrupting elements affecting "onboarding.justTune" Button
+    t =    16.67s     Synthesize event
+    t =    17.42s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    18.18s Waiting 15.0s for "onboarding.justTune" Button to not exist
+    t =    19.25s     Checking `Expect predicate `existsNoRetry == 0` for object "onboarding.justTune" Button`
+    t =    19.25s         Checking existence of `"onboarding.justTune" Button`
+    t =    20.50s Waiting 15.0s for "tune.stage" Any to exist
+    t =    21.51s     Checking `Expect predicate `existsNoRetry == 1` for object "tune.stage" Any`
+    t =    21.52s         Checking existence of `"tune.stage" Any`
+    t =    23.06s Checking `Expect predicate `exists == 1 AND hittable == 1` for object "Learn" Button`
+    t =    23.06s     Checking existence of `"Learn" Button`
+    t =    23.45s     Find the "Learn" Button
+    t =    24.25s Terminate com.shahradazerisharghi.timbre:8727
+    t =    25.26s Open com.shahradazerisharghi.timbre
+    t =    25.26s     Launch com.shahradazerisharghi.timbre
+    t =    26.38s         Setting up automation session
+    t =    28.98s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    30.54s Waiting 25.0s for "tune.stage" Any to exist
+    t =    31.62s     Checking `Expect predicate `existsNoRetry == 1` for object "tune.stage" Any`
+    t =    31.62s         Checking existence of `"tune.stage" Any`
+    t =    33.92s Waiting 10.0s for "onboarding.justTune" Button to not exist
+    t =    35.04s     Checking `Expect predicate `existsNoRetry == 0` for object "onboarding.justTune" Button`
+    t =    35.04s         Checking existence of `"onboarding.justTune" Button`
+    t =    37.28s Checking `Expect predicate `exists == 1 AND hittable == 1` for object "Learn" Button`
+    t =    37.30s     Checking existence of `"Learn" Button`
+    t =    38.70s     Find the "Learn" Button
+    t =    40.26s Tap "Learn" Button
+    t =    40.26s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    40.40s     Find the "Learn" Button
+    t =    41.49s     Check for interrupting elements affecting "graduationcap" Button
+    t =    42.05s     Synthesize event
+    t =    42.73s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    46.82s Waiting 10.0s for "onboarding.option.beginner" Any to exist
+    t =    47.87s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding.option.beginner" Any`
+    t =    47.87s         Checking existence of `"onboarding.option.beginner" Any`
+    t =    48.19s Terminate com.shahradazerisharghi.timbre:9331
+    t =    49.27s Open com.shahradazerisharghi.timbre
+    t =    49.27s     Launch com.shahradazerisharghi.timbre
+    t =    49.83s         Setting up automation session
+    t =    52.96s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    54.37s Waiting 25.0s for "tune.stage" Any to exist
+    t =    55.38s     Checking `Expect predicate `existsNoRetry == 1` for object "tune.stage" Any`
+    t =    55.38s         Checking existence of `"tune.stage" Any`
+    t =    57.30s Tap "Learn" Button
+    t =    57.30s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    58.56s     Find the "Learn" Button
+    t =    60.02s     Check for interrupting elements affecting "graduationcap" Button
+    t =    61.76s     Synthesize event
+    t =    62.35s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    65.12s Waiting 10.0s for "learn.continue" Any to exist
+    t =    66.22s     Checking `Expect predicate `existsNoRetry == 1` for object "learn.continue" Any`
+    t =    66.25s         Checking existence of `"learn.continue" Any`
+    t =    68.25s Find the "learn.continue" Any
+    t =    70.09s Checking existence of `"onboarding.option.beginner" Any`
+    t =    80.12s Tear Down
+    t =    80.14s     Terminate com.shahradazerisharghi.timbre:9573
+Test Case '-[TimbreUITests.FirstSessionUITests testDeferredQuestionsPersistOnlyForTheInstallationThatSkippedThem]' passed (82.197 seconds).
+Test Case '-[TimbreUITests.FirstSessionUITests testJustTuneReachesAListeningTuner]' started.
+    t =     0.02s Start Test at 2026-12-19 09:50:41.755
+    t =     0.23s Set Up
+    t =     0.33s Open com.shahradazerisharghi.timbre
+    t =     0.33s     Launch com.shahradazerisharghi.timbre
+    t =     1.39s         Setting up automation session
+    t =     4.50s         Wait for com.shahradazerisharghi.timbre to idle
+    t =     6.05s Waiting 25.0s for "onboarding.justTune" Any to exist
+    t =     7.09s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding.justTune" Any`
+    t =     7.10s         Checking existence of `"onboarding.justTune" Any`
+    t =    10.41s Tap "onboarding.justTune" Any
+    t =    10.41s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    11.77s     Find the "onboarding.justTune" Any
+    t =    12.36s     Check for interrupting elements affecting "onboarding.justTune" Button
+    t =    14.25s     Synthesize event
+    t =    14.97s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    15.42s Waiting 15.0s for "onboarding.justTune" Button to not exist
+    t =    16.50s     Checking `Expect predicate `existsNoRetry == 0` for object "onboarding.justTune" Button`
+    t =    16.50s         Checking existence of `"onboarding.justTune" Button`
+    t =    19.27s Waiting 15.0s for "tune.stage" Any to exist
+    t =    20.34s     Checking `Expect predicate `existsNoRetry == 1` for object "tune.stage" Any`
+    t =    20.35s         Checking existence of `"tune.stage" Any`
+    t =    22.28s Checking `Expect predicate `exists == 1 AND hittable == 1` for object "Learn" Button`
+    t =    22.28s     Checking existence of `"Learn" Button`
+    t =    24.90s     Find the "Learn" Button
+    t =    26.98s Checking existence of `"onboarding.option.beginner" Any`
+    t =    29.94s Find the "stage.state" Any
+    t =    32.03s Tear Down
+    t =    32.03s     Terminate com.shahradazerisharghi.timbre:10375
+Test Case '-[TimbreUITests.FirstSessionUITests testJustTuneReachesAListeningTuner]' passed (34.164 seconds).
+Test Case '-[TimbreUITests.FirstSessionUITests testThePaywallFromSettingsShowsItsPlans]' started.
+    t =     0.00s Start Test at 2026-12-19 09:51:15.902
+    t =     0.05s Set Up
+    t =     0.11s Open com.shahradazerisharghi.timbre
+    t =     0.11s     Launch com.shahradazerisharghi.timbre
+    t =     2.05s         Setting up automation session
+    t =     5.13s         Wait for com.shahradazerisharghi.timbre to idle
+    t =     6.86s Waiting 25.0s for "settings.open" Any to exist
+    t =     7.92s     Checking `Expect predicate `existsNoRetry == 1` for object "settings.open" Any`
+    t =     7.93s         Checking existence of `"settings.open" Any`
+    t =    11.15s Tap "settings.open" Any
+    t =    11.15s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    12.77s     Find the "settings.open" Any
+    t =    13.86s     Check for interrupting elements affecting "settings.open" Button
+    t =    16.41s     Synthesize event
+    t =    17.02s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    19.46s Waiting 10.0s for "settings.pro" Any to exist
+    t =    20.50s     Checking `Expect predicate `existsNoRetry == 1` for object "settings.pro" Any`
+    t =    20.52s         Checking existence of `"settings.pro" Any`
+    t =    24.01s Tap "settings.pro" Any
+    t =    24.01s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    24.04s     Find the "settings.pro" Any
+    t =    27.96s     Check for interrupting elements affecting "settings.pro" Button
+    t =    32.24s     Synthesize event
+    t =    33.29s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    36.91s Waiting 15.0s for "paywall.purchase" Any to exist
+    t =    38.06s     Checking `Expect predicate `existsNoRetry == 1` for object "paywall.purchase" Any`
+    t =    38.06s         Checking existence of `"paywall.purchase" Any`
+    t =    39.17s Waiting 15.0s for "paywall.plan.yearly" Any to exist
+    t =    40.21s     Checking `Expect predicate `existsNoRetry == 1` for object "paywall.plan.yearly" Any`
+    t =    40.21s         Checking existence of `"paywall.plan.yearly" Any`
+    t =    40.82s Find the "paywall.plan.yearly" Any
+    t =    42.36s Checking existence of `"paywall.plan.monthly" Any`
+    t =    45.10s Tap "paywall.plan.yearly" Button
+    t =    45.10s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    45.41s     Find the "paywall.plan.yearly" Button
+    t =    45.97s     Check for interrupting elements affecting "paywall.plan.yearly" Button
+    t =    49.86s     Synthesize event
+    t =    50.35s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    50.61s Find the "paywall.plan.yearly" Button
+    t =    51.54s Tear Down
+    t =    51.54s     Terminate com.shahradazerisharghi.timbre:11149
+Test Case '-[TimbreUITests.FirstSessionUITests testThePaywallFromSettingsShowsItsPlans]' passed (54.802 seconds).
+Test Case '-[TimbreUITests.FirstSessionUITests testUrduWelcomeKeepsItsFullHeadingAndReachableActionsAtNormalAndAX5]' started.
+    t =     0.00s Start Test at 2026-12-19 09:52:10.706
+    t =     0.11s Set Up
+    t =     0.16s Open com.shahradazerisharghi.timbre
+    t =     0.17s     Launch com.shahradazerisharghi.timbre
+    t =     2.10s         Setting up automation session
+    t =     5.45s         Wait for com.shahradazerisharghi.timbre to idle
+    t =     7.18s Waiting 30.0s for "onboarding.headline" Any to exist
+    t =     8.20s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding.headline" Any`
+    t =     8.21s         Checking existence of `"onboarding.headline" Any`
+    t =    11.79s Find the "onboarding.headline" Any
+    t =    14.15s Get number of matches for: Elements matching predicate '"onboarding.headline" IN identifiers'
+    t =    16.00s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =    17.33s Find the "onboarding.welcome.scroll" ScrollView
+    t =    19.70s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    20.44s Find the "onboarding.headline" StaticText
+    t =    21.48s Find the "onboarding.headline" StaticText
+    t =    22.09s Find the "onboarding.headline" StaticText
+    t =    23.05s Added attachment named 'urdu-welcome-scroll-onboarding.headline-top'
+    t =    23.05s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    23.64s Added attachment named 'urdu-welcome-UICTContentSizeCategoryL-heading-top'
+    t =    23.64s Requesting snapshot of accessibility hierarchy for app with pid 11962
+    t =    24.22s Requesting snapshot of accessibility hierarchy for app with pid 11962
+    t =    24.41s Added attachment named 'urdu-welcome-UICTContentSizeCategoryL-heading-top-hierarchy'
+    t =    24.41s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =    25.34s Find the "onboarding.welcome.scroll" ScrollView
+    t =    25.87s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    26.10s Find the "onboarding.headline" StaticText
+    t =    27.22s Find the "onboarding.headline" StaticText
+    t =    28.33s Find the "onboarding.headline" StaticText
+    t =    29.36s Added attachment named 'urdu-welcome-scroll-onboarding.headline-bottom'
+    t =    29.36s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    30.23s Added attachment named 'urdu-welcome-UICTContentSizeCategoryL-heading-bottom'
+    t =    30.23s Requesting snapshot of accessibility hierarchy for app with pid 11962
+    t =    31.13s Requesting snapshot of accessibility hierarchy for app with pid 11962
+    t =    31.34s Added attachment named 'urdu-welcome-UICTContentSizeCategoryL-heading-bottom-hierarchy'
+    t =    31.34s Find the "onboarding.start" Any
+    t =    33.19s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =    33.44s Find the "onboarding.welcome.scroll" ScrollView
+    t =    33.70s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    33.88s Find the "onboarding.start" Button
+    t =    34.62s Find the "onboarding.start" Button
+    t =    37.86s Find the "onboarding.start" Button
+    t =    39.08s Added attachment named 'urdu-welcome-scroll-onboarding.start-whole'
+    t =    39.08s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    39.63s Added attachment named 'urdu-welcome-UICTContentSizeCategoryL-onboarding.start'
+    t =    39.64s Requesting snapshot of accessibility hierarchy for app with pid 11962
+    t =    40.67s Requesting snapshot of accessibility hierarchy for app with pid 11962
+    t =    40.96s Added attachment named 'urdu-welcome-UICTContentSizeCategoryL-onboarding.start-hierarchy'
+    t =    40.96s Find the "onboarding.justTune" Any
+    t =    43.92s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =    44.12s Find the "onboarding.welcome.scroll" ScrollView
+    t =    44.23s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    44.32s Find the "onboarding.justTune" Button
+    t =    45.87s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (201.0, 476.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (201.0, 121.4) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =    45.87s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    45.88s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    46.06s     Check for interrupting elements affecting "Timbre" Application
+    t =    46.31s     Synthesize event
+    t =    46.32s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    46.49s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    46.87s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    47.08s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    47.37s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    49.69s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    50.08s Find the "onboarding.welcome.scroll" ScrollView
+    t =    50.98s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    51.24s Find the "onboarding.justTune" Button
+    t =    52.75s Find the "onboarding.justTune" Button
+    t =    53.62s Find the "onboarding.justTune" Button
+    t =    54.48s Added attachment named 'urdu-welcome-scroll-onboarding.justTune-whole'
+    t =    54.48s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    54.93s Added attachment named 'urdu-welcome-UICTContentSizeCategoryL-onboarding.justTune'
+    t =    54.93s Requesting snapshot of accessibility hierarchy for app with pid 11962
+    t =    55.63s Requesting snapshot of accessibility hierarchy for app with pid 11962
+    t =    55.82s Added attachment named 'urdu-welcome-UICTContentSizeCategoryL-onboarding.justTune-hierarchy'
+    t =    55.82s Find the "onboarding.restore" Any
+    t =    56.35s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =    56.57s Find the "onboarding.welcome.scroll" ScrollView
+    t =    56.74s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    56.84s Find the "onboarding.restore" Button
+    t =    57.29s Find the "onboarding.restore" Button
+    t =    57.58s Find the "onboarding.restore" Button
+    t =    57.78s Added attachment named 'urdu-welcome-scroll-onboarding.restore-whole'
+    t =    57.78s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    58.16s Added attachment named 'urdu-welcome-UICTContentSizeCategoryL-onboarding.restore'
+    t =    58.17s Requesting snapshot of accessibility hierarchy for app with pid 11962
+    t =    58.83s Requesting snapshot of accessibility hierarchy for app with pid 11962
+    t =    59.01s Added attachment named 'urdu-welcome-UICTContentSizeCategoryL-onboarding.restore-hierarchy'
+    t =    59.01s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =    59.10s Find the "onboarding.welcome.scroll" ScrollView
+    t =    59.34s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    59.45s Find the "onboarding.start" Any
+    t =    60.13s Find the "onboarding.start" Button
+    t =    60.93s Find the "onboarding.start" Button
+    t =    61.64s Added attachment named 'urdu-welcome-scroll-onboarding.start-whole'
+    t =    61.64s Find the "onboarding.start" Button
+    t =    62.50s Tap "onboarding.start" Button
+    t =    62.51s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    62.51s     Find the "onboarding.start" Button
+    t =    62.84s     Check for interrupting elements affecting "onboarding.start" Button
+    t =    63.04s     Synthesize event
+    t =    63.40s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    63.41s Waiting 15.0s for "onboarding.headline" StaticText to not exist
+    t =    64.45s     Checking `Expect predicate `existsNoRetry == 0` for object "onboarding.headline" StaticText`
+    t =    64.45s         Checking existence of `"onboarding.headline" StaticText`
+    t =    65.83s Waiting 15.0s for "onboarding.option.beginner" Any to exist
+    t =    66.87s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding.option.beginner" Any`
+    t =    66.87s         Checking existence of `"onboarding.option.beginner" Any`
+    t =    66.96s Terminate com.shahradazerisharghi.timbre:11962
+    t =    68.05s Open com.shahradazerisharghi.timbre
+    t =    68.06s     Launch com.shahradazerisharghi.timbre
+    t =    69.30s         Setting up automation session
+    t =    71.90s         Wait for com.shahradazerisharghi.timbre to idle
+    t =    73.60s Waiting 30.0s for "onboarding.headline" Any to exist
+    t =    74.61s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding.headline" Any`
+    t =    74.61s         Checking existence of `"onboarding.headline" Any`
+    t =    78.49s Find the "onboarding.headline" Any
+    t =    80.78s Get number of matches for: Elements matching predicate '"onboarding.headline" IN identifiers'
+    t =    84.10s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =    85.12s Find the "onboarding.welcome.scroll" ScrollView
+    t =    85.55s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    86.57s Find the "onboarding.headline" StaticText
+    t =    87.14s Find the "onboarding.headline" StaticText
+    t =    87.69s Find the "onboarding.headline" StaticText
+    t =    88.42s Added attachment named 'urdu-welcome-scroll-onboarding.headline-top'
+    t =    88.42s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    88.89s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-heading-top'
+    t =    88.89s Requesting snapshot of accessibility hierarchy for app with pid 13366
+    t =    89.71s Requesting snapshot of accessibility hierarchy for app with pid 13366
+    t =    89.93s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-heading-top-hierarchy'
+    t =    89.93s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =    90.24s Find the "onboarding.welcome.scroll" ScrollView
+    t =    90.59s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    90.78s Find the "onboarding.headline" StaticText
+    t =    91.36s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (201.0, 476.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (201.0, 121.4) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =    91.36s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    91.37s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    91.50s     Check for interrupting elements affecting "Timbre" Application
+    t =    91.65s     Synthesize event
+    t =    91.65s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    91.79s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    91.94s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    92.02s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    92.11s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    94.17s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    94.18s Find the "onboarding.welcome.scroll" ScrollView
+    t =    94.34s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    94.43s Find the "onboarding.headline" StaticText
+    t =    94.58s Find the "onboarding.headline" StaticText
+    t =    94.91s Find the "onboarding.headline" StaticText
+    t =    95.02s Added attachment named 'urdu-welcome-scroll-onboarding.headline-bottom'
+    t =    95.02s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    95.45s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-heading-bottom'
+    t =    95.45s Requesting snapshot of accessibility hierarchy for app with pid 13366
+    t =    95.91s Requesting snapshot of accessibility hierarchy for app with pid 13366
+    t =    96.01s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-heading-bottom-hierarchy'
+    t =    96.01s Find the "onboarding.start" Any
+    t =    96.75s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =    96.88s Find the "onboarding.welcome.scroll" ScrollView
+    t =    96.94s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    97.23s Find the "onboarding.start" Button
+    t =    97.54s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (201.0, 476.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (201.0, 121.4) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =    97.54s     Wait for com.shahradazerisharghi.timbre to idle
+    t =    97.56s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    97.73s     Check for interrupting elements affecting "Timbre" Application
+    t =    97.89s     Synthesize event
+    t =    97.90s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    97.97s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    98.03s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    98.09s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    98.23s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   100.28s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   100.29s Find the "onboarding.welcome.scroll" ScrollView
+    t =   100.44s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   100.60s Find the "onboarding.start" Button
+    t =   100.89s Press Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (201.0, 476.0) for 0.1 seconds, then drag to Target Application 'com.shahradazerisharghi.timbre'[0.00, 0.00] -> (201.0, 121.4) with velocity of 250.00 pixels per second, and then hold for 0.2 seconds 
+    t =   100.89s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   100.91s     Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   101.03s     Check for interrupting elements affecting "Timbre" Application
+    t =   101.24s     Synthesize event
+    t =   101.25s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   101.44s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   101.53s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   101.67s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   101.78s         Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   103.88s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   104.13s Find the "onboarding.welcome.scroll" ScrollView
+    t =   104.35s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   104.43s Find the "onboarding.start" Button
+    t =   104.67s Find the "onboarding.start" Button
+    t =   105.05s Find the "onboarding.start" Button
+    t =   105.27s Added attachment named 'urdu-welcome-scroll-onboarding.start-whole'
+    t =   105.27s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   105.78s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-onboarding.start'
+    t =   105.78s Requesting snapshot of accessibility hierarchy for app with pid 13366
+    t =   106.27s Requesting snapshot of accessibility hierarchy for app with pid 13366
+    t =   106.40s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-onboarding.start-hierarchy'
+    t =   106.40s Find the "onboarding.justTune" Any
+    t =   107.15s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =   107.21s Find the "onboarding.welcome.scroll" ScrollView
+    t =   107.50s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   107.61s Find the "onboarding.justTune" Button
+    t =   107.82s Find the "onboarding.justTune" Button
+    t =   108.23s Find the "onboarding.justTune" Button
+    t =   108.49s Added attachment named 'urdu-welcome-scroll-onboarding.justTune-whole'
+    t =   108.49s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   109.02s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-onboarding.justTune'
+    t =   109.03s Requesting snapshot of accessibility hierarchy for app with pid 13366
+    t =   110.03s Requesting snapshot of accessibility hierarchy for app with pid 13366
+    t =   110.14s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-onboarding.justTune-hierarchy'
+    t =   110.14s Find the "onboarding.restore" Any
+    t =   110.43s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =   110.55s Find the "onboarding.welcome.scroll" ScrollView
+    t =   110.66s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   110.77s Find the "onboarding.restore" Button
+    t =   111.04s Find the "onboarding.restore" Button
+    t =   111.32s Find the "onboarding.restore" Button
+    t =   111.52s Added attachment named 'urdu-welcome-scroll-onboarding.restore-whole'
+    t =   111.52s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   111.80s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-onboarding.restore'
+    t =   111.80s Requesting snapshot of accessibility hierarchy for app with pid 13366
+    t =   112.38s Requesting snapshot of accessibility hierarchy for app with pid 13366
+    t =   112.50s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-onboarding.restore-hierarchy'
+    t =   112.50s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =   112.58s Find the "onboarding.welcome.scroll" ScrollView
+    t =   113.08s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   113.15s Find the "onboarding.start" Any
+    t =   113.68s Find the "onboarding.start" Button
+    t =   114.30s Find the "onboarding.start" Button
+    t =   114.46s Added attachment named 'urdu-welcome-scroll-onboarding.start-whole'
+    t =   114.46s Find the "onboarding.start" Button
+    t =   114.61s Tap "onboarding.start" Button
+    t =   114.61s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   114.61s     Find the "onboarding.start" Button
+    t =   114.75s     Check for interrupting elements affecting "onboarding.start" Button
+    t =   114.93s     Synthesize event
+    t =   115.26s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   115.27s Waiting 15.0s for "onboarding.headline" StaticText to not exist
+    t =   116.27s     Checking `Expect predicate `existsNoRetry == 0` for object "onboarding.headline" StaticText`
+    t =   116.28s         Checking existence of `"onboarding.headline" StaticText`
+    t =   117.22s Waiting 15.0s for "onboarding.option.beginner" Any to exist
+    t =   118.26s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding.option.beginner" Any`
+    t =   118.26s         Checking existence of `"onboarding.option.beginner" Any`
+    t =   118.41s Terminate com.shahradazerisharghi.timbre:13366
+    t =   119.48s Tear Down
+Test Case '-[TimbreUITests.FirstSessionUITests testUrduWelcomeKeepsItsFullHeadingAndReachableActionsAtNormalAndAX5]' passed (120.169 seconds).
+Test Suite 'FirstSessionUITests' passed at 2026-12-19 09:54:10.875.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 365.606 (365.614) seconds
+Test Suite 'TimbreUITests.xctest' passed at 2026-12-19 09:54:10.877.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 365.606 (365.616) seconds
+Test Suite 'Selected tests' passed at 2026-12-19 09:54:10.878.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 365.606 (365.617) seconds
+2026-12-19 09:54:12.729 xcodebuild[4660:19359] [MT] IDETestOperationsObserverDebug: 406.796 elapsed -- Testing started completed.
+2026-12-19 09:54:12.729 xcodebuild[4660:19359] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-19 09:54:12.729 xcodebuild[4660:19359] [MT] IDETestOperationsObserverDebug: 406.796 sec, +406.796 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
