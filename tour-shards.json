@@ -1,0 +1,34 @@
+{
+  "sha": "ae2c82cacaadb23288dd32b08cb274ad5835f393",
+  "run_id": "51932320573",
+  "run_attempt": "1",
+  "expected_shards": {
+    "captures": "TimbreUITests",
+    "launch": "LaunchPerformanceUITests",
+    "first-session": "FirstSessionUITests",
+    "lesson-layout": "LessonAccessibilityLayoutUITests",
+    "song-rails": "SongShelfRailUITests"
+  },
+  "outcomes": {},
+  "jobs": {
+    "TOUR_JOB_OUTCOME": "skipped",
+    "TOUR_ARCHIVE_OUTCOME": "success",
+    "TOUR_PRODUCER_OUTCOME": "abandoned"
+  },
+  "problems": [
+    "captures: full results artifact missing (checkpoint is diagnostic only)",
+    "captures: no outcome record",
+    "launch: full results artifact missing (checkpoint is diagnostic only)",
+    "launch: no outcome record",
+    "first-session: full results artifact missing (checkpoint is diagnostic only)",
+    "first-session: no outcome record",
+    "lesson-layout: full results artifact missing (checkpoint is diagnostic only)",
+    "lesson-layout: no outcome record",
+    "song-rails: full results artifact missing (checkpoint is diagnostic only)",
+    "song-rails: no outcome record",
+    "Shared-build identities differ across tour shards or are missing",
+    "TOUR_JOB_OUTCOME=skipped",
+    "TOUR_PRODUCER_OUTCOME=abandoned"
+  ],
+  "complete": false
+}
