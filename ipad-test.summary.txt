@@ -1,0 +1,65 @@
+# Errors
+
+# Matches
+
+# Tail
+    t =   502.26s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   502.27s     Find the "Practice" Button
+    t =   502.34s     Check for interrupting elements affecting "metronome" Button
+    t =   502.69s     Synthesize event
+    t =   503.04s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   521.62s Waiting 6.0s for "practice.sniper" Any to exist
+    t =   522.71s     Checking `Expect predicate `existsNoRetry == 1` for object "practice.sniper" Any`
+    t =   522.71s         Checking existence of `"practice.sniper" Any`
+    t =   523.28s Checking existence of `"practice.sniper" Any`
+    t =   527.13s Added attachment named 'ipad-portrait-practice'
+    t =   527.14s Waiting 5.0s for "Learn" Button to exist
+    t =   528.20s     Checking `Expect predicate `existsNoRetry == 1` for object "Learn" Button`
+    t =   528.20s         Checking existence of `"Learn" Button`
+    t =   528.33s Tap "Learn" Button
+    t =   528.33s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   528.35s     Find the "Learn" Button
+    t =   528.50s     Check for interrupting elements affecting "graduationcap" Button
+    t =   529.12s     Synthesize event
+    t =   529.64s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   553.89s Waiting 6.0s for "learn.inspector" Any to exist
+    t =   554.96s     Checking `Expect predicate `existsNoRetry == 1` for object "learn.inspector" Any`
+    t =   554.96s         Checking existence of `"learn.inspector" Any`
+    t =   555.30s Checking existence of `"learn.inspector" Any`
+    t =   558.81s Added attachment named 'ipad-portrait-learn'
+    t =   558.81s Waiting 5.0s for "Songs" Button to exist
+    t =   559.86s     Checking `Expect predicate `existsNoRetry == 1` for object "Songs" Button`
+    t =   559.87s         Checking existence of `"Songs" Button`
+    t =   559.99s Tap "Songs" Button
+    t =   559.99s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   559.99s     Find the "Songs" Button
+    t =   560.11s     Check for interrupting elements affecting "music.note.list" Button
+    t =   560.68s     Synthesize event
+    t =   561.12s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   574.17s Waiting 6.0s for "songs.hero" Any to exist
+    t =   575.21s     Checking `Expect predicate `existsNoRetry == 1` for object "songs.hero" Any`
+    t =   575.21s         Checking existence of `"songs.hero" Any`
+    t =   575.74s Checking existence of `"songs.hero" Any`
+    t =   580.77s Added attachment named 'ipad-portrait-songs'
+    t =   580.81s Tear Down
+    t =   580.81s     Setting device orientation to Portrait
+    t =   580.85s         Wait for com.shahradazerisharghi.timbre to idle
+Test Case '-[TimbreUITests.TabletScreenshotsUITests testTabletLayouts]' passed (583.352 seconds).
+Test Suite 'TabletScreenshotsUITests' passed at 2026-12-26 10:47:16.939.
+	 Executed 1 test, with 0 failures (0 unexpected) in 583.352 (583.356) seconds
+Test Suite 'TimbreUITests.xctest' passed at 2026-12-26 10:47:16.940.
+	 Executed 1 test, with 0 failures (0 unexpected) in 583.352 (583.357) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 10:47:16.940.
+	 Executed 1 test, with 0 failures (0 unexpected) in 583.352 (583.358) seconds
+Resolve Package Graph
+2026-12-26 10:47:22.082 xcodebuild[6221:25225] [MT] IDETestOperationsObserverDebug: 642.718 elapsed -- Testing started completed.
+2026-12-26 10:47:22.082 xcodebuild[6221:25225] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 10:47:22.082 xcodebuild[6221:25225] [MT] IDETestOperationsObserverDebug: 642.718 sec, +642.718 sec -- end
+
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/TabletScreenshots.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
