@@ -1,0 +1,65 @@
+# Errors
+
+# Matches
+
+# Tail
+    t =    33.27s Added attachment named '49e-tune-cello-locked'
+    t =    33.28s Tear Down
+    t =    33.28s     Terminate com.shahradazerisharghi.timbre:51939
+Test Case '-[TimbreUITests.TimbreUITests test20StoreCelloStage]' passed (34.604 seconds).
+Test Case '-[TimbreUITests.TimbreUITests test21StoreUkuleleStage]' started.
+    t =     0.00s Start Test at 2027-01-02 11:09:25.662
+    t =     0.09s Set Up
+    t =     0.16s Open com.shahradazerisharghi.timbre
+    t =     0.16s     Launch com.shahradazerisharghi.timbre
+    t =     1.64s         Setting up automation session
+    t =     4.12s         Wait for com.shahradazerisharghi.timbre to idle
+    t =     5.52s Waiting 25.0s for "tune.stage" Any to exist
+    t =     6.54s     Checking `Expect predicate `existsNoRetry == 1` for object "tune.stage" Any`
+    t =     6.59s         Checking existence of `"tune.stage" Any`
+    t =     7.13s Find the "stage.state" Any
+The tuner's stage is '2d', not 3D
+    t =    11.01s Find the "stage.state" Any
+    t =    18.65s Find the "debug.state" Any
+    t =    19.20s Find the "debug.state" Any
+    t =    19.34s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    19.60s Find the Target Application 'com.shahradazerisharghi.timbre'
+TUNER FRAME: no comet caught; the settled lock
+    t =    28.33s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    30.45s Added attachment named 'tuner-lock-state-evidence'
+    t =    30.98s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =    31.48s Added attachment named '17b-tune-ukulele-locked'
+    t =    31.53s Tear Down
+    t =    31.53s     Terminate com.shahradazerisharghi.timbre:53039
+Test Case '-[TimbreUITests.TimbreUITests test21StoreUkuleleStage]' passed (36.890 seconds).
+Test Case '-[TimbreUITests.TimbreUITests testCaptureLocalizationNavigationFixture]' started.
+    t =     0.00s Start Test at 2027-01-02 11:10:02.555
+    t =     0.10s Set Up
+    t =     0.25s Tear Down
+Test Case '-[TimbreUITests.TimbreUITests testCaptureLocalizationNavigationFixture]' passed (0.496 seconds).
+Test Case '-[TimbreUITests.TimbreUITests testInstrumentFamilyChipMustClearBothFades]' started.
+    t =     0.00s Start Test at 2027-01-02 11:10:03.051
+    t =     0.03s Set Up
+    t =     0.05s Tear Down
+Test Case '-[TimbreUITests.TimbreUITests testInstrumentFamilyChipMustClearBothFades]' passed (0.094 seconds).
+Test Case '-[TimbreUITests.TimbreUITests testStoreResultsBoundsCalculation]' started.
+    t =     0.00s Start Test at 2027-01-02 11:10:03.145
+    t =     0.02s Set Up
+    t =     0.03s Tear Down
+Test Case '-[TimbreUITests.TimbreUITests testStoreResultsBoundsCalculation]' passed (0.077 seconds).
+Test Suite 'TimbreUITests' passed at 2027-01-02 11:10:03.223.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 1685.745 (1685.781) seconds
+Test Suite 'TimbreUITests.xctest' passed at 2027-01-02 11:10:03.231.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 1685.745 (1685.790) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 11:10:03.232.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 1685.745 (1685.791) seconds
+2027-01-02 11:10:08.333 xcodebuild[3539:15053] [MT] IDETestOperationsObserverDebug: 1713.692 elapsed -- Testing started completed.
+2027-01-02 11:10:08.333 xcodebuild[3539:15053] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2027-01-02 11:10:08.333 xcodebuild[3539:15053] [MT] IDETestOperationsObserverDebug: 1713.692 sec, +1713.692 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

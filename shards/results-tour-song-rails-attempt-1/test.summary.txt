@@ -1,0 +1,79 @@
+# Errors
+
+# Matches
+--- line 5073
+    t =   771.48s         Requesting snapshot of accessibility hierarchy for app with pid 43607
+    t =   771.48s         Requesting snapshot of accessibility hierarchy for app with pid 43607
+/Users/runner/work/tuner/tuner/ios/TimbreUITests/SongShelfRailUITests.swift:190: error: -[TimbreUITests.SongShelfRailUITests testFirstMiddleLastSongActionsAtAX5] : XCTAssertTrue failed
+    t =   772.57s Tear Down
+    t =   772.57s     Terminate com.shahradazerisharghi.timbre:43607
+    t =   774.59s     Setting device orientation to Portrait
+--- line 5078
+    t =   774.59s     Setting device orientation to Portrait
+    t =   774.60s         Wait for com.apple.springboard to idle
+Test Case '-[TimbreUITests.SongShelfRailUITests testFirstMiddleLastSongActionsAtAX5]' failed (775.252 seconds).
+Test Case '-[TimbreUITests.SongShelfRailUITests testFullCatalogueRemainsReachableRightToLeft]' started.
+    t =     0.00s Start Test at 2027-01-02 11:23:49.807
+    t =     0.07s Set Up
+
+# Tail
+    t =  1037.83s Find the "songs.song.bass-sb-song-mary" Button
+SONG-RAIL reveal: id=bass-sb-song-mary attempt=81 target=(585.9199999999983, 304.0666666666665, 136.1600000000035, 208.5333333333333) viewport=(0.0, 294.9999999999999, 402.0, 306.66666666666663) drag=-241.2
+    t =  1038.00s Press "songs.rail.bass-songbook" ScrollView[0.00, 0.00] -> (321.6, 70.0) for 0.1 seconds, then drag to "songs.rail.bass-songbook" ScrollView[0.00, 0.00] -> (80.4, 70.0) with velocity of 250.00 pixels per second, and then hold for 0.3 seconds 
+    t =  1038.00s     Wait for com.shahradazerisharghi.timbre to idle
+    t =  1038.01s     Find the "songs.rail.bass-songbook" ScrollView
+    t =  1038.13s     Check for interrupting elements affecting "songs.rail.bass-songbook" ScrollView
+    t =  1038.38s     Synthesize event
+    t =  1038.45s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1038.62s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1038.80s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1038.97s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1039.11s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1040.83s     Wait for com.shahradazerisharghi.timbre to idle
+    t =  1040.84s Find the "songs.rail.bass-songbook" ScrollView
+    t =  1041.18s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1041.58s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1041.93s Find the "songs.song.bass-sb-song-mary" Button
+    t =  1042.36s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1042.59s Find the "songs.song.bass-sb-song-mary" Button
+SONG-RAIL reveal: id=bass-sb-song-mary attempt=82 target=(353.9694956461608, 303.12144978841127, 137.39434204101417, 210.42376708984375) viewport=(0.0, 294.9999999999999, 402.0, 306.66666666666663) drag=-221.66666666666788
+    t =  1042.96s Press "songs.rail.bass-songbook" ScrollView[0.00, 0.00] -> (311.8, 70.0) for 0.1 seconds, then drag to "songs.rail.bass-songbook" ScrollView[0.00, 0.00] -> (90.2, 70.0) with velocity of 250.00 pixels per second, and then hold for 0.3 seconds 
+    t =  1042.96s     Wait for com.shahradazerisharghi.timbre to idle
+    t =  1042.97s     Find the "songs.rail.bass-songbook" ScrollView
+    t =  1043.20s     Check for interrupting elements affecting "songs.rail.bass-songbook" ScrollView
+    t =  1043.57s     Synthesize event
+    t =  1043.66s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1043.99s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1044.24s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1044.47s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1044.74s         Find the "songs.rail.bass-songbook" ScrollView
+    t =  1046.61s     Wait for com.shahradazerisharghi.timbre to idle
+    t =  1047.05s Find the "songs.rail.bass-songbook" ScrollView
+    t =  1047.56s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1047.84s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1048.08s Find the "songs.song.bass-sb-song-mary" Button
+    t =  1048.54s Checking existence of `"songs.song.bass-sb-song-mary" Button`
+    t =  1048.75s Find the "songs.song.bass-sb-song-mary" Button
+    t =  1049.03s Find the "songs.song.bass-sb-song-mary" Button
+    t =  1049.32s Find the "songs.rail.bass-songbook" ScrollView
+    t =  1049.60s Tear Down
+    t =  1049.60s     Terminate com.shahradazerisharghi.timbre:69061
+    t =  1050.61s     Setting device orientation to Portrait
+    t =  1051.23s         Wait for com.apple.springboard to idle
+Test Case '-[TimbreUITests.SongShelfRailUITests testFullCatalogueRemainsReachableRightToLeft]' passed (1052.597 seconds).
+Test Suite 'SongShelfRailUITests' failed at 2027-01-02 11:41:22.412.
+	 Executed 3 tests, with 1 failure (0 unexpected) in 3004.133 (3004.149) seconds
+Test Suite 'TimbreUITests.xctest' failed at 2027-01-02 11:41:22.415.
+	 Executed 3 tests, with 1 failure (0 unexpected) in 3004.133 (3004.153) seconds
+Test Suite 'Selected tests' failed at 2027-01-02 11:41:22.418.
+	 Executed 3 tests, with 1 failure (0 unexpected) in 3004.133 (3004.156) seconds
+2027-01-02 11:42:04.697 xcodebuild[4401:17991] [MT] IDETestOperationsObserverDebug: 3094.357 elapsed -- Testing started completed.
+2027-01-02 11:42:04.698 xcodebuild[4401:17991] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2027-01-02 11:42:04.698 xcodebuild[4401:17991] [MT] IDETestOperationsObserverDebug: 3094.357 sec, +3094.357 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started

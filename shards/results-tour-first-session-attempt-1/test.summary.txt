@@ -1,0 +1,65 @@
+# Errors
+
+# Matches
+
+# Tail
+    t =   119.72s Find the "onboarding.justTune" Button
+    t =   119.84s Find the "onboarding.justTune" Button
+    t =   119.96s Added attachment named 'urdu-welcome-scroll-onboarding.justTune-whole'
+    t =   119.96s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   120.33s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-onboarding.justTune'
+    t =   120.33s Requesting snapshot of accessibility hierarchy for app with pid 13913
+    t =   120.88s Requesting snapshot of accessibility hierarchy for app with pid 13913
+    t =   120.98s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-onboarding.justTune-hierarchy'
+    t =   120.98s Find the "onboarding.restore" Any
+    t =   121.16s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =   121.21s Find the "onboarding.welcome.scroll" ScrollView
+    t =   121.28s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   121.35s Find the "onboarding.restore" Button
+    t =   121.45s Find the "onboarding.restore" Button
+    t =   121.54s Find the "onboarding.restore" Button
+    t =   121.69s Added attachment named 'urdu-welcome-scroll-onboarding.restore-whole'
+    t =   121.69s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   122.04s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-onboarding.restore'
+    t =   122.04s Requesting snapshot of accessibility hierarchy for app with pid 13913
+    t =   122.56s Requesting snapshot of accessibility hierarchy for app with pid 13913
+    t =   122.68s Added attachment named 'urdu-welcome-UICTContentSizeCategoryAccessibilityXXXL-onboarding.restore-hierarchy'
+    t =   122.68s Checking existence of `"onboarding.welcome.scroll" ScrollView`
+    t =   122.72s Find the "onboarding.welcome.scroll" ScrollView
+    t =   122.77s Find the Target Application 'com.shahradazerisharghi.timbre'
+    t =   122.83s Find the "onboarding.start" Any
+    t =   122.94s Find the "onboarding.start" Button
+    t =   123.13s Find the "onboarding.start" Button
+    t =   123.23s Added attachment named 'urdu-welcome-scroll-onboarding.start-whole'
+    t =   123.23s Find the "onboarding.start" Button
+    t =   123.37s Tap "onboarding.start" Button
+    t =   123.37s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   123.37s     Find the "onboarding.start" Button
+    t =   123.48s     Check for interrupting elements affecting "onboarding.start" Button
+    t =   123.67s     Synthesize event
+    t =   124.06s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   124.09s Waiting 15.0s for "onboarding.headline" StaticText to not exist
+    t =   125.09s     Checking `Expect predicate `existsNoRetry == 0` for object "onboarding.headline" StaticText`
+    t =   125.09s         Checking existence of `"onboarding.headline" StaticText`
+    t =   125.98s Waiting 15.0s for "onboarding.option.beginner" Any to exist
+    t =   126.99s     Checking `Expect predicate `existsNoRetry == 1` for object "onboarding.option.beginner" Any`
+    t =   126.99s         Checking existence of `"onboarding.option.beginner" Any`
+    t =   127.08s Terminate com.shahradazerisharghi.timbre:13913
+    t =   128.14s Tear Down
+Test Case '-[TimbreUITests.FirstSessionUITests testUrduWelcomeKeepsItsFullHeadingAndReachableActionsAtNormalAndAX5]' passed (128.620 seconds).
+Test Suite 'FirstSessionUITests' passed at 2027-01-02 10:50:17.473.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 335.611 (335.617) seconds
+Test Suite 'TimbreUITests.xctest' passed at 2027-01-02 10:50:17.474.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 335.611 (335.617) seconds
+Test Suite 'Selected tests' passed at 2027-01-02 10:50:17.474.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 335.611 (335.618) seconds
+2027-01-02 10:50:20.399 xcodebuild[4179:18857] [MT] IDETestOperationsObserverDebug: 385.687 elapsed -- Testing started completed.
+2027-01-02 10:50:20.399 xcodebuild[4179:18857] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2027-01-02 10:50:20.399 xcodebuild[4179:18857] [MT] IDETestOperationsObserverDebug: 385.687 sec, +385.687 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/UITests.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

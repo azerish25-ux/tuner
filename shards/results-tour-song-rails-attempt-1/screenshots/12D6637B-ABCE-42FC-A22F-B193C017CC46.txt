@@ -1,0 +1,42 @@
+Attributes: Button, 0x116bd3410, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+Element subtree:
+ →Button, 0x116bd3410, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+Path to element:
+ →Application, 0x10aa27c90, pid: 43607, label: 'Timbre'
+  ↳Window, 0x10aab65b0, {{0.0, 0.0}, {402.0, 874.0}}
+   ↳Other, 0x10aa4ccf0, {{0.0, 0.0}, {402.0, 874.0}}
+    ↳Other, 0x10ade4f80, {{0.0, 0.0}, {402.0, 874.0}}
+     ↳Other, 0x10aa0d880, {{0.0, 0.0}, {402.0, 874.0}}
+      ↳Other, 0x10aa62160, {{0.0, 0.0}, {402.0, 874.0}}
+       ↳Other, 0x10ad7f5a0, {{0.0, 0.0}, {402.0, 874.0}}
+        ↳Other, 0x10addc810, {{0.0, 0.0}, {402.0, 874.0}}
+         ↳Other, 0x10adc2fd0, {{0.0, 0.0}, {402.0, 874.0}}
+          ↳Other, 0x10aa72460, {{0.0, 0.0}, {402.0, 874.0}}
+           ↳Other, 0x10aa0b730, {{0.0, 0.0}, {402.0, 874.0}}
+            ↳Other, 0x10aa05560, {{0.0, 0.0}, {402.0, 874.0}}
+             ↳Other, 0x10aa07ae0, {{0.0, 0.0}, {402.0, 874.0}}
+              ↳Other, 0x10aa076c0, {{0.0, 0.0}, {402.0, 874.0}}
+               ↳Other, 0x10aa05da0, {{0.0, 0.0}, {402.0, 874.0}}
+                ↳Other, 0x10adc33f0, {{0.0, 0.0}, {402.0, 874.0}}
+                 ↳Other, 0x10aa048e0, {{0.0, 0.0}, {402.0, 874.0}}
+                  ↳ScrollView, 0x116e2fde0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'songs.page'
+                   ↳Other, 0x116bf7e10, {{0.0, -2620.7}, {402.0, 5407.0}}
+                    ↳Other, 0x116e31580, {{0.0, -1182.2}, {442.0, 3263.9}}
+                     ↳ScrollView, 0x116e10db0, {{0.0, 260.0}, {402.0, 643.7}}, identifier: 'songs.rail.bass-songbook'
+                      ↳Other, 0x116e59d40, {{-19064.0, 260.0}, {19426.0, 643.7}}
+                       ↳Other, 0x116b042a0, {{-428.1, 260.0}, {790.1, 487.7}}
+                        ↳Button, 0x116bd3410, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+Query chain:
+ →Find: Target Application 'com.shahradazerisharghi.timbre'
+  ↪︎Find: Descendants matching type ScrollView
+    ↪︎Find: Elements matching predicate '"songs.rail.bass-songbook" IN identifiers'
+      ↪︎Find: First Match
+        ↪︎Find: Descendants matching type Button
+          ↪︎Find: Elements matching predicate '"songs.sample.bass-sb-orig-constellation-prize" IN identifiers'
+            Output: {
+              Button, 0x10aa2efe0, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+            }
+            ↪︎Find: First Match
+              Output: {
+                Button, 0x10aad8940, {{314.0, 360.0}, {44.0, 44.0}}, identifier: 'songs.sample.bass-sb-orig-constellation-prize', label: 'Hear it', value: Constellation Prize
+              }
