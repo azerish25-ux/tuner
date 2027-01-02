@@ -1,0 +1,92 @@
+# Errors
+
+# Matches
+--- line 24996
+    t =   151.82s Collecting debug information to assist test failure triage
+    t =   151.82s     Requesting snapshot of accessibility hierarchy for app with pid 34109
+/Users/runner/work/tuner/tuner/ios/TimbreUITests/TabletScreenshotsUITests.swift:52: error: -[TimbreUITests.TabletScreenshotsUITests testTabletLayouts] : XCTAssertTrue failed
+    t =   165.40s Find the Window (First Match)
+    t =   165.67s Getting device orientation
+    t =   165.67s Checking existence of `"instrument.30_folk_world_strings_sitar" Any`
+--- line 25202
+    t =   303.41s Checking existence of `"tune.stage" Any`
+    t =   303.54s Find the "tune.stage" Any
+/Users/runner/work/tuner/tuner/ios/TimbreUITests/TabletScreenshotsUITests.swift:111: error: -[TimbreUITests.TabletScreenshotsUITests testTabletLayouts] : failed - ipad-landscape-instruments: the tuner is still on screen around the browser
+    t =   304.23s Added attachment named 'ipad-landscape-instruments-wrong'
+    t =   304.25s Waiting 6.0s for "instruments.done" Any to exist
+    t =   305.31s     Checking `Expect predicate `existsNoRetry == 1` for object "instruments.done" Any`
+--- line 25360
+    t =   530.77s     Setting device orientation to Portrait
+    t =   530.81s         Wait for com.shahradazerisharghi.timbre to idle
+Test Case '-[TimbreUITests.TabletScreenshotsUITests testTabletLayouts]' failed (533.867 seconds).
+Test Suite 'TabletScreenshotsUITests' failed at 2027-01-02 10:58:32.560.
+	 Executed 1 test, with 2 failures (0 unexpected) in 533.867 (533.872) seconds
+Test Suite 'TimbreUITests.xctest' failed at 2027-01-02 10:58:32.563.
+--- line 25406
+	/Users/runner/work/tuner/tuner/ios/build/TabletScreenshots.xcresult
+
+** TEST FAILED **
+
+Testing started
+
+# Tail
+    t =   508.86s     Check for interrupting elements affecting "music.note.list" Button
+    t =   509.19s     Synthesize event
+    t =   509.54s     Wait for com.shahradazerisharghi.timbre to idle
+    t =   525.12s Waiting 6.0s for "songs.hero" Any to exist
+    t =   526.18s     Checking `Expect predicate `existsNoRetry == 1` for object "songs.hero" Any`
+    t =   526.18s         Checking existence of `"songs.hero" Any`
+    t =   526.70s Checking existence of `"songs.hero" Any`
+    t =   530.73s Added attachment named 'ipad-portrait-songs'
+    t =   530.77s Tear Down
+    t =   530.77s     Setting device orientation to Portrait
+    t =   530.81s         Wait for com.shahradazerisharghi.timbre to idle
+Test Case '-[TimbreUITests.TabletScreenshotsUITests testTabletLayouts]' failed (533.867 seconds).
+Test Suite 'TabletScreenshotsUITests' failed at 2027-01-02 10:58:32.560.
+	 Executed 1 test, with 2 failures (0 unexpected) in 533.867 (533.872) seconds
+Test Suite 'TimbreUITests.xctest' failed at 2027-01-02 10:58:32.563.
+	 Executed 1 test, with 2 failures (0 unexpected) in 533.867 (533.875) seconds
+Test Suite 'Selected tests' failed at 2027-01-02 10:58:32.563.
+	 Executed 1 test, with 2 failures (0 unexpected) in 533.867 (533.877) seconds
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+Resolve Package Graph
+
+2027-01-02 10:59:16.942 xcodebuild[11243:38889] [MT] IDETestOperationsObserverDebug: 627.243 elapsed -- Testing started completed.
+2027-01-02 10:59:16.942 xcodebuild[11243:38889] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2027-01-02 10:59:16.942 xcodebuild[11243:38889] [MT] IDETestOperationsObserverDebug: 627.243 sec, +627.243 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tuner/tuner/ios/build/TabletScreenshots.xcresult
+
+** TEST FAILED **
+
+Testing started
